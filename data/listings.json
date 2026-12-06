@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-05T18:59:02+00:00",
- "companies_queried": 31,
+ "generated_utc": "2026-12-06T00:50:35+00:00",
+ "companies_queried": 16,
  "companies_failed": [],
  "count": 479,
  "listings": [
@@ -324,17 +324,6 @@
    "ats": "custom"
   },
   {
-   "company": "AbbVie",
-   "rank": 77,
-   "sector": "Health Care",
-   "title": "2027 Agentic AI Intern (PhD)",
-   "location": "Cambridge, us",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/abbvie/3743990017228406",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
    "company": "HP",
    "rank": 84,
    "sector": "Technology",
@@ -533,83 +522,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "[BST] Embedded Software Intern",
-   "location": "Hanoi, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165018169",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "Data Engineer Intern",
-   "location": "Hanoi, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165018059",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "AI Engineer Intern",
-   "location": "Ho Chi Minh, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164986785",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "DevOps Engineer Intern",
-   "location": "Ho Chi Minh, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164987409",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "Embedded Software Engineer Intern",
-   "location": "Ho Chi Minh, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164987199",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "[BSV] Embedded Test Engineer Intern (Matlab/Simulink)",
-   "location": "Ho Chi Minh, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164983569",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "[EBS] Embedded Engineer Intern (Matlab/Simulink)",
-   "location": "Ho Chi Minh, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164942159",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
    "company": "Zebra Technologies",
    "rank": null,
    "sector": "Industrial Technology",
@@ -646,10 +558,10 @@
    "company": "AbbVie",
    "rank": 77,
    "sector": "Health Care",
-   "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
-   "location": "North Chicago, us",
+   "title": "2027 Agentic AI Intern (PhD)",
+   "location": "Cambridge, us",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/abbvie/3743990017189496",
+   "url": "https://jobs.smartrecruiters.com/abbvie/3743990017228406",
    "age_days": 3,
    "ats": "smartrecruiters"
   },
@@ -687,35 +599,13 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Affirm",
-   "rank": null,
-   "sector": "Financial Technology",
-   "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
-   "location": "San Francisco, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-   "age_days": 3,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Affirm",
-   "rank": null,
-   "sector": "Financial Technology",
-   "title": "Software Engineer Intern (Summer 2027), Early Career",
-   "location": "San Francisco, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
-   "age_days": 3,
-   "ats": "greenhouse"
-  },
-  {
    "company": "Bosch",
    "rank": null,
    "sector": "Automotive",
-   "title": "AI Research Intern",
-   "location": "Pittsburgh, us",
+   "title": "[BST] Embedded Software Intern",
+   "location": "Hanoi, vn",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165018169",
    "age_days": 3,
    "ats": "smartrecruiters"
   },
@@ -724,9 +614,9 @@
    "rank": null,
    "sector": "Automotive",
    "title": "Data Engineer Intern",
-   "location": "\u0160imanovci, rs",
+   "location": "Hanoi, vn",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164734959",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165018059",
    "age_days": 3,
    "ats": "smartrecruiters"
   },
@@ -734,11 +624,66 @@
    "company": "Bosch",
    "rank": null,
    "sector": "Automotive",
-   "title": "[Internship] IT Operations & Low-code Developer Intern",
-   "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, vn",
+   "title": "AI Engineer Intern",
+   "location": "Ho Chi Minh, vn",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164721839",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164986785",
    "age_days": 3,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "DevOps Engineer Intern",
+   "location": "Ho Chi Minh, vn",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164987409",
+   "age_days": 3,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "Embedded Software Engineer Intern",
+   "location": "Ho Chi Minh, vn",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164987199",
+   "age_days": 3,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "[BSV] Embedded Test Engineer Intern (Matlab/Simulink)",
+   "location": "Ho Chi Minh, vn",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164983569",
+   "age_days": 3,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "[EBS] Embedded Engineer Intern (Matlab/Simulink)",
+   "location": "Ho Chi Minh, vn",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164942159",
+   "age_days": 3,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "AbbVie",
+   "rank": 77,
+   "sector": "Health Care",
+   "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
+   "location": "North Chicago, us",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/abbvie/3743990017189496",
+   "age_days": 4,
    "ats": "smartrecruiters"
   },
   {
@@ -1050,17 +995,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Robinhood",
-   "rank": null,
-   "sector": "Financial Technology",
-   "title": "Software Engineering Intern, iOS (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "age_days": 4,
-   "ats": "greenhouse"
-  },
-  {
    "company": "Lucid Motors",
    "rank": null,
    "sector": "Automotive",
@@ -1072,13 +1006,35 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Affirm",
+   "rank": null,
+   "sector": "Financial Technology",
+   "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+   "location": "San Francisco, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+   "age_days": 4,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Affirm",
+   "rank": null,
+   "sector": "Financial Technology",
+   "title": "Software Engineer Intern (Summer 2027), Early Career",
+   "location": "San Francisco, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
+   "age_days": 4,
+   "ats": "greenhouse"
+  },
+  {
    "company": "Bosch",
    "rank": null,
    "sector": "Automotive",
-   "title": "[Internship Program Q1 2027] Embedded Software Engineer Intern (C/C++/Linux)",
-   "location": "Ho Chi Minh, vn",
+   "title": "AI Research Intern",
+   "location": "Pittsburgh, us",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164490295",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
    "age_days": 4,
    "ats": "smartrecruiters"
   },
@@ -1086,10 +1042,21 @@
    "company": "Bosch",
    "rank": null,
    "sector": "Automotive",
-   "title": "[SX/BSV-VN] Embedded Android Intern",
-   "location": "Ho Chi Minh, vn",
+   "title": "Data Engineer Intern",
+   "location": "\u0160imanovci, rs",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164466959",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164734959",
+   "age_days": 4,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "[Internship] IT Operations & Low-code Developer Intern",
+   "location": "Th\u00e0nh ph\u1ed1 H\u1ed3 Ch\u00ed Minh, vn",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164721839",
    "age_days": 4,
    "ats": "smartrecruiters"
   },
@@ -1268,6 +1235,39 @@
    "url": "https://job-boards.greenhouse.io/pdtpartners/jobs/8077685",
    "age_days": 5,
    "ats": "greenhouse"
+  },
+  {
+   "company": "Robinhood",
+   "rank": null,
+   "sector": "Financial Technology",
+   "title": "Software Engineering Intern, iOS (Summer 2027)",
+   "location": "Menlo Park, CA",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+   "age_days": 5,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "[Internship Program Q1 2027] Embedded Software Engineer Intern (C/C++/Linux)",
+   "location": "Ho Chi Minh, vn",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164490295",
+   "age_days": 5,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "[SX/BSV-VN] Embedded Android Intern",
+   "location": "Ho Chi Minh, vn",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164466959",
+   "age_days": 5,
+   "ats": "smartrecruiters"
   },
   {
    "company": "Amazon",
@@ -1512,17 +1512,6 @@
    "ats": "ashby"
   },
   {
-   "company": "Dell Technologies",
-   "rank": 41,
-   "sector": "Technology",
-   "title": "Data Science Undergraduate Intern",
-   "location": "Singapore",
-   "is_us": false,
-   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D11255",
-   "age_days": 12,
-   "ats": "custom"
-  },
-  {
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
@@ -1609,6 +1598,17 @@
    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171692",
    "age_days": 12,
    "ats": "greenhouse"
+  },
+  {
+   "company": "Dell Technologies",
+   "rank": 41,
+   "sector": "Technology",
+   "title": "Data Science Undergraduate Intern",
+   "location": "Singapore",
+   "is_us": false,
+   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D11255",
+   "age_days": 13,
+   "ats": "custom"
   },
   {
    "company": "Apple",
@@ -3338,17 +3338,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Pure Storage",
-   "rank": null,
-   "sector": "Enterprise Hardware",
-   "title": "Software Engineer Intern (Summer 2027)",
-   "location": "Santa Clara, California",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249749",
-   "age_days": 34,
-   "ats": "greenhouse"
-  },
-  {
    "company": "Nintendo of America",
    "rank": null,
    "sector": "Gaming",
@@ -3433,6 +3422,17 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4469778009",
+   "age_days": 35,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pure Storage",
+   "rank": null,
+   "sector": "Enterprise Hardware",
+   "title": "Software Engineer Intern (Summer 2027)",
+   "location": "Santa Clara, California",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249749",
    "age_days": 35,
    "ats": "greenhouse"
   },
