@@ -2,7 +2,7 @@
 
 Software-engineering **internship** postings (Summer 2027 cycle), pulled straight from the applicant tracking systems of the [2026 Fortune 500](https://fortune.com/ranking/fortune500/2026/) plus a curated list of technology companies outside it.
 
-**467 open postings** (256 in the US) across **89 companies** · last refreshed 2026-12-12 19:44:28 UTC
+**467 open postings** (256 in the US) across **89 companies** · last refreshed 2026-12-13 08:11:45 UTC
 
 Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more were identified but their `robots.txt` disallows crawling, so they are listed as links only. 429 are still unresolved — see [Coverage](#coverage).
 
@@ -57,9 +57,6 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **MongoDB** | 2027 - Software Engineering Intern, AMER | Austin; New York City; San Francisco | 4d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8209134) |
 | — | **Riot Games** | Machine Learning Engineering Intern (Masters/PhD) - Summer 2027 | Los Angeles, USA | 4d | [Apply](https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771) |
 | — | **Braze** | Intern, Software Engineering | New York City | 4d | [Apply](https://job-boards.greenhouse.io/braze/jobs/8301086) |
-| — | **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | 4d | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
-| — | **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA | 4d | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
-| — | **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 | Newark, CA | 4d | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
 | — | **Mercury** | Software Engineering Intern - Summer 2027 | New York, NY or San Francisco, CA | 4d | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) |
 | — | **Samsung Semiconductor** | Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scranton) | 4d | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
 | 260 | **Leidos Holdings** | Systems Engineer Intern | Fort Belvoir, VA | 5d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398) |
@@ -83,6 +80,9 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Waymo** | 2027 Summer Intern, PhD, Machine Learning, Planning/Prediction | Mountain View, CA, USA | 5d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8262154) |
 | — | **Waymo** | 2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction | Mountain View, CA, USA | 5d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8237997) |
 | — | **Schonfeld** | 2027 Platform Engineering Intern | New York, New York, United States | 5d | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171699) |
+| — | **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | 5d | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
+| — | **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA | 5d | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
+| — | **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 | Newark, CA | 5d | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) |
 | 467 | **Rockwell Automation** | Co-op, Embedded Software Engineer (Jun - Dec 2027) | United States of America Mayfield Heights | 6d | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473) |
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 8d | [Apply](https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern) |
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 8d | [Apply](https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern) |
@@ -100,7 +100,6 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 376 | **Oscar Health** | Software Engineering Intern | New York, New York, United States | 11d | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472) |
 | — | **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | 11d | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 | — | **Roblox** | [2027] Data Scientist - PhD Intern | San Mateo, CA, United States | 11d | [Apply](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) |
-| — | **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 | Newark, CA | 11d | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
 | — | **Skydio** | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | San Mateo, California, United States | 11d | [Apply](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb) |
 | — | **Formlabs** | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | 11d | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) |
 | — | **Varda Space Industries** | Flight Software Internship - Summer 2027 | El Segundo, California, United States | 11d | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010159003) |
@@ -119,6 +118,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Epic Games** | AI Programmer Intern | Cary,North Carolina,United States | 12d | [Apply](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) |
 | — | **Zoox** | PhD Data Scientist Intern [Summer 2027] | Foster City, CA | 12d | [Apply](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) |
 | — | **PDT Partners** | Summer 2027 Software Engineering Intern | New York, NY | 12d | [Apply](https://job-boards.greenhouse.io/pdtpartners/jobs/8077685) |
+| — | **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 | Newark, CA | 12d | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
 | — | **Figure AI** | Developer Productivity Intern [Winter 2027] | San Jose, CA | 16d | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4724521006) |
 | — | **SambaNova Systems** | AI Performance Engineer Intern | Austin, Texas, United States; San Jose, California, United States | 17d | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) |
 | — | **SambaNova Systems** | Cloud Platform Engineer Intern (San Jose) | San Jose, California, United States | 17d | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004) |
@@ -126,20 +126,20 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **SambaNova Systems** | ML Infrastructure Engineer Intern | Austin, Texas, United States; San Jose, California, United States | 17d | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004) |
 | — | **Appian** | Software Engineering Intern | McLean, Virginia | 17d | [Apply](https://job-boards.greenhouse.io/appian/jobs/8041237) |
 | — | **Benchling** | Software Engineer, Intern (Summer 2027) | San Francisco, CA | 19d | [Apply](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099) |
-| — | **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 | Newark, CA | 22d | [Apply](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
-| — | **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 | Newark, CA | 22d | [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
-| — | **Stripe** | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
-| — | **Stripe** | PhD Data Scientist, Intern | New York, Seattle, South San Francisco HQ | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8194283) |
-| — | **Stripe** | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
-| — | **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8128745) |
-| — | **Lucid Motors** | Intern, Embedded Software, Summer 2027 | Newark, CA | 23d | [Apply](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
-| — | **Lucid Motors** | Intern, Infotainment Software, Summer 2027 | Newark, CA | 23d | [Apply](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
-| — | **Lucid Motors** | Intern, Motor Control Software Development and Validation Engineer, Summer 2027 | Newark, CA | 23d | [Apply](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007) |
-| — | **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 | Newark, CA | 23d | [Apply](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
-| — | **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027 | Newark, CA | 23d | [Apply](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
+| — | **Lucid Motors** | Intern, ADAS Platform Tools, Summer 2027 | Newark, CA | 23d | [Apply](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
+| — | **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 | Newark, CA | 23d | [Apply](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) |
 | — | **Scale AI** | Machine Learning Research Intern (Summer 2027) | New York, NY; San Francisco, CA | 24d | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
 | — | **Scale AI** | Software Engineering Intern (Summer 2027) | San Francisco, CA | 24d | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) |
-| — | **Lightmatter** | Data & AI Platform, Intern - Summer 2027 | Boston, MA | 26d | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008) |
+| — | **Stripe** | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
+| — | **Stripe** | PhD Data Scientist, Intern | New York, Seattle, South San Francisco HQ | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8194283) |
+| — | **Stripe** | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
+| — | **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8128745) |
+| — | **Lucid Motors** | Intern, Embedded Software, Summer 2027 | Newark, CA | 24d | [Apply](https://lucidmotors.com/careers/search/5290904007?gh_jid=5290904007) |
+| — | **Lucid Motors** | Intern, Infotainment Software, Summer 2027 | Newark, CA | 24d | [Apply](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) |
+| — | **Lucid Motors** | Intern, Motor Control Software Development and Validation Engineer, Summer 2027 | Newark, CA | 24d | [Apply](https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007) |
+| — | **Lucid Motors** | Intern, Software Engineer, SDET, Summer 2027 | Newark, CA | 24d | [Apply](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
+| — | **Lucid Motors** | Intern, Software QA Engineer, Infotainment, Summer 2027 | Newark, CA | 24d | [Apply](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
+| — | **Lightmatter** | Data & AI Platform, Intern - Summer 2027 | Boston, MA | 27d | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008) |
 | 1 | **Amazon** | Data Center Infrastructure Engineer Intern, Summer 2027 - East | Herndon, Virginia, USA | 28d | [Apply](https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east) |
 | 1 | **Amazon** | Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast | Umatilla, Oregon, USA | 28d | [Apply](https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast) |
 | — | **Appian** | Information Security Engineer Intern | McLean, Virginia | 29d | [Apply](https://job-boards.greenhouse.io/appian/jobs/8088496) |
@@ -277,39 +277,39 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | # | Company | Role | Location | Age | |
 |---|---------|------|----------|-----|-|
 | 1 | **Amazon** | 2027 Software Dev Engineer Intern - Edinburgh | Edinburgh, Scotland, GBR | 1d | [Apply](https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) |
-| 41 | **Dell Technologies** | Test Engineer Intern | Bukit Mertajam, Pulau Pinang, Malaysia | 1d | [Apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D10730) |
-| 448 | **Avery Dennison** | Data Science Internship - 6 months (H/F) | CHAMP SUR DRAC, fr | 1d | [Apply](https://jobs.smartrecruiters.com/averydennison/744000166594709) |
 | — | **Datadog** | Software Engineering Intern | Paris, France | 1d | [Apply](https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186) |
 | — | **Datadog** | Software Engineering Intern | Madrid, Spain | 1d | [Apply](https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161) |
-| — | **Bosch** | Hardware Internship for High Perform Computing Platform | Ho Chi Minh, vn | 1d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166613834) |
+| — | **SpaceX** | Spring 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002) |
+| — | **SpaceX** | Summer 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | 1d | [Apply](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) |
 | 4 | **Apple** | Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE | Germany | 2d | [Apply](https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte) |
+| 41 | **Dell Technologies** | Test Engineer Intern | Bukit Mertajam, Pulau Pinang, Malaysia | 2d | [Apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D10730) |
 | 63 | **Capital One Financial** | Intern, Data Scientist - Summer 2027 | Toronto, ON | 2d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) |
 | 260 | **Leidos Holdings** | Business Systems AI Intern | 6314 Remote/Teleworker US | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199004) |
 | 260 | **Leidos Holdings** | Business Systems AI Intern | 6314 Remote/Teleworker US | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199001) |
 | 260 | **Leidos Holdings** | Business Systems AI Intern | 6314 Remote/Teleworker US | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199002) |
 | 260 | **Leidos Holdings** | Business Systems AI Intern | 6314 Remote/Teleworker US | 2d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000) |
+| 448 | **Avery Dennison** | Data Science Internship - 6 months (H/F) | CHAMP SUR DRAC, fr | 2d | [Apply](https://jobs.smartrecruiters.com/averydennison/744000166594709) |
 | — | **Asana** | Software Engineer Intern | Reykjavík | 2d | [Apply](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) |
 | — | **Asana** | Software Engineer Intern | Vancouver, BC | 2d | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | — | **Asana** | Software Engineer Intern | Warsaw | 2d | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) |
-| — | **SpaceX** | Spring 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | 2d | [Apply](https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002) |
-| — | **SpaceX** | Summer 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | 2d | [Apply](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) |
 | — | **Optiver** | 2027 Shanghai FPGA Developer Summer Internship | Shanghai, China | 2d | [Apply](https://www.optiver.com/join-us/jobs/8644364002/?gh_jid=8644364002) |
 | — | **Optiver** | 2027 Shanghai Machine Learning Engineer Summer Internship | Shanghai, China | 2d | [Apply](https://www.optiver.com/join-us/jobs/8633966002/?gh_jid=8633966002) |
 | — | **Optiver** | 2027 Shanghai Software Developer Summer Internship | Shanghai, China | 2d | [Apply](https://www.optiver.com/join-us/jobs/8623927002/?gh_jid=8623927002) |
 | — | **Optiver** | Software Engineer Internship (2027 Start) | Amsterdam, North Holland, Netherlands | 2d | [Apply](https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002) |
 | — | **Optiver** | Software Engineer Internship (2027 Start) | London, England, United Kingdom | 2d | [Apply](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002) |
-| — | **Bosch** | Intern – Control Systems Engineer | Clayton, au | 2d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166550129) |
-| — | **Bosch** | Internship for Software Engineer - Mobility Electronic Engineering (ME/ETA-HK) - (6 months) | Hong Kong, cn | 2d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166385185) |
-| — | **Bosch** | Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering Laboratory) | Hemaraj Eastern Seaboard Industrial Estate, th | 2d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166377818) |
-| — | **Bosch** | Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP) | Ho Chi Minh city, vn | 2d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166370299) |
+| — | **Bosch** | Hardware Internship for High Perform Computing Platform | Ho Chi Minh, vn | 2d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166613834) |
 | — | **Motional** | Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) | Singapore, Central, Singapore | 3d | [Apply](https://motional.com/open-positions/?gh_jid=8223062003#/8223062003) |
-| — | **Bosch** | Scalable Firmware Update Systems Intern | Pittsburgh, us | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159) |
-| 77 | **AbbVie** | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, us | 4d | [Apply](https://jobs.smartrecruiters.com/abbvie/3743990017319524) |
-| 77 | **AbbVie** | 2027 RDQA AI Tools Intern | North Chicago, us | 4d | [Apply](https://jobs.smartrecruiters.com/abbvie/3743990017319561) |
+| — | **Bosch** | Intern – Control Systems Engineer | Clayton, au | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166550129) |
+| — | **Bosch** | Internship for Software Engineer - Mobility Electronic Engineering (ME/ETA-HK) - (6 months) | Hong Kong, cn | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166385185) |
+| — | **Bosch** | Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering Laboratory) | Hemaraj Eastern Seaboard Industrial Estate, th | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166377818) |
+| — | **Bosch** | Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP) | Ho Chi Minh city, vn | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166370299) |
 | — | **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin | Dublin | 4d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8267099) |
 | — | **Motional** | Machine Learning Internship, Behaviors Research | Singapore, Central, Singapore | 4d | [Apply](https://motional.com/open-positions/?gh_jid=7600024003#/7600024003) |
+| — | **Bosch** | Scalable Firmware Update Systems Intern | Pittsburgh, us | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159) |
 | 1 | **Amazon** | Software Development Engineer Intern - 2027, Shenzhen | Shenzhen, CHN | 5d | [Apply](https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen) |
 | 1 | **Amazon** | Software Development Engineer Intern - 2027, Shanghai | Shanghai, CHN | 5d | [Apply](https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai) |
+| 77 | **AbbVie** | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, us | 5d | [Apply](https://jobs.smartrecruiters.com/abbvie/3743990017319524) |
+| 77 | **AbbVie** | 2027 RDQA AI Tools Intern | North Chicago, us | 5d | [Apply](https://jobs.smartrecruiters.com/abbvie/3743990017319561) |
 | — | **Together AI** | Systems Research Engineer Intern - GPU Programming (Summer 2027) | San Francisco | 5d | [Apply](https://job-boards.greenhouse.io/togetherai/jobs/5238460007) |
 | — | **Schonfeld** | 2027 Quantitative C++ Developer Intern | Hong Kong, Hong Kong | 5d | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) |
 | — | **Schonfeld** | 2027 Software Engineering Intern | Hong Kong, Hong Kong | 5d | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8346891) |
@@ -332,7 +332,6 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 1 | **Amazon** | Data Engineer Intern | Tel Aviv-Yafo, Tel Aviv, ISR | 9d | [Apply](https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern) |
 | 1 | **Amazon** | Data Center Engineering Operations Intern, AWS Infrastructure Operations | Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS | 10d | [Apply](https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations) |
 | — | **Zynga** | AI Artist Intern (UI) - Socialpoint | Barcelona, Spain | 10d | [Apply](https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004) |
-| — | **Brex** | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | 11d | [Apply](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 | — | **Roblox** | [Summer 2027 Canada] Software Engineer Intern, Engine | Vancouver, British Columbia, Canada | 11d | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | — | **Virtu Financial** | 2027 Internship - Software Engineer | Dublin, Ireland | 11d | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8551566002) |
 | — | **Virtu Financial** | 2027 Internship – Software Engineer | Singapore | 11d | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
@@ -342,6 +341,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 4 | **Apple** | Internship - Machine Learning Research | France | 12d | [Apply](https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research) |
 | — | **Snorkel AI** | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | 12d | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004) |
 | — | **Tower Research Capital** | Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027) | Montreal | 12d | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8212179) |
+| — | **Brex** | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | 12d | [Apply](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 | 1 | **Amazon** | 2027 Software Dev Engineer Internship, AWS EC2 | Berlin, Berlin, DEU | 16d | [Apply](https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2) |
 | — | **Pinterest** | Machine Learning Intern 2027 (Dublin) | Dublin, IE | 17d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 | — | **Pinterest** | Machine Learning Intern 2027 (Zurich) | Zurich, CH | 17d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214757) |
@@ -352,22 +352,22 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Mistral AI** | Applied AI, Forward Deployed Machine Learning Engineer - (Internship) | Paris | 18d | [Apply](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) |
 | — | **Mistral AI** | AI Scientist - Physics Models (Internship, Masters or Phd) | Paris | 18d | [Apply](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2) |
 | — | **Mistral AI** | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) | Paris | 18d | [Apply](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) |
-| 41 | **Dell Technologies** | Data Science Undergraduate Intern | Singapore | 19d | [Apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D11255) |
-| — | **Stripe** | Software Engineer, Intern (Summer or Winter) | Dublin | 19d | [Apply](https://stripe.com/jobs/search?gh_jid=8097801) |
+| 41 | **Dell Technologies** | Data Science Undergraduate Intern | Singapore | 20d | [Apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D11255) |
+| — | **Stripe** | Software Engineer, Intern (Summer or Winter) | Dublin | 20d | [Apply](https://stripe.com/jobs/search?gh_jid=8097801) |
 | 4 | **Apple** | Software Engineering Intern, App Intelligence Experience | United Kingdom | 22d | [Apply](https://jobs.apple.com/en-us/details/200696199/software-engineering-intern-app-intelligence-experience) |
 | — | **Astranis** | Embedded Software Developer, Network/Payload Intern (Summer 2027) | San Francisco | 22d | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006) |
 | — | **Astranis** | Embedded Software Developer, Network/Payload Intern (Winter 2027) | San Francisco | 22d | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704571006) |
-| — | **Stripe** | High School Internship, Software Engineering (Summer 2027) | Seattle, San Francisco | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8241260) |
-| — | **Stripe** | Master's Machine Learning Engineer, Intern | Toronto | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
-| — | **Stripe** | PhD Data Scientist, Intern | Toronto | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8194285) |
-| — | **Stripe** | PhD Machine Learning Engineer, Intern | Toronto | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
-| — | **Stripe** | Software Engineer, Intern | Singapore | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8130883) |
-| — | **Stripe** | Software Engineer, Intern | London | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8130867) |
-| — | **Stripe** | Software Engineer, Intern | Bucharest | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8130807) |
-| — | **Stripe** | Software Engineer, Intern (Summer) | Toronto | 23d | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | 4 | **Apple** | Software Engineering Intern (Full-Stack & AI Integration) - Shanghai | China | 24d | [Apply](https://jobs.apple.com/en-us/details/200695373/software-engineering-intern-full-stack-ai-integration-shanghai) |
 | — | **Scale AI** | Software Engineering Intern (Summer 2027) | Doha, Qatar | 24d | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) |
 | — | **Tower Research Capital** | Stagiaire en machine learning / Machine Learning Intern | Montreal | 24d | [Apply](https://www.tower-research.com/open-positions/?gh_jid=7077280) |
+| — | **Stripe** | High School Internship, Software Engineering (Summer 2027) | Seattle, San Francisco | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8241260) |
+| — | **Stripe** | Master's Machine Learning Engineer, Intern | Toronto | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
+| — | **Stripe** | PhD Data Scientist, Intern | Toronto | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8194285) |
+| — | **Stripe** | PhD Machine Learning Engineer, Intern | Toronto | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8328664) |
+| — | **Stripe** | Software Engineer, Intern | London | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8130867) |
+| — | **Stripe** | Software Engineer, Intern | Singapore | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8130883) |
+| — | **Stripe** | Software Engineer, Intern | Bucharest | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8130807) |
+| — | **Stripe** | Software Engineer, Intern (Summer) | Toronto | 24d | [Apply](https://stripe.com/jobs/search?gh_jid=8130805) |
 | 4 | **Apple** | Software Engineering Intern, File Previewing & Editing (Quick Look and Preview) | France | 25d | [Apply](https://jobs.apple.com/en-us/details/200695428/software-engineering-intern-file-previewing-editing-quick-look-and-preview) |
 | 4 | **Apple** | Cellular RF Receiver System Engineer Intern | Austria | 25d | [Apply](https://jobs.apple.com/en-us/details/200695289/cellular-rf-receiver-system-engineer-intern) |
 | 432 | **Western Digital** | Internship - Software Development (Embedded) | Petaling Jaya, my | 25d | [Apply](https://jobs.smartrecruiters.com/westerndigital/744000161997959) |
@@ -1530,4 +1530,4 @@ The 15 minutes comes from a Cloudflare Worker in `trigger/`, not from GitHub's `
 
 ---
 
-Company list: Fortune 500 (2026 edition) plus 487 technology companies from `data/extra_companies.json`. Generated 2026-12-12. Code and data are [MIT licensed](LICENSE).
+Company list: Fortune 500 (2026 edition) plus 487 technology companies from `data/extra_companies.json`. Generated 2026-12-13. Code and data are [MIT licensed](LICENSE).
