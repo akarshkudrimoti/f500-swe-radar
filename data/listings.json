@@ -1,8 +1,25 @@
 {
- "generated_utc": "2026-12-13T08:11:45+00:00",
- "companies_queried": 33,
- "companies_failed": [],
- "count": 467,
+ "generated_utc": "2026-12-13T19:10:45+00:00",
+ "companies_queried": 513,
+ "companies_failed": [
+  {
+   "company": "MetLife",
+   "error": "'str' object has no attribute 'get'"
+  },
+  {
+   "company": "Netflix",
+   "error": "HTTPSConnectionPool(host='explore.jobs.netflix.net', port=443): Max retries exceeded with url: /api/apply/v2/jobs?domain"
+  },
+  {
+   "company": "Anyscale",
+   "error": "'str' object has no attribute 'get'"
+  },
+  {
+   "company": "Cedar",
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "count": 451,
  "listings": [
   {
    "company": "Coinbase",
@@ -12,239 +29,8 @@
    "location": "Hybrid - New York, NY",
    "is_us": true,
    "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
-   "age_days": 0,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "2027 Software Dev Engineer Intern - Edinburgh",
-   "location": "Edinburgh, Scotland, GBR",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
-   "age_days": 1,
-   "ats": "custom"
-  },
-  {
-   "company": "Datadog",
-   "rank": null,
-   "sector": "Developer Tools",
-   "title": "Software Engineering Intern",
-   "location": "Paris, France",
-   "is_us": false,
-   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
    "age_days": 1,
    "ats": "greenhouse"
-  },
-  {
-   "company": "Datadog",
-   "rank": null,
-   "sector": "Developer Tools",
-   "title": "Software Engineering Intern",
-   "location": "Madrid, Spain",
-   "is_us": false,
-   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Duolingo",
-   "rank": null,
-   "sector": "Education Technology",
-   "title": "AI Research Intern (PhD)",
-   "location": "New York, NY; Pittsburgh, PA",
-   "is_us": true,
-   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Duolingo",
-   "rank": null,
-   "sector": "Education Technology",
-   "title": "Data Scientist, Intern (PhD)",
-   "location": "New York, NY; Pittsburgh, PA",
-   "is_us": true,
-   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Rocket Lab",
-   "rank": null,
-   "sector": "Aerospace",
-   "title": "Flight Software Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
-   "location": "Mountain View, California",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-   "location": "Mountain View, California",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Business Systems Engineer Intern",
-   "location": "Costa Mesa, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Business Systems Engineer Intern - AES",
-   "location": "Costa Mesa, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Field Test Engineer Intern",
-   "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Firmware Engineer Intern",
-   "location": "Costa Mesa, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Flight Test Engineer Intern",
-   "location": "Costa Mesa, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Machine Learning Engineer Intern",
-   "location": "Santa Ana, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Quality & Test Engineer Intern",
-   "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Software Engineer Intern",
-   "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Systems Engineer Intern",
-   "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "Winter 2027 Quality & Test Engineer Co-op",
-   "location": "Ashville, Ohio, United States; Santa Ana, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "Winter 2027 Software Engineer Co-op",
-   "location": "Quincy, Massachusetts, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "Winter 2027 Systems Engineer Co-op",
-   "location": "Quincy, Massachusetts, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Zebra Technologies",
-   "rank": null,
-   "sector": "Industrial Technology",
-   "title": "2027 Summer Internship (US) - Software Engineer",
-   "location": "Lincolnshire, Illinois",
-   "is_us": true,
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651",
-   "age_days": 1,
-   "ats": "workday"
   },
   {
    "company": "SpaceX",
@@ -269,13 +55,13 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Apple",
-   "rank": 4,
-   "sector": "Technology",
-   "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE",
-   "location": "Germany",
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "2027 Software Dev Engineer Intern - Edinburgh",
+   "location": "Edinburgh, Scotland, GBR",
    "is_us": false,
-   "url": "https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte",
+   "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
    "age_days": 2,
    "ats": "custom"
   },
@@ -291,83 +77,6 @@
    "ats": "custom"
   },
   {
-   "company": "Capital One Financial",
-   "rank": 63,
-   "sector": "Financials",
-   "title": "Intern, Data Scientist - Summer 2027",
-   "location": "Toronto, ON",
-   "is_us": false,
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1",
-   "age_days": 2,
-   "ats": "workday"
-  },
-  {
-   "company": "Salesforce",
-   "rank": 114,
-   "sector": "Technology",
-   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
-   "location": "2 Locations",
-   "is_us": null,
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
-   "age_days": 2,
-   "ats": "workday"
-  },
-  {
-   "company": "Leidos Holdings",
-   "rank": 260,
-   "sector": "Technology",
-   "title": "Software Engineering Intern",
-   "location": "Huntsville, AL",
-   "is_us": true,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Engineering-Intern_R-00198842",
-   "age_days": 2,
-   "ats": "workday"
-  },
-  {
-   "company": "Leidos Holdings",
-   "rank": 260,
-   "sector": "Technology",
-   "title": "Business Systems AI Intern",
-   "location": "6314 Remote/Teleworker US",
-   "is_us": false,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199004",
-   "age_days": 2,
-   "ats": "workday"
-  },
-  {
-   "company": "Leidos Holdings",
-   "rank": 260,
-   "sector": "Technology",
-   "title": "Business Systems AI Intern",
-   "location": "6314 Remote/Teleworker US",
-   "is_us": false,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199001",
-   "age_days": 2,
-   "ats": "workday"
-  },
-  {
-   "company": "Leidos Holdings",
-   "rank": 260,
-   "sector": "Technology",
-   "title": "Business Systems AI Intern",
-   "location": "6314 Remote/Teleworker US",
-   "is_us": false,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199002",
-   "age_days": 2,
-   "ats": "workday"
-  },
-  {
-   "company": "Leidos Holdings",
-   "rank": 260,
-   "sector": "Technology",
-   "title": "Business Systems AI Intern",
-   "location": "6314 Remote/Teleworker US",
-   "is_us": false,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000",
-   "age_days": 2,
-   "ats": "workday"
-  },
-  {
    "company": "Avery Dennison",
    "rank": 448,
    "sector": "Materials",
@@ -379,35 +88,57 @@
    "ats": "smartrecruiters"
   },
   {
-   "company": "Asana",
+   "company": "Datadog",
    "rank": null,
-   "sector": "Productivity Software",
-   "title": "Software Engineer Intern",
-   "location": "Reykjav\u00edk",
+   "sector": "Developer Tools",
+   "title": "Software Engineering Intern",
+   "location": "Paris, France",
    "is_us": false,
-   "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
    "age_days": 2,
    "ats": "greenhouse"
   },
   {
-   "company": "Asana",
+   "company": "Datadog",
    "rank": null,
-   "sector": "Productivity Software",
-   "title": "Software Engineer Intern",
-   "location": "Vancouver, BC",
+   "sector": "Developer Tools",
+   "title": "Software Engineering Intern",
+   "location": "Madrid, Spain",
    "is_us": false,
-   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
    "age_days": 2,
    "ats": "greenhouse"
   },
   {
-   "company": "Asana",
+   "company": "Duolingo",
    "rank": null,
-   "sector": "Productivity Software",
-   "title": "Software Engineer Intern",
-   "location": "Warsaw",
-   "is_us": false,
-   "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+   "sector": "Education Technology",
+   "title": "AI Research Intern (PhD)",
+   "location": "New York, NY; Pittsburgh, PA",
+   "is_us": true,
+   "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Duolingo",
+   "rank": null,
+   "sector": "Education Technology",
+   "title": "Data Scientist, Intern (PhD)",
+   "location": "New York, NY; Pittsburgh, PA",
+   "is_us": true,
+   "url": "https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Rocket Lab",
+   "rank": null,
+   "sector": "Aerospace",
+   "title": "Flight Software Intern Summer 2027",
+   "location": "Long Beach, CA",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
    "age_days": 2,
    "ats": "greenhouse"
   },
@@ -415,65 +146,153 @@
    "company": "Waymo",
    "rank": null,
    "sector": "Automotive",
-   "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
-   "location": "Mountain View, California, United States",
+   "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+   "location": "Mountain View, California",
    "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
    "age_days": 2,
    "ats": "greenhouse"
   },
   {
-   "company": "Optiver",
+   "company": "Waymo",
    "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Shanghai FPGA Developer Summer Internship",
-   "location": "Shanghai, China",
-   "is_us": false,
-   "url": "https://www.optiver.com/join-us/jobs/8644364002/?gh_jid=8644364002",
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+   "location": "Mountain View, California",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
    "age_days": 2,
    "ats": "greenhouse"
   },
   {
-   "company": "Optiver",
+   "company": "Anduril Industries",
    "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Shanghai Machine Learning Engineer Summer Internship",
-   "location": "Shanghai, China",
-   "is_us": false,
-   "url": "https://www.optiver.com/join-us/jobs/8633966002/?gh_jid=8633966002",
+   "sector": "Defense Technology",
+   "title": "2027 Business Systems Engineer Intern",
+   "location": "Costa Mesa, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
    "age_days": 2,
    "ats": "greenhouse"
   },
   {
-   "company": "Optiver",
+   "company": "Anduril Industries",
    "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Shanghai Software Developer Summer Internship",
-   "location": "Shanghai, China",
-   "is_us": false,
-   "url": "https://www.optiver.com/join-us/jobs/8623927002/?gh_jid=8623927002",
+   "sector": "Defense Technology",
+   "title": "2027 Business Systems Engineer Intern - AES",
+   "location": "Costa Mesa, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
    "age_days": 2,
    "ats": "greenhouse"
   },
   {
-   "company": "Optiver",
+   "company": "Anduril Industries",
    "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "Software Engineer Internship (2027 Start)",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "is_us": false,
-   "url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
+   "sector": "Defense Technology",
+   "title": "2027 Field Test Engineer Intern",
+   "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
    "age_days": 2,
    "ats": "greenhouse"
   },
   {
-   "company": "Optiver",
+   "company": "Anduril Industries",
    "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "Software Engineer Internship (2027 Start)",
-   "location": "London, England, United Kingdom",
-   "is_us": false,
-   "url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
+   "sector": "Defense Technology",
+   "title": "2027 Firmware Engineer Intern",
+   "location": "Costa Mesa, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Flight Test Engineer Intern",
+   "location": "Costa Mesa, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Machine Learning Engineer Intern",
+   "location": "Santa Ana, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Quality & Test Engineer Intern",
+   "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Software Engineer Intern",
+   "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Systems Engineer Intern",
+   "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "Winter 2027 Quality & Test Engineer Co-op",
+   "location": "Ashville, Ohio, United States; Santa Ana, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "Winter 2027 Software Engineer Co-op",
+   "location": "Quincy, Massachusetts, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
+   "age_days": 2,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "Winter 2027 Systems Engineer Co-op",
+   "location": "Quincy, Massachusetts, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
    "age_days": 2,
    "ats": "greenhouse"
   },
@@ -489,101 +308,134 @@
    "ats": "smartrecruiters"
   },
   {
-   "company": "Leidos Holdings",
-   "rank": 260,
+   "company": "Apple",
+   "rank": 4,
    "sector": "Technology",
-   "title": "Software Engineering Intern",
-   "location": "Lawton, OK",
-   "is_us": true,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836",
+   "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE",
+   "location": "Germany",
+   "is_us": false,
+   "url": "https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte",
+   "age_days": 3,
+   "ats": "custom"
+  },
+  {
+   "company": "Capital One Financial",
+   "rank": 63,
+   "sector": "Financials",
+   "title": "Intern, Data Scientist - Summer 2027",
+   "location": "Toronto, ON",
+   "is_us": false,
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1",
    "age_days": 3,
    "ats": "workday"
+  },
+  {
+   "company": "Salesforce",
+   "rank": 114,
+   "sector": "Technology",
+   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+   "location": "2 Locations",
+   "is_us": null,
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+   "age_days": 3,
+   "ats": "workday"
+  },
+  {
+   "company": "Asana",
+   "rank": null,
+   "sector": "Productivity Software",
+   "title": "Software Engineer Intern",
+   "location": "Reykjav\u00edk",
+   "is_us": false,
+   "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Asana",
+   "rank": null,
+   "sector": "Productivity Software",
+   "title": "Software Engineer Intern",
+   "location": "Vancouver, BC",
+   "is_us": false,
+   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Asana",
+   "rank": null,
+   "sector": "Productivity Software",
+   "title": "Software Engineer Intern",
+   "location": "Warsaw",
+   "is_us": false,
+   "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+   "age_days": 3,
+   "ats": "greenhouse"
   },
   {
    "company": "Waymo",
    "rank": null,
    "sector": "Automotive",
-   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+   "title": "2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training",
    "location": "Mountain View, California, United States",
    "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8283558",
    "age_days": 3,
    "ats": "greenhouse"
   },
   {
-   "company": "Verkada",
+   "company": "Optiver",
    "rank": null,
-   "sector": "Internet of Things",
-   "title": "Backend Software Engineering Intern 2027",
-   "location": "San Mateo, CA United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
-   "age_days": 3,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Verkada",
-   "rank": null,
-   "sector": "Internet of Things",
-   "title": "Embedded Software Engineering Intern 2027",
-   "location": "San Mateo, CA United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
-   "age_days": 3,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Verkada",
-   "rank": null,
-   "sector": "Internet of Things",
-   "title": "Frontend Software Engineering Intern 2027",
-   "location": "San Mateo, CA United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
-   "age_days": 3,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Verkada",
-   "rank": null,
-   "sector": "Internet of Things",
-   "title": "Mobile Software Engineering Intern 2027",
-   "location": "San Mateo, CA United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
-   "age_days": 3,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Verkada",
-   "rank": null,
-   "sector": "Internet of Things",
-   "title": "Security Software Engineering Intern 2027",
-   "location": "San Mateo, CA United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
-   "age_days": 3,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Cerebras Systems",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "System Engineer Intern",
-   "location": "Sunnyvale, CA",
-   "is_us": true,
-   "url": "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
-   "age_days": 3,
-   "ats": "ashby"
-  },
-  {
-   "company": "Motional",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs)",
-   "location": "Singapore, Central, Singapore",
+   "sector": "Quantitative Finance",
+   "title": "2027 Shanghai FPGA Developer Summer Internship",
+   "location": "Shanghai, China",
    "is_us": false,
-   "url": "https://motional.com/open-positions/?gh_jid=8223062003#/8223062003",
+   "url": "https://www.optiver.com/join-us/jobs/8644364002/?gh_jid=8644364002",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Optiver",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "2027 Shanghai Machine Learning Engineer Summer Internship",
+   "location": "Shanghai, China",
+   "is_us": false,
+   "url": "https://www.optiver.com/join-us/jobs/8633966002/?gh_jid=8633966002",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Optiver",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "2027 Shanghai Software Developer Summer Internship",
+   "location": "Shanghai, China",
+   "is_us": false,
+   "url": "https://www.optiver.com/join-us/jobs/8623927002/?gh_jid=8623927002",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Optiver",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "Software Engineer Internship (2027 Start)",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "is_us": false,
+   "url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Optiver",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "Software Engineer Internship (2027 Start)",
+   "location": "London, England, United Kingdom",
+   "is_us": false,
+   "url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
    "age_days": 3,
    "ats": "greenhouse"
   },
@@ -632,222 +484,90 @@
    "ats": "smartrecruiters"
   },
   {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
-   "age_days": 4,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
-   "age_days": 4,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
-   "age_days": 4,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern",
-   "age_days": 4,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern",
-   "age_days": 4,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
-   "age_days": 4,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
-   "age_days": 4,
-   "ats": "custom"
-  },
-  {
-   "company": "Leidos Holdings",
-   "rank": 260,
-   "sector": "Technology",
-   "title": "Data Engineer Intern",
-   "location": "Fort Belvoir, VA",
-   "is_us": true,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704",
-   "age_days": 4,
-   "ats": "workday"
-  },
-  {
-   "company": "DoorDash",
-   "rank": 329,
-   "sector": "Technology",
-   "title": "Machine Learning Intern (Masters) - Summer 2027",
-   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
-   "age_days": 4,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "DoorDash",
-   "rank": 329,
-   "sector": "Technology",
-   "title": "Machine Learning Intern (PhD) - Summer 2027",
-   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
-   "age_days": 4,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "DoorDash",
-   "rank": 329,
-   "sector": "Technology",
-   "title": "Software Engineer, Intern - Labs (Summer 2027)",
-   "location": "San Francisco, CA; Sunnyvale, CA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
-   "age_days": 4,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "DoorDash",
-   "rank": 329,
-   "sector": "Technology",
-   "title": "Software Engineer, Intern (Summer 2027) - US",
-   "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
-   "age_days": 4,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "MongoDB",
+   "company": "Waymo",
    "rank": null,
-   "sector": "Data Infrastructure",
-   "title": "2027 - AI and People Transformation Intern, NYC",
-   "location": "New York City",
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+   "location": "Mountain View, California, United States",
    "is_us": true,
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
    "age_days": 4,
    "ats": "greenhouse"
   },
   {
-   "company": "MongoDB",
+   "company": "Verkada",
    "rank": null,
-   "sector": "Data Infrastructure",
-   "title": "2027 - Software Engineering Intern, AMER",
-   "location": "Austin; New York City; San Francisco",
+   "sector": "Internet of Things",
+   "title": "Backend Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
    "is_us": true,
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
    "age_days": 4,
    "ats": "greenhouse"
   },
   {
-   "company": "MongoDB",
+   "company": "Verkada",
    "rank": null,
-   "sector": "Data Infrastructure",
-   "title": "2027 - Summer Software Engineer Intern, Dublin",
-   "location": "Dublin",
-   "is_us": false,
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
+   "sector": "Internet of Things",
+   "title": "Embedded Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
    "age_days": 4,
    "ats": "greenhouse"
   },
   {
-   "company": "Riot Games",
+   "company": "Verkada",
    "rank": null,
-   "sector": "Gaming",
-   "title": "Machine Learning Engineering Intern (Masters/PhD) - Summer 2027",
-   "location": "Los Angeles, USA",
+   "sector": "Internet of Things",
+   "title": "Frontend Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
    "is_us": true,
-   "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
    "age_days": 4,
    "ats": "greenhouse"
   },
   {
-   "company": "Braze",
+   "company": "Verkada",
    "rank": null,
-   "sector": "Marketing Software",
-   "title": "Intern, Software Engineering",
-   "location": "New York City",
+   "sector": "Internet of Things",
+   "title": "Mobile Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
    "is_us": true,
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8301086",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
    "age_days": 4,
    "ats": "greenhouse"
   },
   {
-   "company": "Mercury",
+   "company": "Verkada",
    "rank": null,
-   "sector": "Financial Technology",
-   "title": "Software Engineering Intern - Summer 2027",
-   "location": "New York, NY or San Francisco, CA",
+   "sector": "Internet of Things",
+   "title": "Security Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
    "is_us": true,
-   "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
    "age_days": 4,
    "ats": "greenhouse"
+  },
+  {
+   "company": "Cerebras Systems",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "System Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "is_us": true,
+   "url": "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
+   "age_days": 4,
+   "ats": "ashby"
   },
   {
    "company": "Motional",
    "rank": null,
    "sector": "Automotive",
-   "title": "Machine Learning Internship, Behaviors Research",
+   "title": "Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs)",
    "location": "Singapore, Central, Singapore",
    "is_us": false,
-   "url": "https://motional.com/open-positions/?gh_jid=7600024003#/7600024003",
-   "age_days": 4,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, Generative AI Software Engineer",
-   "location": "San Diego, California, United States (9868 Scranton)",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "url": "https://motional.com/open-positions/?gh_jid=8223062003#/8223062003",
    "age_days": 4,
    "ats": "greenhouse"
   },
@@ -866,10 +586,10 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Software Development Engineer Intern - 2027, Shenzhen",
-   "location": "Shenzhen, CHN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
    "age_days": 5,
    "ats": "custom"
   },
@@ -877,10 +597,65 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Software Development Engineer Intern - 2027, Shanghai",
-   "location": "Shanghai, CHN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+   "age_days": 5,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
+   "age_days": 5,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern",
+   "age_days": 5,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern",
+   "age_days": 5,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
+   "age_days": 5,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
    "age_days": 5,
    "ats": "custom"
   },
@@ -907,277 +682,101 @@
    "ats": "smartrecruiters"
   },
   {
-   "company": "Leidos Holdings",
-   "rank": 260,
+   "company": "DoorDash",
+   "rank": 329,
    "sector": "Technology",
-   "title": "Systems Engineer Intern",
-   "location": "Fort Belvoir, VA",
+   "title": "Machine Learning Intern (Masters) - Summer 2027",
+   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
    "is_us": true,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Systems-Engineer-Intern_R-00197398",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
    "age_days": 5,
-   "ats": "workday"
+   "ats": "greenhouse"
   },
   {
-   "company": "Leidos Holdings",
-   "rank": 260,
+   "company": "DoorDash",
+   "rank": 329,
    "sector": "Technology",
-   "title": "Software Developer Intern",
-   "location": "Fort Belvoir, VA",
+   "title": "Machine Learning Intern (PhD) - Summer 2027",
+   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
    "is_us": true,
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Software-Developer-Intern_R-00197399-1",
-   "age_days": 5,
-   "ats": "workday"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Software Engineer Intern, AI Enablement (USA)",
-   "location": "San Francisco, CA, US; Seattle, WA, US",
-   "is_us": true,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
    "age_days": 5,
    "ats": "greenhouse"
   },
   {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
-   "location": "Mountain View, CA, USA",
+   "company": "DoorDash",
+   "rank": 329,
+   "sector": "Technology",
+   "title": "Software Engineer, Intern - Labs (Summer 2027)",
+   "location": "San Francisco, CA; Sunnyvale, CA",
    "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
    "age_days": 5,
    "ats": "greenhouse"
   },
   {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
-   "location": "San Francisco, California, USA",
+   "company": "DoorDash",
+   "rank": 329,
+   "sector": "Technology",
+   "title": "Software Engineer, Intern (Summer 2027) - US",
+   "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
    "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
    "age_days": 5,
    "ats": "greenhouse"
   },
   {
-   "company": "Waymo",
+   "company": "MongoDB",
    "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
-   "location": "Mountain View, California, United States",
+   "sector": "Data Infrastructure",
+   "title": "2027 - AI and People Transformation Intern, NYC",
+   "location": "New York City",
    "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
    "age_days": 5,
    "ats": "greenhouse"
   },
   {
-   "company": "Waymo",
+   "company": "MongoDB",
    "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-   "location": "San Francisco, CA, USA",
+   "sector": "Data Infrastructure",
+   "title": "2027 - Software Engineering Intern, AMER",
+   "location": "Austin; New York City; San Francisco",
    "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
    "age_days": 5,
    "ats": "greenhouse"
   },
   {
-   "company": "Waymo",
+   "company": "MongoDB",
    "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Perception, Machine Learning",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8227411",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
-   "location": "Mountain View, California, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
-   "location": "Mountain View, California, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, PhD, Data Science",
-   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
-   "location": "Mountain View, California, United States",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Waymo",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
-   "location": "Mountain View, CA, USA",
-   "is_us": true,
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Together AI",
-   "rank": null,
-   "sector": "Artificial Intelligence",
-   "title": "Systems Research Engineer Intern - GPU Programming (Summer 2027)",
-   "location": "San Francisco",
+   "sector": "Data Infrastructure",
+   "title": "2027 - Summer Software Engineer Intern, Dublin",
+   "location": "Dublin",
    "is_us": false,
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
    "age_days": 5,
    "ats": "greenhouse"
   },
   {
-   "company": "Schonfeld",
+   "company": "Riot Games",
    "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Platform Engineering Intern",
-   "location": "New York, New York, United States",
+   "sector": "Gaming",
+   "title": "Machine Learning Engineering Intern (Masters/PhD) - Summer 2027",
+   "location": "Los Angeles, USA",
    "is_us": true,
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171699",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
    "age_days": 5,
    "ats": "greenhouse"
   },
   {
-   "company": "Schonfeld",
+   "company": "Braze",
    "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Quantitative C++ Developer Intern",
-   "location": "Hong Kong, Hong Kong",
-   "is_us": false,
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8238451",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Schonfeld",
-   "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Software Engineering Intern",
-   "location": "Hong Kong, Hong Kong",
-   "is_us": false,
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Schonfeld",
-   "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Software Engineering Intern",
-   "location": "Singapore, Central, Singapore",
-   "is_us": false,
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+   "sector": "Marketing Software",
+   "title": "Intern, Software Engineering",
+   "location": "New York City",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8301086",
    "age_days": 5,
    "ats": "greenhouse"
   },
@@ -1215,15 +814,312 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Rockwell Automation",
-   "rank": 467,
-   "sector": "Industrials",
-   "title": "Co-op, Embedded Software Engineer (Jun - Dec 2027)",
-   "location": "United States of America Mayfield Heights",
+   "company": "Mercury",
+   "rank": null,
+   "sector": "Financial Technology",
+   "title": "Software Engineering Intern - Summer 2027",
+   "location": "New York, NY or San Francisco, CA",
    "is_us": true,
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473",
+   "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+   "age_days": 5,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Motional",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "Machine Learning Internship, Behaviors Research",
+   "location": "Singapore, Central, Singapore",
+   "is_us": false,
+   "url": "https://motional.com/open-positions/?gh_jid=7600024003#/7600024003",
+   "age_days": 5,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, Generative AI Software Engineer",
+   "location": "San Diego, California, United States (9868 Scranton)",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "age_days": 5,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Development Engineer Intern - 2027, Shenzhen",
+   "location": "Shenzhen, CHN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen",
    "age_days": 6,
-   "ats": "workday"
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Development Engineer Intern - 2027, Shanghai",
+   "location": "Shanghai, CHN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai",
+   "age_days": 6,
+   "ats": "custom"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Software Engineer Intern, AI Enablement (USA)",
+   "location": "San Francisco, CA, US; Seattle, WA, US",
+   "is_us": true,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8257205",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model)",
+   "location": "Mountain View, California, United States",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+   "location": "San Francisco, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8279620",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Perception, Machine Learning",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8227411",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineering, Onboard Software Integrity",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8234161",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model",
+   "location": "Mountain View, California, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221795",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Sys Intel & Machine Learning",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, MS/PhD, Software/ML Engineer, Simulation",
+   "location": "Mountain View, California, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221851",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, PhD, AI Foundations - Recipes",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8306841",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, PhD, Data Science",
+   "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8221956",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
+   "location": "Mountain View, California, United States",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8262154",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Waymo",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "2027 Summer Intern, PhD, Machine Learning Research, Planning/Prediction",
+   "location": "Mountain View, CA, USA",
+   "is_us": true,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8237997",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Together AI",
+   "rank": null,
+   "sector": "Artificial Intelligence",
+   "title": "Systems Research Engineer Intern - GPU Programming (Summer 2027)",
+   "location": "San Francisco",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Schonfeld",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "2027 Platform Engineering Intern",
+   "location": "New York, New York, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171699",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Schonfeld",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "2027 Quantitative C++ Developer Intern",
+   "location": "Hong Kong, Hong Kong",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8238451",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Schonfeld",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "2027 Software Engineering Intern",
+   "location": "Hong Kong, Hong Kong",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
+   "age_days": 6,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Schonfeld",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "2027 Software Engineering Intern",
+   "location": "Singapore, Central, Singapore",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+   "age_days": 6,
+   "ats": "greenhouse"
   },
   {
    "company": "Amazon",
@@ -1233,7 +1129,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "custom"
   },
   {
@@ -1244,7 +1140,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "custom"
   },
   {
@@ -1255,7 +1151,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "custom"
   },
   {
@@ -1266,7 +1162,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "custom"
   },
   {
@@ -1277,7 +1173,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "custom"
   },
   {
@@ -1288,7 +1184,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "custom"
   },
   {
@@ -1299,7 +1195,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "custom"
   },
   {
@@ -1310,7 +1206,7 @@
    "location": "Mountain View, California; San Francisco, California",
    "is_us": true,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1321,7 +1217,7 @@
    "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
    "is_us": true,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1332,7 +1228,7 @@
    "location": "Aarhus, Denmark",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1343,7 +1239,7 @@
    "location": "Amsterdam, Netherlands",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1354,7 +1250,7 @@
    "location": "Belgrade, Serbia",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1365,7 +1261,7 @@
    "location": "Berlin, Germany",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1376,7 +1272,7 @@
    "location": "London, United Kingdom",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1387,7 +1283,7 @@
    "location": "In-Office",
    "is_us": false,
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1398,7 +1294,7 @@
    "location": "In-Office",
    "is_us": false,
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1409,7 +1305,7 @@
    "location": "In-Office",
    "is_us": false,
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1420,7 +1316,7 @@
    "location": "London,England,United Kingdom",
    "is_us": false,
    "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1431,7 +1327,7 @@
    "location": "BLANK,BLANK,Multiple Locations",
    "is_us": false,
    "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1442,7 +1338,7 @@
    "location": "Montreal,Quebec,Canada",
    "is_us": false,
    "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1453,7 +1349,7 @@
    "location": "United States",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/singlestore/jobs/8154399",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1464,7 +1360,7 @@
    "location": "United States",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205514",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1475,7 +1371,7 @@
    "location": "In-Office",
    "is_us": false,
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1486,7 +1382,7 @@
    "location": "In-Office",
    "is_us": false,
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1497,7 +1393,7 @@
    "location": "In-Office",
    "is_us": false,
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1508,7 +1404,7 @@
    "location": "Bengaluru, Karnataka, India",
    "is_us": false,
    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004",
-   "age_days": 8,
+   "age_days": 9,
    "ats": "greenhouse"
   },
   {
@@ -1519,7 +1415,7 @@
    "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern",
-   "age_days": 9,
+   "age_days": 10,
    "ats": "custom"
   },
   {
@@ -1530,7 +1426,7 @@
    "location": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
-   "age_days": 10,
+   "age_days": 11,
    "ats": "custom"
   },
   {
@@ -1541,7 +1437,7 @@
    "location": "San Francisco, California, United States",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-   "age_days": 10,
+   "age_days": 11,
    "ats": "greenhouse"
   },
   {
@@ -1552,7 +1448,7 @@
    "location": "San Francisco, California, United States",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
-   "age_days": 10,
+   "age_days": 11,
    "ats": "greenhouse"
   },
   {
@@ -1563,8 +1459,19 @@
    "location": "Barcelona, Spain",
    "is_us": false,
    "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004",
-   "age_days": 10,
+   "age_days": 11,
    "ats": "greenhouse"
+  },
+  {
+   "company": "Visa",
+   "rank": 119,
+   "sector": "Business Services",
+   "title": "Software Engineer Intern",
+   "location": "SE - Stockholm, Sweden",
+   "is_us": false,
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/SE---Stockholm-Sweden/Software-Engineer-Intern_REF090703W",
+   "age_days": 12,
+   "ats": "workday"
   },
   {
    "company": "Oscar Health",
@@ -1574,347 +1481,6 @@
    "location": "New York, New York, United States",
    "is_us": true,
    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8407472",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Robinhood",
-   "rank": null,
-   "sector": "Financial Technology",
-   "title": "Software Engineering Intern, iOS (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Roblox",
-   "rank": null,
-   "sector": "Gaming",
-   "title": "[2027] Data Scientist - PhD Intern",
-   "location": "San Mateo, CA, United States",
-   "is_us": true,
-   "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Roblox",
-   "rank": null,
-   "sector": "Gaming",
-   "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
-   "location": "Vancouver, British Columbia, Canada",
-   "is_us": false,
-   "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Virtu Financial",
-   "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Internship - Software Engineer",
-   "location": "Dublin, Ireland",
-   "is_us": false,
-   "url": "https://job-boards.greenhouse.io/virtu/jobs/8551566002",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Virtu Financial",
-   "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "2027 Internship \u2013 Software Engineer",
-   "location": "Singapore",
-   "is_us": false,
-   "url": "https://job-boards.greenhouse.io/virtu/jobs/5513756002",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Skydio",
-   "rank": null,
-   "sector": "Robotics",
-   "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
-   "location": "San Mateo, California, United States",
-   "is_us": true,
-   "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
-   "age_days": 11,
-   "ats": "ashby"
-  },
-  {
-   "company": "Formlabs",
-   "rank": null,
-   "sector": "Hardware",
-   "title": "Business Systems Engineer Intern (Summer 2027)",
-   "location": "Somerville, MA",
-   "is_us": true,
-   "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Varda Space Industries",
-   "rank": null,
-   "sector": "Aerospace",
-   "title": "Flight Software Internship - Summer 2027",
-   "location": "El Segundo, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Varda Space Industries",
-   "rank": null,
-   "sector": "Aerospace",
-   "title": "Site Reliability Internship - Spring 2027",
-   "location": "El Segundo, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Varda Space Industries",
-   "rank": null,
-   "sector": "Aerospace",
-   "title": "Site Reliability Internship - Summer 2027",
-   "location": "El Segundo, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, AI Application Engineer",
-   "location": "Folsom, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, AI Storage Systems Engineering",
-   "location": "San Jose, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, AI System Architecture Research Scientist",
-   "location": "San Jose, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, Architecture Research Engineer (Agentic AI Workload Characterization)",
-   "location": "San Jose, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)",
-   "location": "San Jose, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, ML Compiler (Kernel Auto-Tuning)",
-   "location": "San Jose, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, SSD Firmware Development",
-   "location": "San Jose, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, SSD Firmware Engineer",
-   "location": "San Jose, California, United States",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
-   "age_days": 11,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Dev Engineer Intern",
-   "location": "San Jose, San Jose, CRI",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
-   "age_days": 12,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Critical Infrastructure Engineer Intern, Fielding Engineering",
-   "location": "Jakarta, JABODETABEK, IDN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering",
-   "age_days": 12,
-   "ats": "custom"
-  },
-  {
-   "company": "Apple",
-   "rank": 4,
-   "sector": "Technology",
-   "title": "Internship - Machine Learning Research",
-   "location": "France",
-   "is_us": false,
-   "url": "https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research",
-   "age_days": 12,
-   "ats": "custom"
-  },
-  {
-   "company": "Apple",
-   "rank": 4,
-   "sector": "Technology",
-   "title": "Internship - Machine Learning Research",
-   "location": "France",
-   "is_us": false,
-   "url": "https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research",
-   "age_days": 12,
-   "ats": "custom"
-  },
-  {
-   "company": "Capital One Financial",
-   "rank": 63,
-   "sector": "Financials",
-   "title": "Current PhD - Data Science Internship - Summer 2027",
-   "location": "8 Locations",
-   "is_us": null,
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1",
-   "age_days": 12,
-   "ats": "workday"
-  },
-  {
-   "company": "Capital One Financial",
-   "rank": 63,
-   "sector": "Financials",
-   "title": "Current Master's - Data Science Internship - Summer 2027",
-   "location": "8 Locations",
-   "is_us": null,
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1",
-   "age_days": 12,
-   "ats": "workday"
-  },
-  {
-   "company": "Netflix",
-   "rank": 105,
-   "sector": "Media",
-   "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
-   "location": "Los Gatos, California, United States of America",
-   "is_us": true,
-   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-   "age_days": 12,
-   "ats": "custom"
-  },
-  {
-   "company": "Netflix",
-   "rank": 105,
-   "sector": "Media",
-   "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
-   "location": "Los Gatos, California, United States of America",
-   "is_us": true,
-   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
-   "age_days": 12,
-   "ats": "custom"
-  },
-  {
-   "company": "Epic Games",
-   "rank": null,
-   "sector": "Gaming",
-   "title": "AI Programmer Intern",
-   "location": "Cary,North Carolina,United States",
-   "is_us": true,
-   "url": "https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004",
-   "age_days": 12,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Zoox",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "PhD Data Scientist Intern [Summer 2027]",
-   "location": "Foster City, CA",
-   "is_us": true,
-   "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
-   "age_days": 12,
-   "ats": "lever"
-  },
-  {
-   "company": "Snorkel AI",
-   "rank": null,
-   "sector": "Artificial Intelligence",
-   "title": "Research Internship \u2014 Human AI Systems",
-   "location": "San Francisco, CA (Hybrid)",
-   "is_us": false,
-   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
-   "age_days": 12,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Tower Research Capital",
-   "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "Stagiaire en d\u00e9veloppement de logiciels (\u00e9t\u00e9 2027) / Software Developer Intern (Summer 2027)",
-   "location": "Montreal",
-   "is_us": false,
-   "url": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
-   "age_days": 12,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "PDT Partners",
-   "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "Summer 2027 Software Engineering Intern",
-   "location": "New York, NY",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/pdtpartners/jobs/8077685",
    "age_days": 12,
    "ats": "greenhouse"
   },
@@ -1930,6 +1496,39 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Robinhood",
+   "rank": null,
+   "sector": "Financial Technology",
+   "title": "Software Engineering Intern, iOS (Summer 2027)",
+   "location": "Menlo Park, CA",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Roblox",
+   "rank": null,
+   "sector": "Gaming",
+   "title": "[2027] Data Scientist - PhD Intern",
+   "location": "San Mateo, CA, United States",
+   "is_us": true,
+   "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Roblox",
+   "rank": null,
+   "sector": "Gaming",
+   "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+   "location": "Vancouver, British Columbia, Canada",
+   "is_us": false,
+   "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
    "company": "Lucid Motors",
    "rank": null,
    "sector": "Automotive",
@@ -1941,6 +1540,292 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Virtu Financial",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "2027 Internship - Software Engineer",
+   "location": "Dublin, Ireland",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/8551566002",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Virtu Financial",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "2027 Internship \u2013 Software Engineer",
+   "location": "Singapore",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/5513756002",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Skydio",
+   "rank": null,
+   "sector": "Robotics",
+   "title": "Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ)",
+   "location": "San Mateo, California, United States",
+   "is_us": true,
+   "url": "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb",
+   "age_days": 12,
+   "ats": "ashby"
+  },
+  {
+   "company": "Formlabs",
+   "rank": null,
+   "sector": "Hardware",
+   "title": "Business Systems Engineer Intern (Summer 2027)",
+   "location": "Somerville, MA",
+   "is_us": true,
+   "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Varda Space Industries",
+   "rank": null,
+   "sector": "Aerospace",
+   "title": "Flight Software Internship - Summer 2027",
+   "location": "El Segundo, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Varda Space Industries",
+   "rank": null,
+   "sector": "Aerospace",
+   "title": "Site Reliability Internship - Spring 2027",
+   "location": "El Segundo, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Varda Space Industries",
+   "rank": null,
+   "sector": "Aerospace",
+   "title": "Site Reliability Internship - Summer 2027",
+   "location": "El Segundo, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, AI Application Engineer",
+   "location": "Folsom, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, AI Storage Systems Engineering",
+   "location": "San Jose, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, AI System Architecture Research Scientist",
+   "location": "San Jose, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, Architecture Research Engineer (Agentic AI Workload Characterization)",
+   "location": "San Jose, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, Architecture Research Engineer (MoE Placement for Serving at Scale)",
+   "location": "San Jose, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, ML Compiler (Kernel Auto-Tuning)",
+   "location": "San Jose, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, SSD Firmware Development",
+   "location": "San Jose, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, SSD Firmware Engineer",
+   "location": "San Jose, California, United States",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Dev Engineer Intern",
+   "location": "San Jose, San Jose, CRI",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+   "age_days": 13,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Critical Infrastructure Engineer Intern, Fielding Engineering",
+   "location": "Jakarta, JABODETABEK, IDN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering",
+   "age_days": 13,
+   "ats": "custom"
+  },
+  {
+   "company": "Apple",
+   "rank": 4,
+   "sector": "Technology",
+   "title": "Internship - Machine Learning Research",
+   "location": "France",
+   "is_us": false,
+   "url": "https://jobs.apple.com/en-us/details/200697022/internship-machine-learning-research",
+   "age_days": 13,
+   "ats": "custom"
+  },
+  {
+   "company": "Apple",
+   "rank": 4,
+   "sector": "Technology",
+   "title": "Internship - Machine Learning Research",
+   "location": "France",
+   "is_us": false,
+   "url": "https://jobs.apple.com/en-us/details/200697019/internship-machine-learning-research",
+   "age_days": 13,
+   "ats": "custom"
+  },
+  {
+   "company": "Capital One Financial",
+   "rank": 63,
+   "sector": "Financials",
+   "title": "Current PhD - Data Science Internship - Summer 2027",
+   "location": "8 Locations",
+   "is_us": null,
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1",
+   "age_days": 13,
+   "ats": "workday"
+  },
+  {
+   "company": "Capital One Financial",
+   "rank": 63,
+   "sector": "Financials",
+   "title": "Current Master's - Data Science Internship - Summer 2027",
+   "location": "8 Locations",
+   "is_us": null,
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1",
+   "age_days": 13,
+   "ats": "workday"
+  },
+  {
+   "company": "Epic Games",
+   "rank": null,
+   "sector": "Gaming",
+   "title": "AI Programmer Intern",
+   "location": "Cary,North Carolina,United States",
+   "is_us": true,
+   "url": "https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004",
+   "age_days": 13,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Zoox",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "PhD Data Scientist Intern [Summer 2027]",
+   "location": "Foster City, CA",
+   "is_us": true,
+   "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+   "age_days": 13,
+   "ats": "lever"
+  },
+  {
+   "company": "Snorkel AI",
+   "rank": null,
+   "sector": "Artificial Intelligence",
+   "title": "Research Internship \u2014 Human AI Systems",
+   "location": "San Francisco, CA (Hybrid)",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+   "age_days": 13,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Tower Research Capital",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "Stagiaire en d\u00e9veloppement de logiciels (\u00e9t\u00e9 2027) / Software Developer Intern (Summer 2027)",
+   "location": "Montreal",
+   "is_us": false,
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
+   "age_days": 13,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "PDT Partners",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "Summer 2027 Software Engineering Intern",
+   "location": "New York, NY",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/pdtpartners/jobs/8077685",
+   "age_days": 13,
+   "ats": "greenhouse"
+  },
+  {
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
@@ -1948,7 +1833,7 @@
    "location": "Berlin, Berlin, DEU",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2",
-   "age_days": 16,
+   "age_days": 17,
    "ats": "custom"
   },
   {
@@ -1959,7 +1844,7 @@
    "location": "San Jose, CA",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4724521006",
-   "age_days": 16,
+   "age_days": 17,
    "ats": "greenhouse"
   },
   {
@@ -1970,7 +1855,7 @@
    "location": "Dublin, IE",
    "is_us": false,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -1981,7 +1866,7 @@
    "location": "Zurich, CH",
    "is_us": false,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -1992,7 +1877,7 @@
    "location": "Dublin, IE",
    "is_us": false,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138034",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -2003,7 +1888,7 @@
    "location": "Zurich, CH",
    "is_us": false,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214745",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -2014,7 +1899,7 @@
    "location": "Austin, Texas, United States; San Jose, California, United States",
    "is_us": true,
    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -2025,7 +1910,7 @@
    "location": "San Jose, California, United States",
    "is_us": true,
    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -2036,7 +1921,7 @@
    "location": "Austin, Texas, United States; San Jose, California, United States",
    "is_us": true,
    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -2047,7 +1932,7 @@
    "location": "Austin, Texas, United States; San Jose, California, United States",
    "is_us": true,
    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -2058,7 +1943,7 @@
    "location": "McLean, Virginia",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/appian/jobs/8041237",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -2069,7 +1954,7 @@
    "location": "Budapest, Hungary",
    "is_us": false,
    "url": "https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639",
-   "age_days": 17,
+   "age_days": 18,
    "ats": "greenhouse"
   },
   {
@@ -2080,7 +1965,7 @@
    "location": "Beijing, CHN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10612415/software-development-engineer-intern-2027-beijing",
-   "age_days": 18,
+   "age_days": 19,
    "ats": "custom"
   },
   {
@@ -2091,7 +1976,7 @@
    "location": "Paris",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b",
-   "age_days": 18,
+   "age_days": 19,
    "ats": "ashby"
   },
   {
@@ -2102,7 +1987,7 @@
    "location": "Paris",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2",
-   "age_days": 18,
+   "age_days": 19,
    "ats": "ashby"
   },
   {
@@ -2113,17 +1998,6 @@
    "location": "Paris",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b",
-   "age_days": 18,
-   "ats": "ashby"
-  },
-  {
-   "company": "Benchling",
-   "rank": null,
-   "sector": "Health Technology",
-   "title": "Software Engineer, Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "is_us": true,
-   "url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
    "age_days": 19,
    "ats": "ashby"
   },
@@ -2150,6 +2024,17 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Benchling",
+   "rank": null,
+   "sector": "Health Technology",
+   "title": "Software Engineer, Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "is_us": true,
+   "url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
+   "age_days": 20,
+   "ats": "ashby"
+  },
+  {
    "company": "Apple",
    "rank": 4,
    "sector": "Technology",
@@ -2157,30 +2042,8 @@
    "location": "United Kingdom",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200696199/software-engineering-intern-app-intelligence-experience",
-   "age_days": 22,
+   "age_days": 23,
    "ats": "custom"
-  },
-  {
-   "company": "Astranis",
-   "rank": null,
-   "sector": "Aerospace",
-   "title": "Embedded Software Developer, Network/Payload Intern (Summer 2027)",
-   "location": "San Francisco",
-   "is_us": false,
-   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704569006",
-   "age_days": 22,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Astranis",
-   "rank": null,
-   "sector": "Aerospace",
-   "title": "Embedded Software Developer, Network/Payload Intern (Winter 2027)",
-   "location": "San Francisco",
-   "is_us": false,
-   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704571006",
-   "age_days": 22,
-   "ats": "greenhouse"
   },
   {
    "company": "Lucid Motors",
@@ -2205,58 +2068,25 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Apple",
-   "rank": 4,
-   "sector": "Technology",
-   "title": "Software Engineering Intern (Full-Stack & AI Integration) - Shanghai",
-   "location": "China",
-   "is_us": false,
-   "url": "https://jobs.apple.com/en-us/details/200695373/software-engineering-intern-full-stack-ai-integration-shanghai",
-   "age_days": 24,
-   "ats": "custom"
-  },
-  {
-   "company": "Scale AI",
+   "company": "Astranis",
    "rank": null,
-   "sector": "Artificial Intelligence",
-   "title": "Machine Learning Research Intern (Summer 2027)",
-   "location": "New York, NY; San Francisco, CA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
-   "age_days": 24,
+   "sector": "Aerospace",
+   "title": "Embedded Software Developer, Network/Payload Intern (Summer 2027)",
+   "location": "San Francisco",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704569006",
+   "age_days": 23,
    "ats": "greenhouse"
   },
   {
-   "company": "Scale AI",
+   "company": "Astranis",
    "rank": null,
-   "sector": "Artificial Intelligence",
-   "title": "Software Engineering Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-   "age_days": 24,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Scale AI",
-   "rank": null,
-   "sector": "Artificial Intelligence",
-   "title": "Software Engineering Intern (Summer 2027)",
-   "location": "Doha, Qatar",
+   "sector": "Aerospace",
+   "title": "Embedded Software Developer, Network/Payload Intern (Winter 2027)",
+   "location": "San Francisco",
    "is_us": false,
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
-   "age_days": 24,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Tower Research Capital",
-   "rank": null,
-   "sector": "Quantitative Finance",
-   "title": "Stagiaire en machine learning / Machine Learning Intern",
-   "location": "Montreal",
-   "is_us": false,
-   "url": "https://www.tower-research.com/open-positions/?gh_jid=7077280",
-   "age_days": 24,
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704571006",
+   "age_days": 23,
    "ats": "greenhouse"
   },
   {
@@ -2275,17 +2105,6 @@
    "rank": null,
    "sector": "Financial Technology",
    "title": "Master's Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-   "age_days": 24,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Stripe",
-   "rank": null,
-   "sector": "Financial Technology",
-   "title": "Master's Machine Learning Engineer, Intern",
    "location": "San Francisco, New York City, Seattle",
    "is_us": true,
    "url": "https://stripe.com/jobs/search?gh_jid=8333074",
@@ -2296,10 +2115,10 @@
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
-   "title": "PhD Data Scientist, Intern",
+   "title": "Master's Machine Learning Engineer, Intern",
    "location": "Toronto",
    "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "age_days": 24,
    "ats": "greenhouse"
   },
@@ -2318,10 +2137,10 @@
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
-   "title": "PhD Machine Learning Engineer, Intern",
+   "title": "PhD Data Scientist, Intern",
    "location": "Toronto",
    "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
    "age_days": 24,
    "ats": "greenhouse"
   },
@@ -2340,10 +2159,10 @@
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
-   "title": "Software Engineer, Intern",
-   "location": "London",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "Toronto",
    "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "age_days": 24,
    "ats": "greenhouse"
   },
@@ -2355,6 +2174,17 @@
    "location": "Singapore",
    "is_us": false,
    "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+   "age_days": 24,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Stripe",
+   "rank": null,
+   "sector": "Financial Technology",
+   "title": "Software Engineer, Intern",
+   "location": "London",
+   "is_us": false,
+   "url": "https://stripe.com/jobs/search?gh_jid=8130867",
    "age_days": 24,
    "ats": "greenhouse"
   },
@@ -2450,11 +2280,66 @@
    "company": "Apple",
    "rank": 4,
    "sector": "Technology",
+   "title": "Software Engineering Intern (Full-Stack & AI Integration) - Shanghai",
+   "location": "China",
+   "is_us": false,
+   "url": "https://jobs.apple.com/en-us/details/200695373/software-engineering-intern-full-stack-ai-integration-shanghai",
+   "age_days": 25,
+   "ats": "custom"
+  },
+  {
+   "company": "Scale AI",
+   "rank": null,
+   "sector": "Artificial Intelligence",
+   "title": "Machine Learning Research Intern (Summer 2027)",
+   "location": "New York, NY; San Francisco, CA",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
+   "age_days": 25,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Scale AI",
+   "rank": null,
+   "sector": "Artificial Intelligence",
+   "title": "Software Engineering Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+   "age_days": 25,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Scale AI",
+   "rank": null,
+   "sector": "Artificial Intelligence",
+   "title": "Software Engineering Intern (Summer 2027)",
+   "location": "Doha, Qatar",
+   "is_us": false,
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
+   "age_days": 25,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Tower Research Capital",
+   "rank": null,
+   "sector": "Quantitative Finance",
+   "title": "Stagiaire en machine learning / Machine Learning Intern",
+   "location": "Montreal",
+   "is_us": false,
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=7077280",
+   "age_days": 25,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Apple",
+   "rank": 4,
+   "sector": "Technology",
    "title": "Software Engineering Intern, File Previewing & Editing (Quick Look and Preview)",
    "location": "France",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200695428/software-engineering-intern-file-previewing-editing-quick-look-and-preview",
-   "age_days": 25,
+   "age_days": 26,
    "ats": "custom"
   },
   {
@@ -2465,8 +2350,19 @@
    "location": "Austria",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200695289/cellular-rf-receiver-system-engineer-intern",
-   "age_days": 25,
+   "age_days": 26,
    "ats": "custom"
+  },
+  {
+   "company": "Visa",
+   "rank": 119,
+   "sector": "Business Services",
+   "title": "Software Engineer Intern",
+   "location": "PL - Warsaw, Poland",
+   "is_us": false,
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-1",
+   "age_days": 26,
+   "ats": "workday"
   },
   {
    "company": "Western Digital",
@@ -2476,7 +2372,7 @@
    "location": "Petaling Jaya, my",
    "is_us": false,
    "url": "https://jobs.smartrecruiters.com/westerndigital/744000161997959",
-   "age_days": 25,
+   "age_days": 26,
    "ats": "smartrecruiters"
   },
   {
@@ -2487,19 +2383,8 @@
    "location": "Hong Kong, Singapore, Japan",
    "is_us": false,
    "url": "https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002",
-   "age_days": 25,
+   "age_days": 26,
    "ats": "greenhouse"
-  },
-  {
-   "company": "Steel Dynamics",
-   "rank": 244,
-   "sector": "Materials",
-   "title": "Software Engineer Intern (Summer 2027)",
-   "location": "Toronto",
-   "is_us": false,
-   "url": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c",
-   "age_days": 27,
-   "ats": "ashby"
   },
   {
    "company": "Lightmatter",
@@ -2513,6 +2398,17 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Steel Dynamics",
+   "rank": 244,
+   "sector": "Materials",
+   "title": "Software Engineer Intern (Summer 2027)",
+   "location": "Toronto",
+   "is_us": false,
+   "url": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c",
+   "age_days": 28,
+   "ats": "ashby"
+  },
+  {
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
@@ -2520,7 +2416,7 @@
    "location": "Herndon, Virginia, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
-   "age_days": 28,
+   "age_days": 29,
    "ats": "custom"
   },
   {
@@ -2531,51 +2427,7 @@
    "location": "Umatilla, Oregon, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
-   "age_days": 28,
-   "ats": "custom"
-  },
-  {
-   "company": "Snowflake",
-   "rank": null,
-   "sector": "Data Infrastructure",
-   "title": "Software Engineer Intern - Zurich (2027)",
-   "location": "CH-Zurich-Observe",
-   "is_us": false,
-   "url": "https://jobs.ashbyhq.com/snowflake/26a0ae52-97a6-4a46-9216-3c382570d89b",
    "age_days": 29,
-   "ats": "ashby"
-  },
-  {
-   "company": "Appian",
-   "rank": null,
-   "sector": "Enterprise Software",
-   "title": "Information Security Engineer Intern",
-   "location": "McLean, Virginia",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/appian/jobs/8088496",
-   "age_days": 29,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Apple",
-   "rank": 4,
-   "sector": "Technology",
-   "title": "Camera Software (Intern)",
-   "location": "United Kingdom",
-   "is_us": false,
-   "url": "https://jobs.apple.com/en-us/details/200694477/camera-software-intern",
-   "age_days": 30,
-   "ats": "custom"
-  },
-  {
-   "company": "Apple",
-   "rank": 4,
-   "sector": "Technology",
-   "title": "Internship - Software Development Intern - Core OS",
-   "location": "Czechia",
-   "is_us": false,
-   "url": "https://jobs.apple.com/en-us/details/200694476/internship-software-development-intern-core-os",
-   "age_days": 30,
    "ats": "custom"
   },
   {
@@ -2634,59 +2486,59 @@
    "ats": "workday"
   },
   {
-   "company": "Analog Devices",
-   "rank": 396,
-   "sector": "Technology",
-   "title": "Software QA Intern",
-   "location": "Spain, Valencia, Cortes Valencianas",
+   "company": "Visa",
+   "rank": 119,
+   "sector": "Business Services",
+   "title": "Software Engineering Internship",
+   "location": "SG - Singapore",
    "is_us": false,
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Software-QA-Intern_R267125",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/SG---Singapore/Software-Engineering-Internship_REF089737W",
    "age_days": 30,
    "ats": "workday"
   },
   {
-   "company": "Analog Devices",
-   "rank": 396,
-   "sector": "Technology",
-   "title": "Embedded Software Engineer Intern",
-   "location": "3 Locations",
-   "is_us": null,
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132",
+   "company": "Snowflake",
+   "rank": null,
+   "sector": "Data Infrastructure",
+   "title": "Software Engineer Intern - Zurich (2027)",
+   "location": "CH-Zurich-Observe",
+   "is_us": false,
+   "url": "https://jobs.ashbyhq.com/snowflake/26a0ae52-97a6-4a46-9216-3c382570d89b",
    "age_days": 30,
-   "ats": "workday"
+   "ats": "ashby"
   },
   {
-   "company": "Analog Devices",
-   "rank": 396,
-   "sector": "Technology",
-   "title": "Software Tools Engineering Intern",
-   "location": "United Kingdom, Edinburgh, SC, Freer",
+   "company": "Appian",
+   "rank": null,
+   "sector": "Enterprise Software",
+   "title": "Information Security Engineer Intern",
+   "location": "McLean, Virginia",
    "is_us": true,
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128",
+   "url": "https://job-boards.greenhouse.io/appian/jobs/8088496",
    "age_days": 30,
-   "ats": "workday"
+   "ats": "greenhouse"
   },
   {
-   "company": "Rockwell Automation",
-   "rank": 467,
-   "sector": "Industrials",
-   "title": "Intern, Firmware Engineering",
-   "location": "Milwaukee, Wisconsin, United States",
-   "is_us": true,
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Firmware-Engineering_R26-7922",
-   "age_days": 30,
-   "ats": "workday"
+   "company": "Apple",
+   "rank": 4,
+   "sector": "Technology",
+   "title": "Camera Software (Intern)",
+   "location": "United Kingdom",
+   "is_us": false,
+   "url": "https://jobs.apple.com/en-us/details/200694477/camera-software-intern",
+   "age_days": 31,
+   "ats": "custom"
   },
   {
-   "company": "Rockwell Automation",
-   "rank": 467,
-   "sector": "Industrials",
-   "title": "Intern, Application Engineer",
-   "location": "2 Locations",
-   "is_us": null,
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Milwaukee-Wisconsin-United-States/Intern--Application-Engineer_R26-7707",
-   "age_days": 30,
-   "ats": "workday"
+   "company": "Apple",
+   "rank": 4,
+   "sector": "Technology",
+   "title": "Internship - Software Development Intern - Core OS",
+   "location": "Czechia",
+   "is_us": false,
+   "url": "https://jobs.apple.com/en-us/details/200694476/internship-software-development-intern-core-os",
+   "age_days": 31,
+   "ats": "custom"
   },
   {
    "company": "Zoox",
@@ -2696,7 +2548,7 @@
    "location": "Foster City, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
-   "age_days": 30,
+   "age_days": 31,
    "ats": "lever"
   },
   {
@@ -2707,7 +2559,7 @@
    "location": "San Francisco",
    "is_us": false,
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705652006",
-   "age_days": 30,
+   "age_days": 31,
    "ats": "greenhouse"
   },
   {
@@ -2718,7 +2570,7 @@
    "location": "San Francisco",
    "is_us": false,
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4704598006",
-   "age_days": 30,
+   "age_days": 31,
    "ats": "greenhouse"
   },
   {
@@ -2729,7 +2581,7 @@
    "location": "San Francisco",
    "is_us": false,
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4704595006",
-   "age_days": 30,
+   "age_days": 31,
    "ats": "greenhouse"
   },
   {
@@ -2740,7 +2592,7 @@
    "location": "San Francisco, CA",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705214006",
-   "age_days": 30,
+   "age_days": 31,
    "ats": "greenhouse"
   },
   {
@@ -2751,7 +2603,7 @@
    "location": "San Francisco, CA",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705610006",
-   "age_days": 30,
+   "age_days": 31,
    "ats": "greenhouse"
   },
   {
@@ -2762,7 +2614,7 @@
    "location": "San Francisco",
    "is_us": false,
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4715989006",
-   "age_days": 30,
+   "age_days": 31,
    "ats": "greenhouse"
   },
   {
@@ -2773,7 +2625,7 @@
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship",
-   "age_days": 31,
+   "age_days": 32,
    "ats": "custom"
   },
   {
@@ -2784,7 +2636,7 @@
    "location": "Luxembourg, LUX",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10602204/data-engineer-internship",
-   "age_days": 31,
+   "age_days": 32,
    "ats": "custom"
   },
   {
@@ -2795,7 +2647,7 @@
    "location": "PL-Warsaw-Lixa C",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c",
-   "age_days": 31,
+   "age_days": 32,
    "ats": "ashby"
   },
   {
@@ -2806,7 +2658,7 @@
    "location": "PL-Warsaw-Lixa C",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7",
-   "age_days": 31,
+   "age_days": 32,
    "ats": "ashby"
   },
   {
@@ -2817,7 +2669,7 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200694023/rfhw-systems-engineer-intern-shanghai-or-shenzhen",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "custom"
   },
   {
@@ -2828,7 +2680,7 @@
    "location": "San Jose, us",
    "is_us": false,
    "url": "https://jobs.smartrecruiters.com/westerndigital/744000160975819",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "smartrecruiters"
   },
   {
@@ -2839,7 +2691,7 @@
    "location": "Toronto, Canada",
    "is_us": false,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2850,7 +2702,7 @@
    "location": "Toronto, Canada",
    "is_us": false,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2861,7 +2713,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2872,7 +2724,7 @@
    "location": "San Francisco, CA",
    "is_us": true,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2883,7 +2735,7 @@
    "location": "Toronto, Canada",
    "is_us": false,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2894,7 +2746,7 @@
    "location": "Longueuil, Canada",
    "is_us": false,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2905,7 +2757,7 @@
    "location": "San Francisco, CA",
    "is_us": true,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2916,7 +2768,7 @@
    "location": "Toronto, Canada",
    "is_us": false,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2927,7 +2779,7 @@
    "location": "Mexico City, Mexico",
    "is_us": false,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2938,7 +2790,7 @@
    "location": "Toronto, Canada",
    "is_us": false,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2949,7 +2801,7 @@
    "location": "Toronto, Canada",
    "is_us": false,
    "url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "greenhouse"
   },
   {
@@ -2960,7 +2812,7 @@
    "location": "Denver, CO",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "lever"
   },
   {
@@ -2971,7 +2823,7 @@
    "location": "San Jose",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "ashby"
   },
   {
@@ -2982,7 +2834,7 @@
    "location": "San Mateo, California, United States",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "ashby"
   },
   {
@@ -2993,7 +2845,7 @@
    "location": "San Mateo, California, United States",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03",
-   "age_days": 32,
+   "age_days": 33,
    "ats": "ashby"
   },
   {
@@ -3004,7 +2856,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://boards.greenhouse.io/point72/jobs/8885299002?gh_jid=8885299002",
-   "age_days": 33,
+   "age_days": 34,
    "ats": "greenhouse"
   },
   {
@@ -3015,7 +2867,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002",
-   "age_days": 33,
+   "age_days": 34,
    "ats": "greenhouse"
   },
   {
@@ -3026,7 +2878,7 @@
    "location": "New York",
    "is_us": true,
    "url": "https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002",
-   "age_days": 33,
+   "age_days": 34,
    "ats": "greenhouse"
   },
   {
@@ -3037,7 +2889,7 @@
    "location": "New York",
    "is_us": true,
    "url": "https://boards.greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002",
-   "age_days": 33,
+   "age_days": 34,
    "ats": "greenhouse"
   },
   {
@@ -3048,7 +2900,7 @@
    "location": "New York",
    "is_us": true,
    "url": "https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002",
-   "age_days": 33,
+   "age_days": 34,
    "ats": "greenhouse"
   },
   {
@@ -3059,7 +2911,7 @@
    "location": "Foster City, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
-   "age_days": 35,
+   "age_days": 36,
    "ats": "lever"
   },
   {
@@ -3070,7 +2922,7 @@
    "location": "Hsinchu City, TWN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10598506/cloud-hardware-dev-engineer-intern",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "custom"
   },
   {
@@ -3081,7 +2933,7 @@
    "location": "Taipei City, TWN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10598501/cloud-hardware-dev-engineer-intern",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "custom"
   },
   {
@@ -3092,7 +2944,7 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200691508/apple-applied-ai-software-engineering-intern-finance-gbs-shanghai",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "custom"
   },
   {
@@ -3103,7 +2955,7 @@
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "is_us": true,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "greenhouse"
   },
   {
@@ -3114,7 +2966,7 @@
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "is_us": true,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "greenhouse"
   },
   {
@@ -3125,7 +2977,7 @@
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "is_us": true,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "greenhouse"
   },
   {
@@ -3136,7 +2988,7 @@
    "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
    "is_us": true,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "greenhouse"
   },
   {
@@ -3147,7 +2999,7 @@
    "location": "Toronto, ON, CA",
    "is_us": true,
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "greenhouse"
   },
   {
@@ -3158,7 +3010,7 @@
    "location": "New York, New York",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "ashby"
   },
   {
@@ -3169,7 +3021,7 @@
    "location": "New York, New York",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "ashby"
   },
   {
@@ -3180,7 +3032,7 @@
    "location": "Foster City, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "lever"
   },
   {
@@ -3191,7 +3043,7 @@
    "location": "Paris",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "ashby"
   },
   {
@@ -3202,7 +3054,7 @@
    "location": "San Jose",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "ashby"
   },
   {
@@ -3213,7 +3065,7 @@
    "location": "Los Angeles, California",
    "is_us": true,
    "url": "https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "lever"
   },
   {
@@ -3224,7 +3076,7 @@
    "location": "Palo Alto, California",
    "is_us": true,
    "url": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "lever"
   },
   {
@@ -3235,7 +3087,7 @@
    "location": "Ghent, Belgium",
    "is_us": false,
    "url": "https://jobs.lever.co/matchgroup/72a9642b-a289-4c49-bc9b-53880c1dc870",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "lever"
   },
   {
@@ -3246,7 +3098,7 @@
    "location": "San Francisco, California",
    "is_us": true,
    "url": "https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "lever"
   },
   {
@@ -3257,7 +3109,7 @@
    "location": "Los Angeles, California",
    "is_us": true,
    "url": "https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "lever"
   },
   {
@@ -3268,7 +3120,7 @@
    "location": "Palo Alto, California",
    "is_us": true,
    "url": "https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72",
-   "age_days": 36,
+   "age_days": 37,
    "ats": "lever"
   },
   {
@@ -3279,7 +3131,7 @@
    "location": "London, United Kingdom",
    "is_us": false,
    "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e",
-   "age_days": 37,
+   "age_days": 38,
    "ats": "lever"
   },
   {
@@ -3290,7 +3142,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
-   "age_days": 37,
+   "age_days": 38,
    "ats": "lever"
   },
   {
@@ -3301,7 +3153,7 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200690042/software-engineer-intern-full-stack-ai-agents-shanghai",
-   "age_days": 38,
+   "age_days": 39,
    "ats": "custom"
   },
   {
@@ -3312,7 +3164,7 @@
    "location": "San Francisco, CA \u2022 New York, NY",
    "is_us": true,
    "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
-   "age_days": 38,
+   "age_days": 39,
    "ats": "greenhouse"
   },
   {
@@ -3323,7 +3175,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
-   "age_days": 38,
+   "age_days": 39,
    "ats": "lever"
   },
   {
@@ -3334,7 +3186,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
-   "age_days": 38,
+   "age_days": 39,
    "ats": "lever"
   },
   {
@@ -3345,7 +3197,7 @@
    "location": "San Jose",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
-   "age_days": 38,
+   "age_days": 39,
    "ats": "ashby"
   },
   {
@@ -3356,7 +3208,7 @@
    "location": "San Francisco",
    "is_us": false,
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5271149007",
-   "age_days": 39,
+   "age_days": 40,
    "ats": "greenhouse"
   },
   {
@@ -3367,7 +3219,7 @@
    "location": "Chicago Office",
    "is_us": false,
    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242063007",
-   "age_days": 39,
+   "age_days": 40,
    "ats": "greenhouse"
   },
   {
@@ -3378,7 +3230,7 @@
    "location": "Toronto, Ontario, CAN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
-   "age_days": 40,
+   "age_days": 41,
    "ats": "custom"
   },
   {
@@ -3389,7 +3241,7 @@
    "location": "Switzerland",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200692868/ai-research-intern-foundation-models-multimodal-intelligence",
-   "age_days": 40,
+   "age_days": 41,
    "ats": "custom"
   },
   {
@@ -3400,7 +3252,7 @@
    "location": "Santa Clara, California",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249749",
-   "age_days": 41,
+   "age_days": 42,
    "ats": "greenhouse"
   },
   {
@@ -3411,7 +3263,7 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4470048009",
-   "age_days": 42,
+   "age_days": 43,
    "ats": "greenhouse"
   },
   {
@@ -3422,7 +3274,7 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4472147009",
-   "age_days": 42,
+   "age_days": 43,
    "ats": "greenhouse"
   },
   {
@@ -3433,7 +3285,7 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4471972009",
-   "age_days": 42,
+   "age_days": 43,
    "ats": "greenhouse"
   },
   {
@@ -3444,7 +3296,7 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4469762009",
-   "age_days": 42,
+   "age_days": 43,
    "ats": "greenhouse"
   },
   {
@@ -3455,7 +3307,7 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4472002009",
-   "age_days": 42,
+   "age_days": 43,
    "ats": "greenhouse"
   },
   {
@@ -3466,7 +3318,7 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4473550009",
-   "age_days": 42,
+   "age_days": 43,
    "ats": "greenhouse"
   },
   {
@@ -3477,7 +3329,7 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4473568009",
-   "age_days": 42,
+   "age_days": 43,
    "ats": "greenhouse"
   },
   {
@@ -3488,7 +3340,7 @@
    "location": "Redmond, WA",
    "is_us": true,
    "url": "https://careers.nintendo.com/?gh_jid=4469778009",
-   "age_days": 42,
+   "age_days": 43,
    "ats": "greenhouse"
   },
   {
@@ -3499,7 +3351,7 @@
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10593322/business-developer-intern-early-careers-2027",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "custom"
   },
   {
@@ -3510,7 +3362,7 @@
    "location": "Munich, Bavaria, DEU",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "custom"
   },
   {
@@ -3521,7 +3373,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "custom"
   },
   {
@@ -3532,7 +3384,7 @@
    "location": "Hybrid - San Francisco, CA",
    "is_us": true,
    "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "greenhouse"
   },
   {
@@ -3543,7 +3395,7 @@
    "location": "Foster City, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "lever"
   },
   {
@@ -3554,7 +3406,7 @@
    "location": "Foster City, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "lever"
   },
   {
@@ -3565,7 +3417,7 @@
    "location": "Foster City, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "lever"
   },
   {
@@ -3576,7 +3428,7 @@
    "location": "Singapore",
    "is_us": false,
    "url": "https://www.tower-research.com/open-positions/?gh_jid=8299894",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "greenhouse"
   },
   {
@@ -3587,7 +3439,7 @@
    "location": "Austin, Texas, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
-   "age_days": 44,
+   "age_days": 45,
    "ats": "custom"
   },
   {
@@ -3598,7 +3450,7 @@
    "location": "Haifa, Haifa, ISR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel",
-   "age_days": 44,
+   "age_days": 45,
    "ats": "custom"
   },
   {
@@ -3609,7 +3461,7 @@
    "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
-   "age_days": 44,
+   "age_days": 45,
    "ats": "custom"
   },
   {
@@ -3620,7 +3472,7 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200689651/subject-matter-expert-data-science-intern",
-   "age_days": 44,
+   "age_days": 45,
    "ats": "custom"
   },
   {
@@ -3631,7 +3483,7 @@
    "location": "San Francisco, CA \u2022 New York, NY",
    "is_us": true,
    "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004",
-   "age_days": 45,
+   "age_days": 46,
    "ats": "greenhouse"
   },
   {
@@ -3642,7 +3494,7 @@
    "location": "Chicago Office",
    "is_us": false,
    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242196007",
-   "age_days": 45,
+   "age_days": 46,
    "ats": "greenhouse"
   },
   {
@@ -3653,7 +3505,7 @@
    "location": "Sao Paulo, Sao Paulo, BRA",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition",
-   "age_days": 46,
+   "age_days": 47,
    "ats": "custom"
   },
   {
@@ -3664,7 +3516,7 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200688974/engineering-intern-ai-ml-automation-for-hardware-shanghai",
-   "age_days": 46,
+   "age_days": 47,
    "ats": "custom"
   },
   {
@@ -3675,7 +3527,7 @@
    "location": "San Francisco, CA \u2022 New York, NY",
    "is_us": true,
    "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
-   "age_days": 46,
+   "age_days": 47,
    "ats": "greenhouse"
   },
   {
@@ -3686,7 +3538,7 @@
    "location": "San Francisco, CA \u2022 New York, NY",
    "is_us": true,
    "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
-   "age_days": 46,
+   "age_days": 47,
    "ats": "greenhouse"
   },
   {
@@ -3697,7 +3549,7 @@
    "location": "London, England",
    "is_us": false,
    "url": "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004",
-   "age_days": 46,
+   "age_days": 47,
    "ats": "greenhouse"
   },
   {
@@ -3708,7 +3560,7 @@
    "location": "San Francisco, CA \u2022 New York, NY",
    "is_us": true,
    "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
-   "age_days": 46,
+   "age_days": 47,
    "ats": "greenhouse"
   },
   {
@@ -3719,7 +3571,7 @@
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10588998/2027-software-dev-engineer-intern-embedded-systems-uk",
-   "age_days": 47,
+   "age_days": 48,
    "ats": "custom"
   },
   {
@@ -3730,7 +3582,7 @@
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10588762/2027-software-dev-engineer-intern-machine-learning-uk",
-   "age_days": 47,
+   "age_days": 48,
    "ats": "custom"
   },
   {
@@ -3741,7 +3593,7 @@
    "location": "Redmond, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
-   "age_days": 50,
+   "age_days": 51,
    "ats": "custom"
   },
   {
@@ -3752,7 +3604,7 @@
    "location": "SGP",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services",
-   "age_days": 50,
+   "age_days": 51,
    "ats": "custom"
   },
   {
@@ -3763,7 +3615,7 @@
    "location": "San Mateo, California, United States",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366",
-   "age_days": 50,
+   "age_days": 51,
    "ats": "ashby"
   },
   {
@@ -3774,7 +3626,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
-   "age_days": 51,
+   "age_days": 52,
    "ats": "lever"
   },
   {
@@ -3785,7 +3637,7 @@
    "location": "San Francisco, CA",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002",
-   "age_days": 51,
+   "age_days": 52,
    "ats": "greenhouse"
   },
   {
@@ -3796,7 +3648,7 @@
    "location": "San Mateo, California, United States",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
-   "age_days": 51,
+   "age_days": 52,
    "ats": "ashby"
   },
   {
@@ -3807,7 +3659,7 @@
    "location": "Germany",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200690377/research-scientist-intern-human-centric-generative-ai",
-   "age_days": 53,
+   "age_days": 54,
    "ats": "custom"
   },
   {
@@ -3818,7 +3670,7 @@
    "location": "Hybrid - San Francisco, CA",
    "is_us": true,
    "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
-   "age_days": 53,
+   "age_days": 54,
    "ats": "greenhouse"
   },
   {
@@ -3829,7 +3681,7 @@
    "location": "New York, New York",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
-   "age_days": 53,
+   "age_days": 54,
    "ats": "greenhouse"
   },
   {
@@ -3840,7 +3692,7 @@
    "location": "San Francisco, CA",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
-   "age_days": 53,
+   "age_days": 54,
    "ats": "greenhouse"
   },
   {
@@ -3851,7 +3703,7 @@
    "location": "London",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff",
-   "age_days": 53,
+   "age_days": 54,
    "ats": "ashby"
   },
   {
@@ -3862,7 +3714,7 @@
    "location": "San Mateo, California, United States",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
-   "age_days": 53,
+   "age_days": 54,
    "ats": "ashby"
   },
   {
@@ -3873,7 +3725,7 @@
    "location": "Germany",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200690119/modeling-software-intern",
-   "age_days": 54,
+   "age_days": 55,
    "ats": "custom"
   },
   {
@@ -3884,7 +3736,7 @@
    "location": "London, United Kingdom",
    "is_us": false,
    "url": "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963",
-   "age_days": 54,
+   "age_days": 55,
    "ats": "lever"
   },
   {
@@ -3895,7 +3747,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
-   "age_days": 54,
+   "age_days": 55,
    "ats": "lever"
   },
   {
@@ -3906,7 +3758,7 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200688346/wireless-software-ai-ml-engineer-intern-beijing",
-   "age_days": 57,
+   "age_days": 58,
    "ats": "custom"
   },
   {
@@ -3917,7 +3769,7 @@
    "location": "San Jose, CA",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
-   "age_days": 57,
+   "age_days": 58,
    "ats": "greenhouse"
   },
   {
@@ -3928,7 +3780,7 @@
    "location": "Czechia",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200688776/intern-full-stack-engineer",
-   "age_days": 59,
+   "age_days": 60,
    "ats": "custom"
   },
   {
@@ -3939,18 +3791,7 @@
    "location": "Cape Town, Western Cape, ZAF",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10576864/2027-software-dev-engineer-intern-zaf",
-   "age_days": 60,
-   "ats": "custom"
-  },
-  {
-   "company": "Netflix",
-   "rank": 105,
-   "sector": "Media",
-   "title": "Software Engineer Intern - Summer 2027",
-   "location": "Los Gatos, California, United States of America",
-   "is_us": true,
-   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-   "age_days": 60,
+   "age_days": 61,
    "ats": "custom"
   },
   {
@@ -3961,7 +3802,7 @@
    "location": "San Mateo, California, United States",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c",
-   "age_days": 60,
+   "age_days": 61,
    "ats": "ashby"
   },
   {
@@ -3972,7 +3813,7 @@
    "location": "PL-Warsaw-Lixa C",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215",
-   "age_days": 61,
+   "age_days": 62,
    "ats": "ashby"
   },
   {
@@ -3983,7 +3824,7 @@
    "location": "Zapopan, Jalisco, MEX",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition",
-   "age_days": 64,
+   "age_days": 65,
    "ats": "custom"
   },
   {
@@ -3994,7 +3835,7 @@
    "location": "Mexico City, Mexico City, MEX",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10574925/software-development-engineer-intern-amazon-university-talent-acquisition",
-   "age_days": 64,
+   "age_days": 65,
    "ats": "custom"
   },
   {
@@ -4005,7 +3846,7 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200682902/ai-project-operations-intern-managing-director-office-greater-china",
-   "age_days": 64,
+   "age_days": 65,
    "ats": "custom"
   },
   {
@@ -4016,7 +3857,7 @@
    "location": "San Jose, CA",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4601309006",
-   "age_days": 65,
+   "age_days": 66,
    "ats": "greenhouse"
   },
   {
@@ -4027,7 +3868,7 @@
    "location": "San Francisco Office",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987",
-   "age_days": 65,
+   "age_days": 66,
    "ats": "ashby"
   },
   {
@@ -4038,7 +3879,7 @@
    "location": "Berlin, Berlin, DEU",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10571716/system-engineer-internship-2027-6-months-esc-managed-operations",
-   "age_days": 66,
+   "age_days": 67,
    "ats": "custom"
   },
   {
@@ -4049,7 +3890,7 @@
    "location": "Dublin, IRL",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10571720/system-engineer-internship-2027-6-months-esc-managed-operations",
-   "age_days": 66,
+   "age_days": 67,
    "ats": "custom"
   },
   {
@@ -4060,7 +3901,7 @@
    "location": "Madrid, Community of Madrid, ESP",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10571718/system-engineer-internship-2027-6-months-esc-managed-operations",
-   "age_days": 66,
+   "age_days": 67,
    "ats": "custom"
   },
   {
@@ -4071,7 +3912,7 @@
    "location": "Redmond, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
-   "age_days": 66,
+   "age_days": 67,
    "ats": "custom"
   },
   {
@@ -4082,7 +3923,7 @@
    "location": "SGP",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering",
-   "age_days": 67,
+   "age_days": 68,
    "ats": "custom"
   },
   {
@@ -4093,7 +3934,7 @@
    "location": "Hong Kong; Shanghai",
    "is_us": false,
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027860",
-   "age_days": 67,
+   "age_days": 68,
    "ats": "greenhouse"
   },
   {
@@ -4104,7 +3945,7 @@
    "location": "Hong Kong; Shanghai",
    "is_us": false,
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027923",
-   "age_days": 67,
+   "age_days": 68,
    "ats": "greenhouse"
   },
   {
@@ -4115,7 +3956,7 @@
    "location": "Amsterdam, North Holland, NLD",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10568017/2027-software-dev-engineer-intern-netherlands",
-   "age_days": 68,
+   "age_days": 69,
    "ats": "custom"
   },
   {
@@ -4126,7 +3967,7 @@
    "location": "Nairobi, KEN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10567710/cloud-support-associate-internship-april-2027-start-support-engineering-support-engineering",
-   "age_days": 71,
+   "age_days": 72,
    "ats": "custom"
   },
   {
@@ -4137,7 +3978,7 @@
    "location": "Cape Town, Western Cape, ZAF",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10567708/cloud-support-associate-internship-april-2027-start-support-engineering",
-   "age_days": 71,
+   "age_days": 72,
    "ats": "custom"
   },
   {
@@ -4148,7 +3989,7 @@
    "location": "Dublin, IRL",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10567711/cloud-support-associate-internship-april-2027-start-support-engineering",
-   "age_days": 71,
+   "age_days": 72,
    "ats": "custom"
   },
   {
@@ -4159,7 +4000,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
-   "age_days": 71,
+   "age_days": 72,
    "ats": "custom"
   },
   {
@@ -4170,7 +4011,7 @@
    "location": "Paris",
    "is_us": false,
    "url": "https://www.tower-research.com/open-positions/?gh_jid=7011493",
-   "age_days": 72,
+   "age_days": 73,
    "ats": "greenhouse"
   },
   {
@@ -4181,7 +4022,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
-   "age_days": 73,
+   "age_days": 74,
    "ats": "custom"
   },
   {
@@ -4192,7 +4033,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
-   "age_days": 73,
+   "age_days": 74,
    "ats": "custom"
   },
   {
@@ -4203,7 +4044,7 @@
    "location": "DE-Berlin-Trion Building",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/snowflake/ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8",
-   "age_days": 74,
+   "age_days": 75,
    "ats": "ashby"
   },
   {
@@ -4214,7 +4055,7 @@
    "location": "Los Angeles, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd",
-   "age_days": 74,
+   "age_days": 75,
    "ats": "lever"
   },
   {
@@ -4225,7 +4066,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
-   "age_days": 79,
+   "age_days": 80,
    "ats": "custom"
   },
   {
@@ -4236,7 +4077,7 @@
    "location": "New York, NY (HQ)",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
-   "age_days": 79,
+   "age_days": 80,
    "ats": "ashby"
   },
   {
@@ -4247,7 +4088,7 @@
    "location": "New York, NY (HQ)",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
-   "age_days": 79,
+   "age_days": 80,
    "ats": "ashby"
   },
   {
@@ -4258,7 +4099,7 @@
    "location": "New York, NY (HQ)",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9",
-   "age_days": 79,
+   "age_days": 80,
    "ats": "ashby"
   },
   {
@@ -4269,7 +4110,7 @@
    "location": "Turin, Piedmont, ITA",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10555867/2027-software-dev-engineer-intern-italy",
-   "age_days": 81,
+   "age_days": 82,
    "ats": "custom"
   },
   {
@@ -4280,7 +4121,7 @@
    "location": "Gdansk, Pomeranian Voivodeship, POL",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10555873/2027-software-dev-engineer-intern-poland",
-   "age_days": 81,
+   "age_days": 82,
    "ats": "custom"
   },
   {
@@ -4291,7 +4132,7 @@
    "location": "Madrid, Community of Madrid, ESP",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain",
-   "age_days": 81,
+   "age_days": 82,
    "ats": "custom"
   },
   {
@@ -4302,7 +4143,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us",
-   "age_days": 81,
+   "age_days": 82,
    "ats": "custom"
   },
   {
@@ -4313,7 +4154,7 @@
    "location": "Luxembourg, LUX",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10554706/2027-software-dev-engineer-intern-luxembourg",
-   "age_days": 82,
+   "age_days": 83,
    "ats": "custom"
   },
   {
@@ -4324,7 +4165,7 @@
    "location": "Berlin, Berlin, DEU",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany",
-   "age_days": 82,
+   "age_days": 83,
    "ats": "custom"
   },
   {
@@ -4335,7 +4176,7 @@
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom",
-   "age_days": 82,
+   "age_days": 83,
    "ats": "custom"
   },
   {
@@ -4346,7 +4187,7 @@
    "location": "Vancouver, British Columbia, CAN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
-   "age_days": 85,
+   "age_days": 86,
    "ats": "custom"
   },
   {
@@ -4357,7 +4198,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us",
-   "age_days": 85,
+   "age_days": 86,
    "ats": "custom"
   },
   {
@@ -4368,7 +4209,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
-   "age_days": 86,
+   "age_days": 87,
    "ats": "custom"
   },
   {
@@ -4379,7 +4220,7 @@
    "location": "Munich, Bavaria, DEU",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10544726/business-developer-intern-2027-6-months",
-   "age_days": 87,
+   "age_days": 88,
    "ats": "custom"
   },
   {
@@ -4390,7 +4231,7 @@
    "location": "Toronto, Ontario, CAN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
-   "age_days": 92,
+   "age_days": 93,
    "ats": "custom"
   },
   {
@@ -4401,7 +4242,7 @@
    "location": "Toronto, Ontario, CAN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10535280/software-development-engineer-intern-robotics-2027",
-   "age_days": 94,
+   "age_days": 95,
    "ats": "custom"
   },
   {
@@ -4412,7 +4253,7 @@
    "location": "Austin, TX",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
-   "age_days": 94,
+   "age_days": 95,
    "ats": "ashby"
   },
   {
@@ -4423,7 +4264,7 @@
    "location": "Austin, TX",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
-   "age_days": 94,
+   "age_days": 95,
    "ats": "ashby"
   },
   {
@@ -4434,7 +4275,7 @@
    "location": "Singapore",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17",
-   "age_days": 96,
+   "age_days": 97,
    "ats": "ashby"
   },
   {
@@ -4445,7 +4286,7 @@
    "location": "North Reading, Massachusetts, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
-   "age_days": 99,
+   "age_days": 100,
    "ats": "custom"
   },
   {
@@ -4456,7 +4297,7 @@
    "location": "Atlanta, GA",
    "is_us": true,
    "url": "https://jobs.lever.co/hermeus/555263f6-c5ec-4489-ab07-1aea546b70e7",
-   "age_days": 100,
+   "age_days": 101,
    "ats": "lever"
   },
   {
@@ -4467,7 +4308,7 @@
    "location": "Atlanta, GA",
    "is_us": true,
    "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796",
-   "age_days": 100,
+   "age_days": 101,
    "ats": "lever"
   },
   {
@@ -4478,7 +4319,7 @@
    "location": "New York",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008",
-   "age_days": 102,
+   "age_days": 103,
    "ats": "greenhouse"
   },
   {
@@ -4489,7 +4330,7 @@
    "location": "Atlanta, GA",
    "is_us": true,
    "url": "https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b",
-   "age_days": 102,
+   "age_days": 103,
    "ats": "lever"
   },
   {
@@ -4500,7 +4341,7 @@
    "location": "Los Angeles, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936",
-   "age_days": 102,
+   "age_days": 103,
    "ats": "lever"
   },
   {
@@ -4511,7 +4352,7 @@
    "location": "San Francisco, CA",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e",
-   "age_days": 103,
+   "age_days": 104,
    "ats": "ashby"
   },
   {
@@ -4522,7 +4363,7 @@
    "location": "Hong Kong; Shanghai; Singapore",
    "is_us": false,
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027938",
-   "age_days": 106,
+   "age_days": 107,
    "ats": "greenhouse"
   },
   {
@@ -4533,7 +4374,7 @@
    "location": "Cupertino, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027",
-   "age_days": 107,
+   "age_days": 108,
    "ats": "custom"
   },
   {
@@ -4544,7 +4385,7 @@
    "location": "London; Amsterdam",
    "is_us": false,
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8000323",
-   "age_days": 116,
+   "age_days": 117,
    "ats": "greenhouse"
   },
   {
@@ -4555,7 +4396,7 @@
    "location": "Singapore",
    "is_us": false,
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8027952",
-   "age_days": 116,
+   "age_days": 117,
    "ats": "greenhouse"
   },
   {
@@ -4566,7 +4407,7 @@
    "location": "Chicago",
    "is_us": false,
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788",
-   "age_days": 116,
+   "age_days": 117,
    "ats": "greenhouse"
   },
   {
@@ -4577,7 +4418,7 @@
    "location": "Singapore",
    "is_us": false,
    "url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
-   "age_days": 116,
+   "age_days": 117,
    "ats": "greenhouse"
   },
   {
@@ -4588,7 +4429,7 @@
    "location": "San Francisco, California",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
-   "age_days": 120,
+   "age_days": 121,
    "ats": "ashby"
   },
   {
@@ -4599,7 +4440,7 @@
    "location": "Chicago",
    "is_us": false,
    "url": "https://www.jumptrading.com/hr/job?gh_jid=8002998",
-   "age_days": 120,
+   "age_days": 121,
    "ats": "greenhouse"
   },
   {
@@ -4610,7 +4451,7 @@
    "location": "Massachusetts - Boston",
    "is_us": true,
    "url": "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2",
-   "age_days": 121,
+   "age_days": 122,
    "ats": "lever"
   },
   {
@@ -4621,7 +4462,7 @@
    "location": "California - Pleasanton",
    "is_us": true,
    "url": "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7",
-   "age_days": 121,
+   "age_days": 122,
    "ats": "lever"
   },
   {
@@ -4632,7 +4473,7 @@
    "location": "Seoul, South Korea",
    "is_us": false,
    "url": "https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd",
-   "age_days": 124,
+   "age_days": 125,
    "ats": "lever"
   },
   {
@@ -4643,7 +4484,7 @@
    "location": "Petaling Jaya, my",
    "is_us": false,
    "url": "https://jobs.smartrecruiters.com/westerndigital/744000141227773",
-   "age_days": 131,
+   "age_days": 132,
    "ats": "smartrecruiters"
   },
   {
@@ -4654,7 +4495,7 @@
    "location": "New York",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a",
-   "age_days": 137,
+   "age_days": 138,
    "ats": "ashby"
   },
   {
@@ -4665,7 +4506,7 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200494844/software-engineer-intern-core-os-shanghai",
-   "age_days": 144,
+   "age_days": 145,
    "ats": "custom"
   },
   {
@@ -4676,7 +4517,7 @@
    "location": "New York, Chicago",
    "is_us": true,
    "url": "https://www.tower-research.com/open-positions/?gh_jid=8044334",
-   "age_days": 160,
+   "age_days": 161,
    "ats": "greenhouse"
   },
   {
@@ -4687,7 +4528,7 @@
    "location": "Belgrade",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92",
-   "age_days": 164,
+   "age_days": 165,
    "ats": "ashby"
   },
   {
@@ -4698,7 +4539,7 @@
    "location": "Chicago, IL",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
-   "age_days": 171,
+   "age_days": 172,
    "ats": "lever"
   },
   {
@@ -4709,7 +4550,7 @@
    "location": "Chicago, Illinois, United States",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007",
-   "age_days": 193,
+   "age_days": 194,
    "ats": "greenhouse"
   },
   {
@@ -4720,7 +4561,7 @@
    "location": "United States of America",
    "is_us": true,
    "url": "https://jobs.apple.com/en-us/details/200664221/machine-learning-and-artificial-intelligence-masters-internships",
-   "age_days": 204,
+   "age_days": 205,
    "ats": "custom"
   },
   {
@@ -4731,7 +4572,7 @@
    "location": "United States of America",
    "is_us": true,
    "url": "https://jobs.apple.com/en-us/details/200664223/machine-learning-and-artificial-intelligence-phd-internships",
-   "age_days": 204,
+   "age_days": 205,
    "ats": "custom"
   },
   {
@@ -4742,7 +4583,7 @@
    "location": "United States of America",
    "is_us": true,
    "url": "https://jobs.apple.com/en-us/details/200664780/machine-learning-and-artificial-intelligence-undergrad-internships",
-   "age_days": 205,
+   "age_days": 206,
    "ats": "custom"
   },
   {
@@ -4753,7 +4594,7 @@
    "location": "United States of America",
    "is_us": true,
    "url": "https://jobs.apple.com/en-us/details/200664323/software-phd-internships",
-   "age_days": 205,
+   "age_days": 206,
    "ats": "custom"
   },
   {
@@ -4764,7 +4605,7 @@
    "location": "United States of America",
    "is_us": true,
    "url": "https://jobs.apple.com/en-us/details/200664320/software-engineering-masters-internships",
-   "age_days": 205,
+   "age_days": 206,
    "ats": "custom"
   },
   {
@@ -4775,7 +4616,7 @@
    "location": "United States of America",
    "is_us": true,
    "url": "https://jobs.apple.com/en-us/details/200664785/software-undergrad-engineering-internships",
-   "age_days": 205,
+   "age_days": 206,
    "ats": "custom"
   },
   {
@@ -4786,7 +4627,7 @@
    "location": "Dublin, IRL",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10418355/2027-software-dev-engineer-intern",
-   "age_days": 213,
+   "age_days": 214,
    "ats": "custom"
   },
   {
@@ -4797,7 +4638,7 @@
    "location": "Paris, France",
    "is_us": false,
    "url": "https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
-   "age_days": 220,
+   "age_days": 221,
    "ats": "lever"
   },
   {
@@ -4808,7 +4649,7 @@
    "location": "Washington, D.C.",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019",
-   "age_days": 233,
+   "age_days": 234,
    "ats": "lever"
   },
   {
@@ -4819,7 +4660,7 @@
    "location": "New York, NY (HQ)",
    "is_us": true,
    "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
-   "age_days": 247,
+   "age_days": 248,
    "ats": "ashby"
   },
   {
@@ -4830,7 +4671,7 @@
    "location": "London",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d",
-   "age_days": 248,
+   "age_days": 249,
    "ats": "ashby"
   },
   {
@@ -4841,7 +4682,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
-   "age_days": 267,
+   "age_days": 268,
    "ats": "lever"
   },
   {
@@ -4852,7 +4693,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
-   "age_days": 267,
+   "age_days": 268,
    "ats": "lever"
   },
   {
@@ -4863,7 +4704,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
-   "age_days": 267,
+   "age_days": 268,
    "ats": "lever"
   },
   {
@@ -4874,7 +4715,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
-   "age_days": 277,
+   "age_days": 278,
    "ats": "lever"
   },
   {
@@ -4885,7 +4726,7 @@
    "location": "Palo Alto",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/mistral.ai/7c401bbf-ee63-4fcd-a44a-a16b9b787697",
-   "age_days": 282,
+   "age_days": 283,
    "ats": "ashby"
   },
   {
@@ -4896,7 +4737,7 @@
    "location": "San Jose",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Etched/699f3ab2-07e4-466c-9d76-3d4a3abb4ebc",
-   "age_days": 308,
+   "age_days": 309,
    "ats": "ashby"
   },
   {
@@ -4907,7 +4748,7 @@
    "location": "San Jose",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Etched/904ddf46-55fc-4a8f-8b49-f32cfe88116a",
-   "age_days": 308,
+   "age_days": 309,
    "ats": "ashby"
   },
   {
@@ -4918,7 +4759,7 @@
    "location": "Singapore, Singapore",
    "is_us": false,
    "url": "https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1",
-   "age_days": 332,
+   "age_days": 333,
    "ats": "lever"
   },
   {
@@ -4929,7 +4770,7 @@
    "location": "Belgrade",
    "is_us": false,
    "url": "https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2",
-   "age_days": 333,
+   "age_days": 334,
    "ats": "ashby"
   },
   {
@@ -4940,7 +4781,7 @@
    "location": "Honolulu, HI",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
-   "age_days": 366,
+   "age_days": 367,
    "ats": "lever"
   },
   {
@@ -4951,7 +4792,7 @@
    "location": "Palo Alto, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4",
-   "age_days": 480,
+   "age_days": 481,
    "ats": "lever"
   },
   {
@@ -4962,7 +4803,7 @@
    "location": "Washington, D.C.",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
-   "age_days": 480,
+   "age_days": 481,
    "ats": "lever"
   },
   {
@@ -4973,7 +4814,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
-   "age_days": 534,
+   "age_days": 535,
    "ats": "lever"
   },
   {
@@ -4984,7 +4825,7 @@
    "location": "London, United Kingdom",
    "is_us": false,
    "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e",
-   "age_days": 534,
+   "age_days": 535,
    "ats": "lever"
   },
   {
@@ -4995,7 +4836,7 @@
    "location": "Seattle, WA",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
-   "age_days": 534,
+   "age_days": 535,
    "ats": "lever"
   },
   {
@@ -5006,7 +4847,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
-   "age_days": 534,
+   "age_days": 535,
    "ats": "lever"
   },
   {
@@ -5017,7 +4858,7 @@
    "location": "Denver, CO",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249",
-   "age_days": 835,
+   "age_days": 836,
    "ats": "lever"
   },
   {
@@ -5028,7 +4869,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
-   "age_days": 859,
+   "age_days": 860,
    "ats": "lever"
   },
   {
@@ -5039,7 +4880,7 @@
    "location": "Palo Alto, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
-   "age_days": 859,
+   "age_days": 860,
    "ats": "lever"
   },
   {
@@ -5050,7 +4891,7 @@
    "location": "Washington, D.C.",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
-   "age_days": 859,
+   "age_days": 860,
    "ats": "lever"
   },
   {
@@ -5061,7 +4902,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
-   "age_days": 1592,
+   "age_days": 1593,
    "ats": "lever"
   },
   {
@@ -5072,7 +4913,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f",
-   "age_days": 1626,
+   "age_days": 1627,
    "ats": "lever"
   },
   {
@@ -5083,7 +4924,7 @@
    "location": "New York, NY",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d",
-   "age_days": 1626,
+   "age_days": 1627,
    "ats": "lever"
   },
   {
@@ -5094,7 +4935,7 @@
    "location": "London, United Kingdom",
    "is_us": false,
    "url": "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf",
-   "age_days": 1990,
+   "age_days": 1991,
    "ats": "lever"
   },
   {
@@ -5105,7 +4946,7 @@
    "location": "Washington, D.C.",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
-   "age_days": 1990,
+   "age_days": 1991,
    "ats": "lever"
   },
   {
@@ -5116,7 +4957,7 @@
    "location": "London, United Kingdom",
    "is_us": false,
    "url": "https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602",
-   "age_days": 1990,
+   "age_days": 1991,
    "ats": "lever"
   },
   {
@@ -5127,7 +4968,7 @@
    "location": "Washington, D.C.",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0",
-   "age_days": 1990,
+   "age_days": 1991,
    "ats": "lever"
   },
   {
@@ -5138,7 +4979,7 @@
    "location": "Palo Alto, CA",
    "is_us": true,
    "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
-   "age_days": 1990,
+   "age_days": 1991,
    "ats": "lever"
   }
  ]
