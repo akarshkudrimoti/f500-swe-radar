@@ -1,20 +1,7 @@
 {
- "generated_utc": "2026-12-20T10:12:42+00:00",
- "companies_queried": 513,
- "companies_failed": [
-  {
-   "company": "MetLife",
-   "error": "'str' object has no attribute 'get'"
-  },
-  {
-   "company": "Anyscale",
-   "error": "'str' object has no attribute 'get'"
-  },
-  {
-   "company": "Cedar",
-   "error": "Expecting value: line 1 column 1 (char 0)"
-  }
- ],
+ "generated_utc": "2026-12-20T11:33:23+00:00",
+ "companies_queried": 17,
+ "companies_failed": [],
  "count": 475,
  "listings": [
   {
@@ -1899,6 +1886,17 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Motional",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "Machine Learning Internship, Behaviors Research",
+   "location": "Singapore, Central, Singapore",
+   "is_us": false,
+   "url": "https://motional.com/open-positions/?gh_jid=7600024003#/7600024003",
+   "age_days": 12,
+   "ats": "greenhouse"
+  },
+  {
    "company": "Lucid Motors",
    "rank": null,
    "sector": "Automotive",
@@ -1928,17 +1926,6 @@
    "location": "Newark, CA",
    "is_us": true,
    "url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
-   "age_days": 12,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Motional",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "Machine Learning Internship, Behaviors Research",
-   "location": "Singapore, Central, Singapore",
-   "is_us": false,
-   "url": "https://motional.com/open-positions/?gh_jid=7600024003#/7600024003",
    "age_days": 12,
    "ats": "greenhouse"
   },
@@ -2438,17 +2425,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Lucid Motors",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "Intern, IT Infrastructure, Summer 2027",
-   "location": "Newark, CA",
-   "is_us": true,
-   "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
-   "age_days": 19,
-   "ats": "greenhouse"
-  },
-  {
    "company": "Virtu Financial",
    "rank": null,
    "sector": "Quantitative Finance",
@@ -2566,6 +2542,17 @@
    "location": "San Jose, California, United States",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003",
+   "age_days": 19,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Lucid Motors",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "Intern, IT Infrastructure, Summer 2027",
+   "location": "Newark, CA",
+   "is_us": true,
+   "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
    "age_days": 19,
    "ats": "greenhouse"
   },
