@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-20T16:20:41+00:00",
- "companies_queried": 23,
+ "generated_utc": "2026-12-20T20:14:14+00:00",
+ "companies_queried": 16,
  "companies_failed": [],
  "count": 479,
  "listings": [
@@ -984,6 +984,39 @@
    "ats": "workday"
   },
   {
+   "company": "Instacart",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Machine Learning Engineer, PhD Intern",
+   "location": "United States - Remote",
+   "is_us": true,
+   "url": "https://instacart.careers/job/?gh_jid=8487902",
+   "age_days": 5,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Instacart",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Machine Learning PhD Intern, Economics",
+   "location": "United States - Remote",
+   "is_us": true,
+   "url": "https://instacart.careers/job/?gh_jid=8487972",
+   "age_days": 5,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Samsung Semiconductor",
+   "rank": null,
+   "sector": "Semiconductors",
+   "title": "Intern, Generative AI Software Engineer",
+   "location": "San Diego, California, United States (9868 Scranton)",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "age_days": 5,
+   "ats": "greenhouse"
+  },
+  {
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
@@ -1021,17 +1054,6 @@
    "rank": null,
    "sector": "Financial Technology",
    "title": "PhD Data Scientist, Intern",
-   "location": "Toronto",
-   "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Stripe",
-   "rank": null,
-   "sector": "Financial Technology",
-   "title": "PhD Data Scientist, Intern",
    "location": "New York, Seattle, South San Francisco HQ",
    "is_us": true,
    "url": "https://stripe.com/jobs/search?gh_jid=8194283",
@@ -1042,10 +1064,10 @@
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
-   "title": "PhD Machine Learning Engineer, Intern",
+   "title": "PhD Data Scientist, Intern",
    "location": "Toronto",
    "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
    "age_days": 5,
    "ats": "greenhouse"
   },
@@ -1064,10 +1086,10 @@
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
-   "title": "Software Engineer, Intern",
-   "location": "London",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "Toronto",
    "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "age_days": 5,
    "ats": "greenhouse"
   },
@@ -1087,9 +1109,9 @@
    "rank": null,
    "sector": "Financial Technology",
    "title": "Software Engineer, Intern",
-   "location": "Bucharest",
+   "location": "London",
    "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8130807",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130867",
    "age_days": 5,
    "ats": "greenhouse"
   },
@@ -1097,10 +1119,10 @@
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
-   "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
+   "title": "Software Engineer, Intern",
+   "location": "Bucharest",
    "is_us": false,
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130807",
    "age_days": 5,
    "ats": "greenhouse"
   },
@@ -1119,43 +1141,21 @@
    "company": "Stripe",
    "rank": null,
    "sector": "Financial Technology",
+   "title": "Software Engineer, Intern (Summer)",
+   "location": "Toronto",
+   "is_us": false,
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "age_days": 5,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Stripe",
+   "rank": null,
+   "sector": "Financial Technology",
    "title": "Software Engineer, Intern (Summer or Winter)",
    "location": "Dublin",
    "is_us": false,
    "url": "https://stripe.com/jobs/search?gh_jid=8097801",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Instacart",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Machine Learning Engineer, PhD Intern",
-   "location": "United States - Remote",
-   "is_us": true,
-   "url": "https://instacart.careers/job/?gh_jid=8487902",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Instacart",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Machine Learning PhD Intern, Economics",
-   "location": "United States - Remote",
-   "is_us": true,
-   "url": "https://instacart.careers/job/?gh_jid=8487972",
-   "age_days": 5,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Samsung Semiconductor",
-   "rank": null,
-   "sector": "Semiconductors",
-   "title": "Intern, Generative AI Software Engineer",
-   "location": "San Diego, California, United States (9868 Scranton)",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
    "age_days": 5,
    "ats": "greenhouse"
   },
@@ -1224,17 +1224,6 @@
    "url": "https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9",
    "age_days": 6,
    "ats": "ashby"
-  },
-  {
-   "company": "Brex",
-   "rank": null,
-   "sector": "Financial Technology",
-   "title": "Software Engineer, Internship - 2027",
-   "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-   "is_us": false,
-   "url": "https://www.brex.com/careers/8935242002?gh_jid=8935242002",
-   "age_days": 6,
-   "ats": "greenhouse"
   },
   {
    "company": "Robinhood",
@@ -1367,6 +1356,17 @@
    "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
    "age_days": 6,
    "ats": "ashby"
+  },
+  {
+   "company": "Brex",
+   "rank": null,
+   "sector": "Financial Technology",
+   "title": "Software Engineer, Internship - 2027",
+   "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+   "is_us": false,
+   "url": "https://www.brex.com/careers/8935242002?gh_jid=8935242002",
+   "age_days": 6,
+   "ats": "greenhouse"
   },
   {
    "company": "Coinbase",
