@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-24T20:19:12+00:00",
- "companies_queried": 52,
+ "generated_utc": "2026-12-25T00:31:45+00:00",
+ "companies_queried": 29,
  "companies_failed": [],
  "count": 477,
  "listings": [
@@ -16,28 +16,6 @@
    "ats": "ashby"
   },
   {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
-   "location": "Shenzhen, CHN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team",
-   "age_days": 1,
-   "ats": "custom"
-  },
-  {
-   "company": "DoorDash",
-   "rank": 329,
-   "sector": "Technology",
-   "title": "Software Engineer, Intern - Labs (Summer 2027)",
-   "location": "San Francisco, CA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
-   "age_days": 1,
-   "ats": "greenhouse"
-  },
-  {
    "company": "Waymo",
    "rank": null,
    "sector": "Automotive",
@@ -49,6 +27,17 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
+   "location": "Shenzhen, CHN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team",
+   "age_days": 2,
+   "ats": "custom"
+  },
+  {
    "company": "Amentum Holdings",
    "rank": 313,
    "sector": "Technology",
@@ -58,6 +47,17 @@
    "url": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
    "age_days": 2,
    "ats": "workday"
+  },
+  {
+   "company": "DoorDash",
+   "rank": 329,
+   "sector": "Technology",
+   "title": "Software Engineer, Intern - Labs (Summer 2027)",
+   "location": "San Francisco, CA",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
+   "age_days": 2,
+   "ats": "greenhouse"
   },
   {
    "company": "Oscar Health",
@@ -89,138 +89,6 @@
    "location": "Long Beach, CA",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Business Systems Engineer Intern",
-   "location": "Costa Mesa, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Business Systems Engineer Intern - AES",
-   "location": "Costa Mesa, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Field Test Engineer Intern",
-   "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Firmware Engineer Intern",
-   "location": "Costa Mesa, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Flight Test Engineer Intern",
-   "location": "Costa Mesa, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Machine Learning Engineer Intern",
-   "location": "Santa Ana, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Quality & Test Engineer Intern",
-   "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Software Engineer Intern",
-   "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Software Engineer Intern - Connected Warfare",
-   "location": "Washington, District of Columbia, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "2027 Systems Engineer Intern",
-   "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "Winter 2027 Quality & Test Engineer Co-op",
-   "location": "Ashville, Ohio, United States; Santa Ana, California, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007",
-   "age_days": 2,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Anduril Industries",
-   "rank": null,
-   "sector": "Defense Technology",
-   "title": "Winter 2027 Software Engineer Co-op",
-   "location": "Quincy, Massachusetts, United States",
-   "is_us": true,
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
    "age_days": 2,
    "ats": "greenhouse"
   },
@@ -368,50 +236,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "Software Engineering Intern \u2013 Agentic AI Platform",
-   "location": "Sunnyvale, us",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "[EMN] Hardware Internship for High-Performance Computing Platform (3\u20136 Months)",
-   "location": "Ho Chi Minh, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168457169",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "[SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain)",
-   "location": "Ho Chi Minh, vn",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168450649",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
-   "company": "Bosch",
-   "rank": null,
-   "sector": "Automotive",
-   "title": "AI/ML: Foundation Models - Intern",
-   "location": "Sunnyvale, us",
-   "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
-   "age_days": 2,
-   "ats": "smartrecruiters"
-  },
-  {
    "company": "Ingram Micro Holding",
    "rank": 90,
    "sector": "Wholesalers",
@@ -522,13 +346,145 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Business Systems Engineer Intern",
+   "location": "Costa Mesa, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Business Systems Engineer Intern - AES",
+   "location": "Costa Mesa, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Field Test Engineer Intern",
+   "location": "Costa Mesa, California, United States; Quincy, Massachusetts, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Firmware Engineer Intern",
+   "location": "Costa Mesa, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Flight Test Engineer Intern",
+   "location": "Costa Mesa, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Machine Learning Engineer Intern",
+   "location": "Santa Ana, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Quality & Test Engineer Intern",
+   "location": "Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Software Engineer Intern",
+   "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Software Engineer Intern - Connected Warfare",
+   "location": "Washington, District of Columbia, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "2027 Systems Engineer Intern",
+   "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "Winter 2027 Quality & Test Engineer Co-op",
+   "location": "Ashville, Ohio, United States; Santa Ana, California, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Anduril Industries",
+   "rank": null,
+   "sector": "Defense Technology",
+   "title": "Winter 2027 Software Engineer Co-op",
+   "location": "Quincy, Massachusetts, United States",
+   "is_us": true,
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
+   "age_days": 3,
+   "ats": "greenhouse"
+  },
+  {
    "company": "Bosch",
    "rank": null,
    "sector": "Automotive",
-   "title": "AI-Native Software Engineering Intern",
-   "location": "Tran\u00e5s, se",
+   "title": "Software Engineering Intern \u2013 Agentic AI Platform",
+   "location": "Sunnyvale, us",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168250950",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
    "age_days": 3,
    "ats": "smartrecruiters"
   },
@@ -536,10 +492,10 @@
    "company": "Bosch",
    "rank": null,
    "sector": "Automotive",
-   "title": "Paid Internship in AI Application Team (f/m)",
-   "location": "Warszawa, pl",
+   "title": "[EMN] Hardware Internship for High-Performance Computing Platform (3\u20136 Months)",
+   "location": "Ho Chi Minh, vn",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168197530",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168457169",
    "age_days": 3,
    "ats": "smartrecruiters"
   },
@@ -547,10 +503,21 @@
    "company": "Bosch",
    "rank": null,
    "sector": "Automotive",
-   "title": "[Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern",
-   "location": "An Phuoc Commune, vn",
+   "title": "[SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain)",
+   "location": "Ho Chi Minh, vn",
    "is_us": false,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168058164",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168450649",
+   "age_days": 3,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "AI/ML: Foundation Models - Intern",
+   "location": "Sunnyvale, us",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
    "age_days": 3,
    "ats": "smartrecruiters"
   },
@@ -566,26 +533,37 @@
    "ats": "smartrecruiters"
   },
   {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
-   "location": "Zurich, Zurich, CHE",
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "AI-Native Software Engineering Intern",
+   "location": "Tran\u00e5s, se",
    "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition",
-   "age_days": 6,
-   "ats": "custom"
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168250950",
+   "age_days": 4,
+   "ats": "smartrecruiters"
   },
   {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
-   "location": "Taipei City, TWN",
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "Paid Internship in AI Application Team (f/m)",
+   "location": "Warszawa, pl",
    "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services",
-   "age_days": 6,
-   "ats": "custom"
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168197530",
+   "age_days": 4,
+   "ats": "smartrecruiters"
+  },
+  {
+   "company": "Bosch",
+   "rank": null,
+   "sector": "Automotive",
+   "title": "[Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern",
+   "location": "An Phuoc Commune, vn",
+   "is_us": false,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168058164",
+   "age_days": 4,
+   "ats": "smartrecruiters"
   },
   {
    "company": "Apple",
@@ -720,116 +698,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Machine Learning Intern 2027 (Dublin)",
-   "location": "Dublin, IE",
-   "is_us": false,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Machine Learning Intern 2027 (Zurich)",
-   "location": "Zurich, CH",
-   "is_us": false,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Master's Data Science Internship 2027 (USA)",
-   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
-   "is_us": true,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Master's Machine Learning Internship 2027 (USA)",
-   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
-   "is_us": true,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "PhD Data Science Internship 2027 (USA)",
-   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
-   "is_us": true,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "PhD Machine Learning Internship 2027 (USA)",
-   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
-   "is_us": true,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Software Engineering Intern 2027 (Dublin)",
-   "location": "Dublin, IE",
-   "is_us": false,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138034",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Software Engineering Intern 2027 (Toronto)",
-   "location": "Toronto, ON, CA",
-   "is_us": true,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Software Engineering Intern 2027 (Zurich)",
-   "location": "Zurich, CH",
-   "is_us": false,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214745",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Pinterest",
-   "rank": null,
-   "sector": "Consumer Internet",
-   "title": "Software Engineer Intern, AI Enablement (USA)",
-   "location": "San Francisco, CA, US; Seattle, WA, US",
-   "is_us": true,
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-   "age_days": 6,
-   "ats": "greenhouse"
-  },
-  {
    "company": "Point72",
    "rank": null,
    "sector": "Quantitative Finance",
@@ -888,10 +756,10 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "2027 Software Dev Engineer Intern - Cairo, Egypt",
-   "location": "Cairo, EGY",
+   "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+   "location": "Zurich, Zurich, CHE",
    "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt",
+   "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition",
    "age_days": 7,
    "ats": "custom"
   },
@@ -899,21 +767,10 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Software Dev Engineer Internship, Database,  DBS Redshift",
-   "location": "Berlin, Berlin, DEU",
+   "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
+   "location": "Taipei City, TWN",
    "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift",
-   "age_days": 7,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Dev Engineer Internship, Amazon Linux",
-   "location": "Dresden, Saxony, DEU",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux",
+   "url": "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services",
    "age_days": 7,
    "ats": "custom"
   },
@@ -925,17 +782,6 @@
    "location": "China",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm",
-   "age_days": 7,
-   "ats": "custom"
-  },
-  {
-   "company": "Dell Technologies",
-   "rank": 41,
-   "sector": "Technology",
-   "title": "AI Engineering Undergraduate Intern",
-   "location": "Singapore",
-   "is_us": false,
-   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D11245",
    "age_days": 7,
    "ats": "custom"
   },
@@ -960,17 +806,6 @@
    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232",
    "age_days": 7,
    "ats": "workday"
-  },
-  {
-   "company": "Roblox",
-   "rank": null,
-   "sector": "Gaming",
-   "title": "[2027] Data Scientist - PhD Intern",
-   "location": "San Mateo, CA, United States",
-   "is_us": true,
-   "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
-   "age_days": 7,
-   "ats": "greenhouse"
   },
   {
    "company": "Epic Games",
@@ -1013,17 +848,6 @@
    "location": "Montreal,Quebec,Canada",
    "is_us": false,
    "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
-   "age_days": 7,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Asana",
-   "rank": null,
-   "sector": "Productivity Software",
-   "title": "Software Engineer Intern",
-   "location": "Warsaw",
-   "is_us": false,
-   "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
    "age_days": 7,
    "ats": "greenhouse"
   },
@@ -1204,13 +1028,123 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Machine Learning Intern 2027 (Dublin)",
+   "location": "Dublin, IE",
+   "is_us": false,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Machine Learning Intern 2027 (Zurich)",
+   "location": "Zurich, CH",
+   "is_us": false,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Master's Data Science Internship 2027 (USA)",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+   "is_us": true,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Master's Machine Learning Internship 2027 (USA)",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+   "is_us": true,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "PhD Data Science Internship 2027 (USA)",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+   "is_us": true,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "PhD Machine Learning Internship 2027 (USA)",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US",
+   "is_us": true,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Software Engineering Intern 2027 (Dublin)",
+   "location": "Dublin, IE",
+   "is_us": false,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138034",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Software Engineering Intern 2027 (Toronto)",
+   "location": "Toronto, ON, CA",
+   "is_us": true,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Software Engineering Intern 2027 (Zurich)",
+   "location": "Zurich, CH",
+   "is_us": false,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214745",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Pinterest",
+   "rank": null,
+   "sector": "Consumer Internet",
+   "title": "Software Engineer Intern, AI Enablement (USA)",
+   "location": "San Francisco, CA, US; Seattle, WA, US",
+   "is_us": true,
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+   "age_days": 7,
+   "ats": "greenhouse"
+  },
+  {
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Business Developer Intern - 2027 - 6 months",
-   "location": "Munich, Bavaria, DEU",
+   "title": "2027 Software Dev Engineer Intern - Cairo, Egypt",
+   "location": "Cairo, EGY",
    "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months",
+   "url": "https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt",
    "age_days": 8,
    "ats": "custom"
   },
@@ -1218,10 +1152,21 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
-   "location": "Seattle, Washington, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+   "title": "Software Dev Engineer Internship, Database,  DBS Redshift",
+   "location": "Berlin, Berlin, DEU",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift",
+   "age_days": 8,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Dev Engineer Internship, Amazon Linux",
+   "location": "Dresden, Saxony, DEU",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux",
    "age_days": 8,
    "ats": "custom"
   },
@@ -1233,6 +1178,17 @@
    "location": "Switzerland",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200698170/machine-learning-engineer-intern-speech-synthesis-and-audio-understanding",
+   "age_days": 8,
+   "ats": "custom"
+  },
+  {
+   "company": "Dell Technologies",
+   "rank": 41,
+   "sector": "Technology",
+   "title": "AI Engineering Undergraduate Intern",
+   "location": "Singapore",
+   "is_us": false,
+   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D11245",
    "age_days": 8,
    "ats": "custom"
   },
@@ -1314,39 +1270,6 @@
    "ats": "workday"
   },
   {
-   "company": "DoorDash",
-   "rank": 329,
-   "sector": "Technology",
-   "title": "Machine Learning Intern (Masters) - Summer 2027",
-   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
-   "age_days": 8,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "DoorDash",
-   "rank": 329,
-   "sector": "Technology",
-   "title": "Machine Learning Intern (PhD) - Summer 2027",
-   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
-   "age_days": 8,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "DoorDash",
-   "rank": 329,
-   "sector": "Technology",
-   "title": "Software Engineer, Intern (Summer 2027) - US",
-   "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
-   "is_us": true,
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
-   "age_days": 8,
-   "ats": "greenhouse"
-  },
-  {
    "company": "Western Digital",
    "rank": 432,
    "sector": "Technology",
@@ -1365,28 +1288,6 @@
    "location": "United States - Remote",
    "is_us": true,
    "url": "https://instacart.careers/job/?gh_jid=8488275",
-   "age_days": 8,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Asana",
-   "rank": null,
-   "sector": "Productivity Software",
-   "title": "Software Engineer Intern",
-   "location": "Reykjav\u00edk",
-   "is_us": false,
-   "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
-   "age_days": 8,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Asana",
-   "rank": null,
-   "sector": "Productivity Software",
-   "title": "Software Engineer Intern",
-   "location": "Vancouver, BC",
-   "is_us": false,
-   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
    "age_days": 8,
    "ats": "greenhouse"
   },
@@ -1457,13 +1358,46 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Roblox",
+   "rank": null,
+   "sector": "Gaming",
+   "title": "[2027] Data Scientist - PhD Intern",
+   "location": "San Mateo, CA, United States",
+   "is_us": true,
+   "url": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
+   "age_days": 8,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Asana",
+   "rank": null,
+   "sector": "Productivity Software",
+   "title": "Software Engineer Intern",
+   "location": "Warsaw",
+   "is_us": false,
+   "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+   "age_days": 8,
+   "ats": "greenhouse"
+  },
+  {
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
+   "title": "Business Developer Intern - 2027 - 6 months",
+   "location": "Munich, Bavaria, DEU",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months",
+   "age_days": 9,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+   "location": "Seattle, Washington, USA",
    "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern",
+   "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
    "age_days": 9,
    "ats": "custom"
   },
@@ -1477,6 +1411,39 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2",
    "age_days": 9,
    "ats": "workday"
+  },
+  {
+   "company": "DoorDash",
+   "rank": 329,
+   "sector": "Technology",
+   "title": "Machine Learning Intern (Masters) - Summer 2027",
+   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
+   "age_days": 9,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "DoorDash",
+   "rank": 329,
+   "sector": "Technology",
+   "title": "Machine Learning Intern (PhD) - Summer 2027",
+   "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
+   "age_days": 9,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "DoorDash",
+   "rank": 329,
+   "sector": "Technology",
+   "title": "Software Engineer, Intern (Summer 2027) - US",
+   "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
+   "is_us": true,
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
+   "age_days": 9,
+   "ats": "greenhouse"
   },
   {
    "company": "Instacart",
@@ -1653,6 +1620,39 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8097801",
    "age_days": 9,
    "ats": "greenhouse"
+  },
+  {
+   "company": "Asana",
+   "rank": null,
+   "sector": "Productivity Software",
+   "title": "Software Engineer Intern",
+   "location": "Vancouver, BC",
+   "is_us": false,
+   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+   "age_days": 9,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Asana",
+   "rank": null,
+   "sector": "Productivity Software",
+   "title": "Software Engineer Intern",
+   "location": "Reykjav\u00edk",
+   "is_us": false,
+   "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+   "age_days": 9,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern",
+   "age_days": 10,
+   "ats": "custom"
   },
   {
    "company": "Capital One Financial",
@@ -1897,28 +1897,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "2027 Software Dev Engineer Intern - Edinburgh",
-   "location": "Edinburgh, Scotland, GBR",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
-   "age_days": 13,
-   "ats": "custom"
-  },
-  {
-   "company": "Dell Technologies",
-   "rank": 41,
-   "sector": "Technology",
-   "title": "Test Engineer Intern",
-   "location": "Bukit Mertajam, Pulau Pinang, Malaysia",
-   "is_us": false,
-   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D10730",
-   "age_days": 13,
-   "ats": "custom"
-  },
-  {
    "company": "Duolingo",
    "rank": null,
    "sector": "Education Technology",
@@ -1930,6 +1908,17 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "2027 Software Dev Engineer Intern - Edinburgh",
+   "location": "Edinburgh, Scotland, GBR",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+   "age_days": 14,
+   "ats": "custom"
+  },
+  {
    "company": "Apple",
    "rank": 4,
    "sector": "Technology",
@@ -1937,6 +1926,17 @@
    "location": "Germany",
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200689711/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte",
+   "age_days": 14,
+   "ats": "custom"
+  },
+  {
+   "company": "Dell Technologies",
+   "rank": 41,
+   "sector": "Technology",
+   "title": "Test Engineer Intern",
+   "location": "Bukit Mertajam, Pulau Pinang, Malaysia",
+   "is_us": false,
+   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D10730",
    "age_days": 14,
    "ats": "custom"
   },
@@ -2084,83 +2084,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
-   "age_days": 16,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
-   "age_days": 16,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
-   "age_days": 16,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern",
-   "age_days": 16,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern",
-   "age_days": 16,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
-   "age_days": 16,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
-   "age_days": 16,
-   "ats": "custom"
-  },
-  {
    "company": "Riot Games",
    "rank": null,
    "sector": "Gaming",
@@ -2219,10 +2142,10 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Software Development Engineer Intern - 2027, Shenzhen",
-   "location": "Shenzhen, CHN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
    "age_days": 17,
    "ats": "custom"
   },
@@ -2230,10 +2153,65 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Software Development Engineer Intern - 2027, Shanghai",
-   "location": "Shanghai, CHN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+   "age_days": 17,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622152/software-engineering-intern",
+   "age_days": 17,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622151/software-engineering-intern",
+   "age_days": 17,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern",
+   "age_days": 17,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern",
+   "age_days": 17,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
    "age_days": 17,
    "ats": "custom"
   },
@@ -2373,77 +2351,22 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
-   "age_days": 20,
+   "title": "Software Development Engineer Intern - 2027, Shenzhen",
+   "location": "Shenzhen, CHN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen",
+   "age_days": 18,
    "ats": "custom"
   },
   {
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-   "age_days": 20,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-   "age_days": 20,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern",
-   "age_days": 20,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern",
-   "age_days": 20,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern",
-   "age_days": 20,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco, California, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
-   "age_days": 20,
+   "title": "Software Development Engineer Intern - 2027, Shanghai",
+   "location": "Shanghai, CHN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai",
+   "age_days": 18,
    "ats": "custom"
   },
   {
@@ -2491,6 +2414,149 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Cloudflare",
+   "rank": null,
+   "sector": "Internet Infrastructure",
+   "title": "Software Engineer Intern (2027)",
+   "location": "In-Office",
+   "is_us": false,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
+   "age_days": 20,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Cloudflare",
+   "rank": null,
+   "sector": "Internet Infrastructure",
+   "title": "Software Engineer Intern (2027) - Austin, TX",
+   "location": "In-Office",
+   "is_us": false,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
+   "age_days": 20,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Cloudflare",
+   "rank": null,
+   "sector": "Internet Infrastructure",
+   "title": "Software Engineer Intern (2027) - London, UK",
+   "location": "In-Office",
+   "is_us": false,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
+   "age_days": 20,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Cloudflare Zero Trust",
+   "rank": null,
+   "sector": "Security",
+   "title": "Software Engineer Intern (2027)",
+   "location": "In-Office",
+   "is_us": false,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
+   "age_days": 20,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Cloudflare Zero Trust",
+   "rank": null,
+   "sector": "Security",
+   "title": "Software Engineer Intern (2027) - Austin, TX",
+   "location": "In-Office",
+   "is_us": false,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
+   "age_days": 20,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Cloudflare Zero Trust",
+   "rank": null,
+   "sector": "Security",
+   "title": "Software Engineer Intern (2027) - London, UK",
+   "location": "In-Office",
+   "is_us": false,
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
+   "age_days": 20,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+   "age_days": 21,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+   "age_days": 21,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
+   "age_days": 21,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern",
+   "age_days": 21,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern",
+   "age_days": 21,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern",
+   "age_days": 21,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "age_days": 21,
+   "ats": "custom"
+  },
+  {
    "company": "Databricks",
    "rank": null,
    "sector": "Data Infrastructure",
@@ -2498,7 +2564,7 @@
    "location": "Mountain View, California; San Francisco, California",
    "is_us": true,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002",
-   "age_days": 20,
+   "age_days": 21,
    "ats": "greenhouse"
   },
   {
@@ -2509,7 +2575,7 @@
    "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
    "is_us": true,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
-   "age_days": 20,
+   "age_days": 21,
    "ats": "greenhouse"
   },
   {
@@ -2520,7 +2586,7 @@
    "location": "Aarhus, Denmark",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002",
-   "age_days": 20,
+   "age_days": 21,
    "ats": "greenhouse"
   },
   {
@@ -2531,7 +2597,7 @@
    "location": "Belgrade, Serbia",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002",
-   "age_days": 20,
+   "age_days": 21,
    "ats": "greenhouse"
   },
   {
@@ -2542,7 +2608,7 @@
    "location": "Berlin, Germany",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002",
-   "age_days": 20,
+   "age_days": 21,
    "ats": "greenhouse"
   },
   {
@@ -2553,73 +2619,7 @@
    "location": "London, United Kingdom",
    "is_us": false,
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002",
-   "age_days": 20,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Cloudflare",
-   "rank": null,
-   "sector": "Internet Infrastructure",
-   "title": "Software Engineer Intern (2027)",
-   "location": "In-Office",
-   "is_us": false,
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
-   "age_days": 20,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Cloudflare",
-   "rank": null,
-   "sector": "Internet Infrastructure",
-   "title": "Software Engineer Intern (2027) - Austin, TX",
-   "location": "In-Office",
-   "is_us": false,
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
-   "age_days": 20,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Cloudflare",
-   "rank": null,
-   "sector": "Internet Infrastructure",
-   "title": "Software Engineer Intern (2027) - London, UK",
-   "location": "In-Office",
-   "is_us": false,
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
-   "age_days": 20,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Cloudflare Zero Trust",
-   "rank": null,
-   "sector": "Security",
-   "title": "Software Engineer Intern (2027)",
-   "location": "In-Office",
-   "is_us": false,
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
-   "age_days": 20,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Cloudflare Zero Trust",
-   "rank": null,
-   "sector": "Security",
-   "title": "Software Engineer Intern (2027) - Austin, TX",
-   "location": "In-Office",
-   "is_us": false,
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958",
-   "age_days": 20,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Cloudflare Zero Trust",
-   "rank": null,
-   "sector": "Security",
-   "title": "Software Engineer Intern (2027) - London, UK",
-   "location": "In-Office",
-   "is_us": false,
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211",
-   "age_days": 20,
+   "age_days": 21,
    "ats": "greenhouse"
   },
   {
@@ -2630,17 +2630,6 @@
    "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern",
-   "age_days": 21,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
-   "location": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
    "age_days": 22,
    "ats": "custom"
   },
@@ -2654,6 +2643,17 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
    "age_days": 22,
    "ats": "greenhouse"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
+   "location": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
+   "age_days": 23,
+   "ats": "custom"
   },
   {
    "company": "State Street",
@@ -2674,17 +2674,6 @@
    "location": "Menlo Park, CA",
    "is_us": true,
    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "age_days": 23,
-   "ats": "greenhouse"
-  },
-  {
-   "company": "Roblox",
-   "rank": null,
-   "sector": "Gaming",
-   "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
-   "location": "Vancouver, British Columbia, Canada",
-   "is_us": false,
-   "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
    "age_days": 23,
    "ats": "greenhouse"
   },
@@ -2810,28 +2799,6 @@
    "ats": "greenhouse"
   },
   {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Dev Engineer Intern",
-   "location": "San Jose, San Jose, CRI",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
-   "age_days": 24,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Critical Infrastructure Engineer Intern, Fielding Engineering",
-   "location": "Jakarta, JABODETABEK, IDN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering",
-   "age_days": 24,
-   "ats": "custom"
-  },
-  {
    "company": "Apple",
    "rank": 4,
    "sector": "Technology",
@@ -2931,6 +2898,39 @@
    "ats": "greenhouse"
   },
   {
+   "company": "Roblox",
+   "rank": null,
+   "sector": "Gaming",
+   "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+   "location": "Vancouver, British Columbia, Canada",
+   "is_us": false,
+   "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "age_days": 24,
+   "ats": "greenhouse"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Dev Engineer Intern",
+   "location": "San Jose, San Jose, CRI",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+   "age_days": 25,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Critical Infrastructure Engineer Intern, Fielding Engineering",
+   "location": "Jakarta, JABODETABEK, IDN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering",
+   "age_days": 25,
+   "ats": "custom"
+  },
+  {
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
@@ -2938,7 +2938,7 @@
    "location": "Berlin, Berlin, DEU",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2",
-   "age_days": 28,
+   "age_days": 29,
    "ats": "custom"
   },
   {
@@ -2995,17 +2995,6 @@
    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004",
    "age_days": 29,
    "ats": "greenhouse"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Development Engineer Intern - 2027, Beijing",
-   "location": "Beijing, CHN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10612415/software-development-engineer-intern-2027-beijing",
-   "age_days": 30,
-   "ats": "custom"
   },
   {
    "company": "General Motors",
@@ -3140,13 +3129,13 @@
    "ats": "ashby"
   },
   {
-   "company": "Dell Technologies",
-   "rank": 41,
-   "sector": "Technology",
-   "title": "Data Science Undergraduate Intern",
-   "location": "Singapore",
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Development Engineer Intern - 2027, Beijing",
+   "location": "Beijing, CHN",
    "is_us": false,
-   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D11255",
+   "url": "https://www.amazon.jobs/en/jobs/10612415/software-development-engineer-intern-2027-beijing",
    "age_days": 31,
    "ats": "custom"
   },
@@ -3160,6 +3149,17 @@
    "url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
    "age_days": 31,
    "ats": "ashby"
+  },
+  {
+   "company": "Dell Technologies",
+   "rank": 41,
+   "sector": "Technology",
+   "title": "Data Science Undergraduate Intern",
+   "location": "Singapore",
+   "is_us": false,
+   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D11255",
+   "age_days": 32,
+   "ats": "custom"
   },
   {
    "company": "Apple",
@@ -3345,7 +3345,7 @@
    "location": "Herndon, Virginia, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
-   "age_days": 40,
+   "age_days": 41,
    "ats": "custom"
   },
   {
@@ -3356,7 +3356,7 @@
    "location": "Umatilla, Oregon, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
-   "age_days": 40,
+   "age_days": 41,
    "ats": "custom"
   },
   {
@@ -3393,6 +3393,17 @@
    "ats": "lever"
   },
   {
+   "company": "Snowflake",
+   "rank": null,
+   "sector": "Data Infrastructure",
+   "title": "Software Engineering Intern \u2013 Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027)",
+   "location": "PL-Warsaw-Lixa C",
+   "is_us": false,
+   "url": "https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7",
+   "age_days": 43,
+   "ats": "ashby"
+  },
+  {
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
@@ -3400,7 +3411,7 @@
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "custom"
   },
   {
@@ -3411,19 +3422,8 @@
    "location": "Luxembourg, LUX",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10602204/data-engineer-internship",
-   "age_days": 43,
+   "age_days": 44,
    "ats": "custom"
-  },
-  {
-   "company": "Snowflake",
-   "rank": null,
-   "sector": "Data Infrastructure",
-   "title": "Software Engineering Intern \u2013 Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027)",
-   "location": "PL-Warsaw-Lixa C",
-   "is_us": false,
-   "url": "https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7",
-   "age_days": 43,
-   "ats": "ashby"
   },
   {
    "company": "Apple",
@@ -3501,28 +3501,6 @@
    "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
    "age_days": 47,
    "ats": "lever"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Cloud Hardware Dev Engineer Intern",
-   "location": "Hsinchu City, TWN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10598506/cloud-hardware-dev-engineer-intern",
-   "age_days": 48,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Cloud Hardware Dev Engineer Intern",
-   "location": "Taipei City, TWN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10598501/cloud-hardware-dev-engineer-intern",
-   "age_days": 48,
-   "ats": "custom"
   },
   {
    "company": "Apple",
@@ -3657,6 +3635,28 @@
    "ats": "lever"
   },
   {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Cloud Hardware Dev Engineer Intern",
+   "location": "Hsinchu City, TWN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10598506/cloud-hardware-dev-engineer-intern",
+   "age_days": 49,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Cloud Hardware Dev Engineer Intern",
+   "location": "Taipei City, TWN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10598501/cloud-hardware-dev-engineer-intern",
+   "age_days": 49,
+   "ats": "custom"
+  },
+  {
    "company": "Palantir Technologies",
    "rank": null,
    "sector": "Data Infrastructure",
@@ -3730,41 +3730,8 @@
    "location": "Santa Clara, California",
    "is_us": true,
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249749",
-   "age_days": 53,
+   "age_days": 54,
    "ats": "greenhouse"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Business Developer Intern, Early Careers 2027",
-   "location": "London, England, GBR",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10593322/business-developer-intern-early-careers-2027",
-   "age_days": 55,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Business Developer Intern, Early Careers 2027",
-   "location": "Munich, Bavaria, DEU",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027",
-   "age_days": 55,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
-   "location": "Seattle, Washington, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
-   "age_days": 55,
-   "ats": "custom"
   },
   {
    "company": "Zoox",
@@ -3825,32 +3792,32 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
-   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
-   "location": "Austin, Texas, USA",
+   "title": "Business Developer Intern, Early Careers 2027",
+   "location": "London, England, GBR",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10593322/business-developer-intern-early-careers-2027",
+   "age_days": 56,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Business Developer Intern, Early Careers 2027",
+   "location": "Munich, Bavaria, DEU",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10593299/business-developer-intern-early-careers-2027",
+   "age_days": 56,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
+   "location": "Seattle, Washington, USA",
    "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
-   "age_days": 56,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
-   "location": "Haifa, Haifa, ISR",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel",
-   "age_days": 56,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-   "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
+   "url": "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
    "age_days": 56,
    "ats": "custom"
   },
@@ -3863,6 +3830,39 @@
    "is_us": false,
    "url": "https://jobs.apple.com/en-us/details/200689651/subject-matter-expert-data-science-intern",
    "age_days": 56,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
+   "location": "Austin, Texas, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
+   "age_days": 57,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
+   "location": "Haifa, Haifa, ISR",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel",
+   "age_days": 57,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
+   "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
+   "age_days": 57,
    "ats": "custom"
   },
   {
@@ -3886,17 +3886,6 @@
    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242196007",
    "age_days": 57,
    "ats": "greenhouse"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Development Engineer Intern, Amazon University Talent Acquisition",
-   "location": "Sao Paulo, Sao Paulo, BRA",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition",
-   "age_days": 58,
-   "ats": "custom"
   },
   {
    "company": "Apple",
@@ -3957,11 +3946,22 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
+   "title": "Software Development Engineer Intern, Amazon University Talent Acquisition",
+   "location": "Sao Paulo, Sao Paulo, BRA",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition",
+   "age_days": 59,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
    "title": "2027 Software Dev Engineer Intern (Embedded Systems) - UK",
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10588998/2027-software-dev-engineer-intern-embedded-systems-uk",
-   "age_days": 59,
+   "age_days": 60,
    "ats": "custom"
   },
   {
@@ -3972,7 +3972,7 @@
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10588762/2027-software-dev-engineer-intern-machine-learning-uk",
-   "age_days": 59,
+   "age_days": 60,
    "ats": "custom"
   },
   {
@@ -3983,7 +3983,7 @@
    "location": "Redmond, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
-   "age_days": 62,
+   "age_days": 63,
    "ats": "custom"
   },
   {
@@ -3994,7 +3994,7 @@
    "location": "SGP",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services",
-   "age_days": 62,
+   "age_days": 63,
    "ats": "custom"
   },
   {
@@ -4119,17 +4119,6 @@
    "ats": "custom"
   },
   {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "2027 Software Dev Engineer Intern - ZAF",
-   "location": "Cape Town, Western Cape, ZAF",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10576864/2027-software-dev-engineer-intern-zaf",
-   "age_days": 72,
-   "ats": "custom"
-  },
-  {
    "company": "Netflix",
    "rank": 105,
    "sector": "Media",
@@ -4152,6 +4141,17 @@
    "ats": "ashby"
   },
   {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "2027 Software Dev Engineer Intern - ZAF",
+   "location": "Cape Town, Western Cape, ZAF",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10576864/2027-software-dev-engineer-intern-zaf",
+   "age_days": 73,
+   "ats": "custom"
+  },
+  {
    "company": "Snowflake",
    "rank": null,
    "sector": "Data Infrastructure",
@@ -4163,6 +4163,17 @@
    "ats": "ashby"
   },
   {
+   "company": "Apple",
+   "rank": 4,
+   "sector": "Technology",
+   "title": "AI & Project Operations Intern \u2013 Managing Director Office, Greater China",
+   "location": "China",
+   "is_us": false,
+   "url": "https://jobs.apple.com/en-us/details/200682902/ai-project-operations-intern-managing-director-office-greater-china",
+   "age_days": 76,
+   "ats": "custom"
+  },
+  {
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
@@ -4170,7 +4181,7 @@
    "location": "Zapopan, Jalisco, MEX",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition",
-   "age_days": 76,
+   "age_days": 77,
    "ats": "custom"
   },
   {
@@ -4181,18 +4192,7 @@
    "location": "Mexico City, Mexico City, MEX",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10574925/software-development-engineer-intern-amazon-university-talent-acquisition",
-   "age_days": 76,
-   "ats": "custom"
-  },
-  {
-   "company": "Apple",
-   "rank": 4,
-   "sector": "Technology",
-   "title": "AI & Project Operations Intern \u2013 Managing Director Office, Greater China",
-   "location": "China",
-   "is_us": false,
-   "url": "https://jobs.apple.com/en-us/details/200682902/ai-project-operations-intern-managing-director-office-greater-china",
-   "age_days": 76,
+   "age_days": 77,
    "ats": "custom"
   },
   {
@@ -4225,7 +4225,7 @@
    "location": "Dublin, IRL",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10571720/system-engineer-internship-2027-6-months-esc-managed-operations",
-   "age_days": 78,
+   "age_days": 79,
    "ats": "custom"
   },
   {
@@ -4236,7 +4236,7 @@
    "location": "Madrid, Community of Madrid, ESP",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10571718/system-engineer-internship-2027-6-months-esc-managed-operations",
-   "age_days": 78,
+   "age_days": 79,
    "ats": "custom"
   },
   {
@@ -4247,7 +4247,7 @@
    "location": "Redmond, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
-   "age_days": 78,
+   "age_days": 79,
    "ats": "custom"
   },
   {
@@ -4269,7 +4269,7 @@
    "location": "Amsterdam, North Holland, NLD",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10568017/2027-software-dev-engineer-intern-netherlands",
-   "age_days": 80,
+   "age_days": 81,
    "ats": "custom"
   },
   {
@@ -4280,7 +4280,7 @@
    "location": "Nairobi, KEN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10567710/cloud-support-associate-internship-april-2027-start-support-engineering-support-engineering",
-   "age_days": 83,
+   "age_days": 84,
    "ats": "custom"
   },
   {
@@ -4291,7 +4291,7 @@
    "location": "Cape Town, Western Cape, ZAF",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10567708/cloud-support-associate-internship-april-2027-start-support-engineering",
-   "age_days": 83,
+   "age_days": 84,
    "ats": "custom"
   },
   {
@@ -4302,7 +4302,7 @@
    "location": "Dublin, IRL",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10567711/cloud-support-associate-internship-april-2027-start-support-engineering",
-   "age_days": 83,
+   "age_days": 84,
    "ats": "custom"
   },
   {
@@ -4313,7 +4313,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
-   "age_days": 83,
+   "age_days": 84,
    "ats": "custom"
   },
   {
@@ -4335,7 +4335,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
-   "age_days": 85,
+   "age_days": 86,
    "ats": "custom"
   },
   {
@@ -4346,7 +4346,7 @@
    "location": "San Francisco, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
-   "age_days": 85,
+   "age_days": 86,
    "ats": "custom"
   },
   {
@@ -4370,17 +4370,6 @@
    "url": "https://jobs.ashbyhq.com/snowflake/ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8",
    "age_days": 86,
    "ats": "ashby"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)",
-   "location": "Seattle, Washington, USA",
-   "is_us": true,
-   "url": "https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
-   "age_days": 91,
-   "ats": "custom"
   },
   {
    "company": "Ramp",
@@ -4408,11 +4397,22 @@
    "company": "Amazon",
    "rank": 1,
    "sector": "Retailing",
+   "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)",
+   "location": "Seattle, Washington, USA",
+   "is_us": true,
+   "url": "https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
+   "age_days": 92,
+   "ats": "custom"
+  },
+  {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
    "title": "2027 Software Dev Engineer Intern - Poland",
    "location": "Gdansk, Pomeranian Voivodeship, POL",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10555873/2027-software-dev-engineer-intern-poland",
-   "age_days": 93,
+   "age_days": 94,
    "ats": "custom"
   },
   {
@@ -4423,7 +4423,7 @@
    "location": "Madrid, Community of Madrid, ESP",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain",
-   "age_days": 93,
+   "age_days": 94,
    "ats": "custom"
   },
   {
@@ -4434,7 +4434,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us",
-   "age_days": 93,
+   "age_days": 94,
    "ats": "custom"
   },
   {
@@ -4445,7 +4445,7 @@
    "location": "Luxembourg, LUX",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10554706/2027-software-dev-engineer-intern-luxembourg",
-   "age_days": 94,
+   "age_days": 95,
    "ats": "custom"
   },
   {
@@ -4456,7 +4456,7 @@
    "location": "Berlin, Berlin, DEU",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany",
-   "age_days": 94,
+   "age_days": 95,
    "ats": "custom"
   },
   {
@@ -4467,7 +4467,7 @@
    "location": "London, England, GBR",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom",
-   "age_days": 94,
+   "age_days": 95,
    "ats": "custom"
   },
   {
@@ -4478,7 +4478,7 @@
    "location": "Vancouver, British Columbia, CAN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
-   "age_days": 97,
+   "age_days": 98,
    "ats": "custom"
   },
   {
@@ -4489,7 +4489,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us",
-   "age_days": 97,
+   "age_days": 98,
    "ats": "custom"
   },
   {
@@ -4500,7 +4500,7 @@
    "location": "Seattle, Washington, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
-   "age_days": 98,
+   "age_days": 99,
    "ats": "custom"
   },
   {
@@ -4511,7 +4511,7 @@
    "location": "Munich, Bavaria, DEU",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10544726/business-developer-intern-2027-6-months",
-   "age_days": 99,
+   "age_days": 100,
    "ats": "custom"
   },
   {
@@ -4522,18 +4522,7 @@
    "location": "Toronto, Ontario, CAN",
    "is_us": false,
    "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
-   "age_days": 104,
-   "ats": "custom"
-  },
-  {
-   "company": "Amazon",
-   "rank": 1,
-   "sector": "Retailing",
-   "title": "Software Development Engineer Intern, ROBOTICS - 2027",
-   "location": "Toronto, Ontario, CAN",
-   "is_us": false,
-   "url": "https://www.amazon.jobs/en/jobs/10535280/software-development-engineer-intern-robotics-2027",
-   "age_days": 106,
+   "age_days": 105,
    "ats": "custom"
   },
   {
@@ -4559,6 +4548,17 @@
    "ats": "ashby"
   },
   {
+   "company": "Amazon",
+   "rank": 1,
+   "sector": "Retailing",
+   "title": "Software Development Engineer Intern, ROBOTICS - 2027",
+   "location": "Toronto, Ontario, CAN",
+   "is_us": false,
+   "url": "https://www.amazon.jobs/en/jobs/10535280/software-development-engineer-intern-robotics-2027",
+   "age_days": 107,
+   "ats": "custom"
+  },
+  {
    "company": "Sierra",
    "rank": null,
    "sector": "Artificial Intelligence",
@@ -4577,7 +4577,7 @@
    "location": "North Reading, Massachusetts, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
-   "age_days": 111,
+   "age_days": 112,
    "ats": "custom"
   },
   {
@@ -4665,7 +4665,7 @@
    "location": "Cupertino, California, USA",
    "is_us": true,
    "url": "https://www.amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027",
-   "age_days": 119,
+   "age_days": 120,
    "ats": "custom"
   },
   {
