@@ -2,7 +2,7 @@
 
 Software-engineering **internship** postings (Summer 2027 cycle), pulled straight from the applicant tracking systems of the [2026 Fortune 500](https://fortune.com/ranking/fortune500/2026/) plus a curated list of technology companies outside it.
 
-**473 open postings** (251 in the US) across **92 companies** · last refreshed 2026-12-25 23:58:33 UTC
+**485 open postings** (261 in the US) across **93 companies** · last refreshed 2026-12-26 05:10:06 UTC
 
 Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more were identified but their `robots.txt` disallows crawling, so they are listed as links only. 429 are still unresolved — see [Coverage](#coverage).
 
@@ -59,20 +59,27 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Planet Labs** | Intern, Machine Learning & AI | San Francisco, CA | 7d | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) |
 | — | **Planet Labs** | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | 7d | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
 | — | **Planet Labs** | Intern, Software Engineer - Enterprise AI | San Francisco, CA | 7d | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
-| — | **Pinterest** | Master's Data Science Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138097) |
-| — | **Pinterest** | Master's Machine Learning Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138090) |
-| — | **Pinterest** | PhD Data Science Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) |
-| — | **Pinterest** | PhD Machine Learning Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) |
-| — | **Pinterest** | Software Engineering Intern 2027 (Toronto) | Toronto, ON, CA | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
-| — | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
+| 202 | **State Street** | Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 8d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234) |
+| 202 | **State Street** | Full Stack Development Intern, Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 8d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232) |
 | — | **Epic Games** | AI Programmer Intern | Cary,North Carolina,United States | 8d | [Apply](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) |
 | — | **Duolingo** | Data Scientist, Intern (PhD) | New York, NY; Pittsburgh, PA | 8d | [Apply](https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002) |
 | — | **Schonfeld** | 2027 Software Engineering Intern | Greenwich, Connecticut, United States | 8d | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) |
 | — | **Handshake** | Software Engineer Intern | San Francisco, CA | 8d | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) |
 | — | **Astranis** | Software Engineer Backend Intern (Summer 2027) | San Francisco, CA | 8d | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4705214006) |
 | — | **Roblox** | [2027] Data Scientist - PhD Intern | San Mateo, CA, United States | 8d | [Apply](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) |
+| — | **Pinterest** | Master's Data Science Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138097) |
+| — | **Pinterest** | Master's Machine Learning Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138090) |
+| — | **Pinterest** | PhD Data Science Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) |
+| — | **Pinterest** | PhD Machine Learning Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) |
+| — | **Pinterest** | Software Engineering Intern 2027 (Toronto) | Toronto, ON, CA | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
+| — | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | 1 | **Amazon** | 2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD) | Seattle, Washington, USA | 9d | [Apply](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) |
 | 88 | **Intel** | AI/LLM Engineering PhD Intern | US, Oregon, Hillsboro | 9d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233) |
+| 202 | **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 9d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801236) |
+| 202 | **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 9d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238) |
+| 202 | **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | 9d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801237) |
+| 202 | **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts | 9d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) |
+| 202 | **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts | 9d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) |
 | 329 | **DoorDash** | Machine Learning Intern (Masters) - Summer 2027 | San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA | 9d | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) |
 | 329 | **DoorDash** | Machine Learning Intern (PhD) - Summer 2027 | San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA | 9d | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) |
 | 329 | **DoorDash** | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | 9d | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) |
@@ -90,6 +97,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Instacart** | Machine Learning Engineer, PhD Intern | United States - Remote | 10d | [Apply](https://instacart.careers/job/?gh_jid=8487902) |
 | — | **Instacart** | Machine Learning PhD Intern, Economics | United States - Remote | 10d | [Apply](https://instacart.careers/job/?gh_jid=8487972) |
 | — | **Samsung Semiconductor** | Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scranton) | 10d | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
+| 202 | **State Street** | State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027 | Boston, Massachusetts | 11d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---AI-Risk-Governance---Summer-Internship-2027_R-802324) |
 | — | **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY | 11d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
 | — | **Lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA | 11d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
 | — | **Lyft** | PhD Machine Learning Software Engineer Intern (Summer 2027) | San Francisco, CA | 11d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002) |
@@ -137,6 +145,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **SingleStore** | Software Engineer Intern- Engine-2027 | United States | 21d | [Apply](https://job-boards.greenhouse.io/singlestore/jobs/8154399) |
 | — | **SingleStore** | Software Engineer Intern- Helios- 2027 | United States | 21d | [Apply](https://job-boards.greenhouse.io/singlestore/jobs/8205514) |
 | — | **Affirm** | Software Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | 23d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
+| 202 | **State Street** | Software Engineer Internship - Full-time (Jan - June 2027) | Quincy, Massachusetts | 24d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732) |
 | — | **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | 24d | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 | — | **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 | Newark, CA | 24d | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
 | — | **Skydio** | Autonomy Engineer Intern, Autonomy Infrastructure, Systems and Tools, 2027 (HQ) | San Mateo, California, United States | 24d | [Apply](https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb) |
@@ -155,6 +164,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 88 | **Intel** | AI Data Science / Software Engineering PhD Intern New 2027 | US, Oregon, Hillsboro | 1mo | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) |
 | 88 | **Intel** | AI Data Science / Software Engineering PhD Intern New 2027 | US, Oregon, Hillsboro | 1mo | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288140) |
 | 114 | **Salesforce** | Summer 2027 Intern - AI Research | California - Palo Alto | 1mo | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) |
+| 202 | **State Street** | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Boston, Massachusetts | 1mo | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) |
 | — | **SambaNova Systems** | AI Performance Engineer Intern | Austin, Texas, United States; San Jose, California, United States | 1mo | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) |
 | — | **SambaNova Systems** | Cloud Platform Engineer Intern (San Jose) | San Jose, California, United States | 1mo | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004) |
 | — | **SambaNova Systems** | Machine Learning Engineer Intern | Austin, Texas, United States; San Jose, California, United States | 1mo | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) |
@@ -265,27 +275,27 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Palantir Technologies** | Software Engineer, Internship | Palo Alto, CA | 66mo | [Apply](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) |
 
 <details>
-<summary>International (213) and unstated location (9)</summary>
+<summary>International (213) and unstated location (11)</summary>
 
 ### International
 
 | # | Company | Role | Location | Age | |
 |---|---------|------|----------|-----|-|
-| — | **Snowflake** | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C | 1d | [Apply](https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52) |
 | 1 | **Amazon** | Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team | Shenzhen, CHN | 2d | [Apply](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) |
 | 192 | **Adobe** | 2027 Intern - GTM AI Engineer Intern | San Jose | 2d | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | 192 | **Adobe** | 2027 Intern - GTM AI Product Management Intern | San Jose | 2d | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
+| — | **Snowflake** | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C | 2d | [Apply](https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52) |
 | 88 | **Intel** | AI Software Engineer Intern | PRC, Shanghai | 3d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837) |
 | — | **MongoDB** | 2027 - Summer Software Engineer Intern, Dublin | Dublin | 3d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8267099) |
 | — | **Zebra Technologies** | 2027 (6-months) Internship (Singapore) - Regional Product Management & Artificial Intelligence | Singapore | 3d | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Singapore/XMLNAME-2027--6-months--Internship--Singapore----Regional-Product-Management---Artificial-Intelligence_JR104347) |
-| — | **Bosch** | Software Engineering Intern – Agentic AI Platform | Sunnyvale, us | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| — | **Bosch** | [EMN] Hardware Internship for High-Performance Computing Platform (3–6 Months) | Ho Chi Minh, vn | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) |
-| — | **Bosch** | [SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain) | Ho Chi Minh, vn | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) |
-| — | **Bosch** | AI/ML: Foundation Models - Intern | Sunnyvale, us | 3d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| — | **Bosch** | AI-Native Software Engineering Intern | Tranås, se | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
-| — | **Bosch** | Paid Internship in AI Application Team (f/m) | Warszawa, pl | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
-| — | **Bosch** | [Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern | An Phuoc Commune, vn | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) |
-| 77 | **AbbVie** | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, us | 5d | [Apply](https://jobs.smartrecruiters.com/abbvie/3743990017553036) |
+| — | **Bosch** | Software Engineering Intern – Agentic AI Platform | Sunnyvale, us | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
+| — | **Bosch** | [EMN] Hardware Internship for High-Performance Computing Platform (3–6 Months) | Ho Chi Minh, vn | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168457169) |
+| — | **Bosch** | [SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain) | Ho Chi Minh, vn | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168450649) |
+| — | **Bosch** | AI/ML: Foundation Models - Intern | Sunnyvale, us | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
+| — | **Bosch** | AI-Native Software Engineering Intern | Tranås, se | 5d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168250950) |
+| — | **Bosch** | Paid Internship in AI Application Team (f/m) | Warszawa, pl | 5d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168197530) |
+| — | **Bosch** | [Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern | An Phuoc Commune, vn | 5d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168058164) |
+| 77 | **AbbVie** | 2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate) | North Chicago, us | 6d | [Apply](https://jobs.smartrecruiters.com/abbvie/3743990017553036) |
 | 1 | **Amazon** | 2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition | Zurich, Zurich, CHE | 7d | [Apply](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) |
 | 1 | **Amazon** | Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services | Taipei City, TWN | 7d | [Apply](https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services) |
 | 4 | **Apple** | Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation | United Kingdom | 7d | [Apply](https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation) |
@@ -294,10 +304,6 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 88 | **Intel** | Research Scientist Intern - Graphics, ML (m/f/d) | Germany, Munich | 7d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481) |
 | — | **Point72** | 2027 MI Data Research & AI Intern - APAC | Hong Kong, Singapore, Japan | 7d | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
 | — | **Motional** | Software Engineering Internship, Remote Vehicle Assistance (RVA) | Singapore, Central, Singapore | 7d | [Apply](https://motional.com/open-positions/?gh_jid=8236919003#/8236919003) |
-| — | **Pinterest** | Machine Learning Intern 2027 (Dublin) | Dublin, IE | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
-| — | **Pinterest** | Machine Learning Intern 2027 (Zurich) | Zurich, CH | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214757) |
-| — | **Pinterest** | Software Engineering Intern 2027 (Dublin) | Dublin, IE | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138034) |
-| — | **Pinterest** | Software Engineering Intern 2027 (Zurich) | Zurich, CH | 7d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214745) |
 | 1 | **Amazon** | 2027 Software Dev Engineer Intern - Cairo, Egypt | Cairo, EGY | 8d | [Apply](https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt) |
 | 1 | **Amazon** | Software Dev Engineer Internship, Database,  DBS Redshift | Berlin, Berlin, DEU | 8d | [Apply](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) |
 | 1 | **Amazon** | Software Dev Engineer Internship, Amazon Linux | Dresden, Saxony, DEU | 8d | [Apply](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) |
@@ -317,12 +323,16 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Astranis** | Embedded Software Developer, Network/Payload Intern (Winter 2027) | San Francisco | 8d | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704571006) |
 | — | **Astranis** | Flight Software Intern (Summer 2027) | San Francisco | 8d | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704598006) |
 | — | **Astranis** | Flight Software Intern (Winter 2027) | San Francisco | 8d | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704595006) |
-| — | **Samsara** | Software Engineering Internship - London | London - UK2 | 8d | [Apply](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
+| — | **Pinterest** | Machine Learning Intern 2027 (Dublin) | Dublin, IE | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
+| — | **Pinterest** | Machine Learning Intern 2027 (Zurich) | Zurich, CH | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214757) |
+| — | **Pinterest** | Software Engineering Intern 2027 (Dublin) | Dublin, IE | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138034) |
+| — | **Pinterest** | Software Engineering Intern 2027 (Zurich) | Zurich, CH | 8d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214745) |
 | 1 | **Amazon** | Business Developer Intern - 2027 - 6 months | Munich, Bavaria, DEU | 9d | [Apply](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) |
 | 4 | **Apple** | Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding | Switzerland | 9d | [Apply](https://jobs.apple.com/en-us/details/200698170/machine-learning-engineer-intern-speech-synthesis-and-audio-understanding) |
 | 432 | **Western Digital** | Intern, Firmware Engineering | Petaling Jaya, my | 9d | [Apply](https://jobs.smartrecruiters.com/westerndigital/744000167364669) |
 | — | **Asana** | Software Engineer Intern | Vancouver, BC | 9d | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | — | **Asana** | Software Engineer Intern | Reykjavík | 9d | [Apply](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) |
+| — | **Samsara** | Software Engineering Internship - London | London - UK2 | 9d | [Apply](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
 | 88 | **Intel** | Software Engineering Intern | Poland, Gdansk | 10d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Software-Engineering-Intern_JR0289982) |
 | 114 | **Salesforce** | Summer 2027 Intern - AI Research | Singapore - Singapore | 10d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2) |
 | — | **Stripe** | High School Internship, Software Engineering (Summer 2027) | Seattle, San Francisco | 10d | [Apply](https://stripe.com/jobs/search?gh_jid=8241260) |
@@ -338,7 +348,6 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 63 | **Capital One Financial** | Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 | Toronto, ON | 11d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) |
 | 63 | **Capital One Financial** | Intern, Full Stack Software Engineer - Team Sprout - Summer 2027 | Toronto, ON | 11d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) |
 | 234 | **Global Partners** | Data Science Intern | Newton Office | 11d | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
-| — | **Snowflake** | Applied AI Intern - Warsaw 2027 | PL-Warsaw-Lixa C | 11d | [Apply](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) |
 | — | **Brex** | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | 11d | [Apply](https://www.brex.com/careers/8935242002?gh_jid=8935242002) |
 | — | **Lyft** | Business Systems Engineer Intern, Finance Technology (Summer 2027) | Toronto, Canada | 11d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) |
 | — | **Lyft** | Data Science Intern, Algorithms (Summer 2027 - Toronto) | Toronto, Canada | 11d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
@@ -347,6 +356,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Lyft** | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) | Toronto, Canada | 11d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | — | **Lyft** | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto, Canada | 11d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
 | — | **Zynga** | AI Artist Intern (UI) - Socialpoint | Barcelona, Spain | 11d | [Apply](https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004) |
+| — | **Snowflake** | Applied AI Intern - Warsaw 2027 | PL-Warsaw-Lixa C | 12d | [Apply](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) |
 | — | **SpaceX** | Spring 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | 13d | [Apply](https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002) |
 | — | **SpaceX** | Summer 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | 13d | [Apply](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) |
 | 1 | **Amazon** | 2027 Software Dev Engineer Intern - Edinburgh | Edinburgh, Scotland, GBR | 14d | [Apply](https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) |
@@ -409,10 +419,10 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 4 | **Apple** | Internship - Software Development Intern - Core OS | Czechia | 1mo | [Apply](https://jobs.apple.com/en-us/details/200694476/internship-software-development-intern-core-os) |
 | 1 | **Amazon** | Data Engineer Internship | London, England, GBR | 1mo | [Apply](https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship) |
 | 1 | **Amazon** | Data Engineer Internship | Luxembourg, LUX | 1mo | [Apply](https://www.amazon.jobs/en/jobs/10602204/data-engineer-internship) |
-| — | **Snowflake** | Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027) | PL-Warsaw-Lixa C | 1mo | [Apply](https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7) |
 | 4 | **Apple** | RFHW Systems Engineer Intern - Shanghai or Shenzhen | China | 1mo | [Apply](https://jobs.apple.com/en-us/details/200694023/rfhw-systems-engineer-intern-shanghai-or-shenzhen) |
 | 432 | **Western Digital** | Summer 2027 Intern - Software Engineering | San Jose, us | 1mo | [Apply](https://jobs.smartrecruiters.com/westerndigital/744000160975819) |
 | — | **Etched** | Chip Simulation Software Intern | San Jose | 1mo | [Apply](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8) |
+| — | **Snowflake** | Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027) | PL-Warsaw-Lixa C | 1mo | [Apply](https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7) |
 | 1 | **Amazon** | Cloud Hardware Dev Engineer Intern | Hsinchu City, TWN | 1mo | [Apply](https://www.amazon.jobs/en/jobs/10598506/cloud-hardware-dev-engineer-intern) |
 | 1 | **Amazon** | Cloud Hardware Dev Engineer Intern | Taipei City, TWN | 1mo | [Apply](https://www.amazon.jobs/en/jobs/10598501/cloud-hardware-dev-engineer-intern) |
 | 4 | **Apple** | Apple Applied AI & Software Engineering Intern (Finance GBS) - Shanghai | China | 1mo | [Apply](https://jobs.apple.com/en-us/details/200691508/apple-applied-ai-software-engineering-intern-finance-gbs-shanghai) |
@@ -491,6 +501,8 @@ _Usually a multi-site requisition; open the posting to see where._
 
 | # | Company | Role | Location | Age | |
 |---|---------|------|----------|-----|-|
+| 202 | **State Street** | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | 2 Locations | 4d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
+| 202 | **State Street** | Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | 2 Locations | 9d | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) |
 | 114 | **Salesforce** | Summer 2027 Intern - DevOps Engineer - Security & Government | 2 Locations | 15d | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
 | 63 | **Capital One Financial** | Current PhD - Data Science Internship - Summer 2027 | 8 Locations | 25d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1) |
 | 63 | **Capital One Financial** | Current Master's - Data Science Internship - Summer 2027 | 8 Locations | 25d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1) |
@@ -1536,4 +1548,4 @@ The 15 minutes comes from a Cloudflare Worker in `trigger/`, not from GitHub's `
 
 ---
 
-Company list: Fortune 500 (2026 edition) plus 487 technology companies from `data/extra_companies.json`. Generated 2026-12-25. Code and data are [MIT licensed](LICENSE).
+Company list: Fortune 500 (2026 edition) plus 487 technology companies from `data/extra_companies.json`. Generated 2026-12-26. Code and data are [MIT licensed](LICENSE).
