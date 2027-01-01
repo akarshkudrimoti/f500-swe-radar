@@ -2,7 +2,7 @@
 
 Software-engineering **internship** postings (Summer 2027 cycle), pulled straight from the applicant tracking systems of the [2026 Fortune 500](https://fortune.com/ranking/fortune500/2026/) plus a curated list of technology companies outside it.
 
-**444 open postings** (247 in the US) across **90 companies** · last refreshed 2027-01-01 12:54:11 UTC
+**504 open postings** (273 in the US) across **91 companies** · last refreshed 2027-01-01 18:33:52 UTC
 
 Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more were identified but their `robots.txt` disallows crawling, so they are listed as links only. 429 are still unresolved — see [Coverage](#coverage).
 
@@ -21,6 +21,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Lyft** | PhD Machine Learning Software Engineer Intern (Summer 2027) | San Francisco, CA | 2d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002) |
 | — | **Skydio** | Embedded Software Engineer Intern - Fall 2027 | San Mateo, California, United States | 2d | [Apply](https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260) |
 | — | **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | 2d | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) |
+| 16 | **Nvidia** | Developer Relations Manager Intern, CSP Team – Summer 2027 | US, CA, Santa Clara | 3d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048) |
 | — | **Stripe** | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 3d | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
 | — | **Stripe** | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 3d | [Apply](https://stripe.com/jobs/search?gh_jid=8328662) |
 | — | **Rocket Lab** | Flight Software Intern Summer 2027 | Long Beach, CA | 3d | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) |
@@ -32,9 +33,20 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Samsung Semiconductor** | Intern, ML Compiler (Kernel Auto-Tuning) | San Jose, California, United States | 3d | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003) |
 | — | **Samsung Semiconductor** | Intern, SSD Firmware Development | San Jose, California, United States | 3d | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) |
 | — | **Samsung Semiconductor** | Intern, SSD Firmware Engineer | San Jose, California, United States | 3d | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) |
+| 16 | **Nvidia** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | US, CA, Santa Clara | 4d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) |
 | — | **Waymo** | 2027 Summer Intern,  MS/PhD, Machine Learning Intern | Mountain View, California | 7d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
 | 376 | **Oscar Health** | Software Engineering Intern | New York, New York, United States | 10d | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472) |
 | — | **Braze** | Intern, Software Engineering | New York City | 10d | [Apply](https://job-boards.greenhouse.io/braze/jobs/8301086) |
+| — | **Appian** | Information Security Engineer Intern | McLean, Virginia | 10d | [Apply](https://job-boards.greenhouse.io/appian/jobs/8088496) |
+| — | **Appian** | Software Engineering Intern | McLean, Virginia | 10d | [Apply](https://job-boards.greenhouse.io/appian/jobs/8041237) |
+| — | **Nintendo of America** | Intern - Software Engineer, Audio (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4470048009) |
+| — | **Nintendo of America** | Intern - Software Engineer, Connectivity (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4472147009) |
+| — | **Nintendo of America** | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4471972009) |
+| — | **Nintendo of America** | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4469762009) |
+| — | **Nintendo of America** | Intern - Software Engineer, DevOps (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4472002009) |
+| — | **Nintendo of America** | Intern - Software Engineer, Graphics (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4473550009) |
+| — | **Nintendo of America** | Intern - Software Engineer, Performance Tools (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4473568009) |
+| — | **Nintendo of America** | Intern - Software Engineer, Platform Security (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4469778009) |
 | — | **Anduril Industries** | 2027 Business Systems Engineer Intern | Costa Mesa, California, United States | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) |
 | — | **Anduril Industries** | 2027 Business Systems Engineer Intern - AES | Costa Mesa, California, United States | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
 | — | **Anduril Industries** | 2027 Field Test Engineer Intern | Costa Mesa, California, United States; Quincy, Massachusetts, United States | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007) |
@@ -47,16 +59,6 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Anduril Industries** | 2027 Systems Engineer Intern | Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007) |
 | — | **Anduril Industries** | Winter 2027 Quality & Test Engineer Co-op | Ashville, Ohio, United States; Santa Ana, California, United States | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007) |
 | — | **Anduril Industries** | Winter 2027 Software Engineer Co-op | Quincy, Massachusetts, United States | 10d | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007) |
-| — | **Appian** | Information Security Engineer Intern | McLean, Virginia | 10d | [Apply](https://job-boards.greenhouse.io/appian/jobs/8088496) |
-| — | **Appian** | Software Engineering Intern | McLean, Virginia | 10d | [Apply](https://job-boards.greenhouse.io/appian/jobs/8041237) |
-| — | **Nintendo of America** | Intern - Software Engineer, Audio (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4470048009) |
-| — | **Nintendo of America** | Intern - Software Engineer, Connectivity (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4472147009) |
-| — | **Nintendo of America** | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4471972009) |
-| — | **Nintendo of America** | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4469762009) |
-| — | **Nintendo of America** | Intern - Software Engineer, DevOps (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4472002009) |
-| — | **Nintendo of America** | Intern - Software Engineer, Graphics (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4473550009) |
-| — | **Nintendo of America** | Intern - Software Engineer, Performance Tools (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4473568009) |
-| — | **Nintendo of America** | Intern - Software Engineer, Platform Security (NTD) | Redmond, WA | 10d | [Apply](https://careers.nintendo.com/?gh_jid=4469778009) |
 | 260 | **Leidos Holdings** | Missile Systems Engineer Intern | Huntsville, AL | 11d | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00199701) |
 | 357 | **Airbnb** | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | 11d | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | — | **Waymo** | 2027 Summer Intern, MS/PhD, Machine Learning Engineer | Mountain View, California | 11d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
@@ -66,12 +68,6 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure (Data Mining) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | 11d | [Apply](https://motional.com/open-positions/?gh_jid=8240747003#/8240747003) |
 | — | **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure  (ML Evaluation) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | 11d | [Apply](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) |
 | — | **Kodiak Robotics** | Software Internships - General Application | Mountain View, CA | 11d | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) |
-| — | **Pinterest** | Master's Data Science Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138097) |
-| — | **Pinterest** | Master's Machine Learning Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138090) |
-| — | **Pinterest** | PhD Data Science Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) |
-| — | **Pinterest** | PhD Machine Learning Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) |
-| — | **Pinterest** | Software Engineering Intern 2027 (Toronto) | Toronto, ON, CA | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
-| — | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | — | **Point72** | 2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research | New York, NY | 14d | [Apply](https://boards.greenhouse.io/point72/jobs/8885299002?gh_jid=8885299002) |
 | — | **Point72** | 2027 Summer Internship – Software Engineer | New York, NY | 14d | [Apply](https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002) |
 | — | **Point72** | Machine Learning Researcher - Intern | New York | 14d | [Apply](https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002) |
@@ -82,6 +78,12 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Planet Labs** | Intern, Machine Learning & AI | San Francisco, CA | 14d | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) |
 | — | **Planet Labs** | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | 14d | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
 | — | **Planet Labs** | Intern, Software Engineer - Enterprise AI | San Francisco, CA | 14d | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
+| — | **Pinterest** | Master's Data Science Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138097) |
+| — | **Pinterest** | Master's Machine Learning Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138090) |
+| — | **Pinterest** | PhD Data Science Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) |
+| — | **Pinterest** | PhD Machine Learning Internship 2027 (USA) | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) |
+| — | **Pinterest** | Software Engineering Intern 2027 (Toronto) | Toronto, ON, CA | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
+| — | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | — | **Roblox** | [2027] Data Scientist - PhD Intern | San Mateo, CA, United States | 15d | [Apply](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) |
 | — | **Epic Games** | AI Programmer Intern | Cary,North Carolina,United States | 15d | [Apply](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) |
 | — | **Duolingo** | Data Scientist, Intern (PhD) | New York, NY; Pittsburgh, PA | 15d | [Apply](https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002) |
@@ -97,12 +99,17 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Varda Space Industries** | Flight Software Internship - Summer 2027 | El Segundo, California, United States | 16d | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003) |
 | — | **Varda Space Industries** | Site Reliability Internship - Summer 2027 | El Segundo, California, United States | 16d | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003) |
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 17d | [Apply](https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern) |
+| 16 | **Nvidia** | Developer Relations Intern, Physical AI - Summer 2027 | US, CA, Santa Clara | 17d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603) |
+| 16 | **Nvidia** | Applied Physics ML Research Intern - Summer 2027 | US, CA, Santa Clara | 17d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) |
 | — | **Stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | 17d | [Apply](https://stripe.com/jobs/search?gh_jid=8128745) |
 | — | **Instacart** | Machine Learning Engineer, PhD Intern | United States - Remote | 17d | [Apply](https://instacart.careers/job/?gh_jid=8487902) |
 | — | **Instacart** | Machine Learning PhD Intern, Economics | United States - Remote | 17d | [Apply](https://instacart.careers/job/?gh_jid=8487972) |
 | — | **Skydio** | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California, United States | 18d | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) |
 | — | **Coinbase** | Security Engineer Intern | Hybrid - New York, NY | 20d | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
+| 16 | **Nvidia** | AI Operations Technical Program Management Intern - Summer 2027 | US, CA, Santa Clara | 21d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058) |
 | — | **Duolingo** | AI Research Intern (PhD) | New York, NY; Pittsburgh, PA | 21d | [Apply](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002) |
+| 16 | **Nvidia** | Segment Sales Intern, NVIDIA Cloud Partner - Summer 2027 | US, CA, Santa Clara | 22d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Segment-Sales-Intern--NVIDIA-Cloud-Partner---Summer-2027_JR2031238-1) |
+| 16 | **Nvidia** | Research Intern, AI Agent Evaluation and Generation - Summer 2027 | US, CA, Santa Clara | 22d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) |
 | — | **Waymo** | 2027 Summer Intern, PhD, Machine Learning - World Models and RL Post-Training | Mountain View, California, United States | 22d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8283558) |
 | — | **Verkada** | Backend Software Engineering Intern 2027 | San Mateo, CA United States | 23d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5210813007) |
 | — | **Verkada** | Embedded Software Engineering Intern 2027 | San Mateo, CA United States | 23d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5211595007) |
@@ -115,6 +122,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 24d | [Apply](https://www.amazon.jobs/en/jobs/10622150/software-engineering-intern) |
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 24d | [Apply](https://www.amazon.jobs/en/jobs/10622149/software-engineering-intern) |
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 24d | [Apply](https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern) |
+| 16 | **Nvidia** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | US, CA, Santa Clara | 24d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | — | **Riot Games** | Machine Learning Engineering Intern (Masters/PhD) - Summer 2027 | Los Angeles, USA | 24d | [Apply](https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771) |
 | — | **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | 24d | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) |
 | — | **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA | 24d | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) |
@@ -137,11 +145,29 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 28d | [Apply](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern) |
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 28d | [Apply](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) |
 | 1 | **Amazon** | Software Engineering Intern | San Francisco, California, USA | 28d | [Apply](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) |
+| 16 | **Nvidia** | Agentic AI Engineer Intern - Summer 2027 | US, CA, Santa Clara | 28d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
 | — | **Databricks** | Data Science Intern (2027 Start) | Mountain View, California; San Francisco, California | 28d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) |
 | — | **Databricks** | Software Engineering Intern (2027) | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | 28d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 | — | **SingleStore** | Software Engineer Intern- Engine-2027 | United States | 28d | [Apply](https://job-boards.greenhouse.io/singlestore/jobs/8154399) |
 | — | **SingleStore** | Software Engineer Intern- Helios- 2027 | United States | 28d | [Apply](https://job-boards.greenhouse.io/singlestore/jobs/8205514) |
 | — | **iHeartMedia** | National Programming Group Intern | New York, NY (55th St) | 28d | [Apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/National-Programming-Group-Intern_Req39806-3) |
+| 16 | **Nvidia** | NVIDIA 2027 Internships: Systems Software Engineering | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
+| 16 | **Nvidia** | NVIDIA 2027 Internships: Software Engineering | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
+| 16 | **Nvidia** | NVIDIA Spring 2027 Internships: Developer and Performance Technology | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499) |
+| 16 | **Nvidia** | PhD Research Intern, Autonomous Systems and Physical AI Research - 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024171) |
+| 16 | **Nvidia** | PhD Research Intern, Physical AI - Foundation Models - 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generative-AI-for-Physical-AI---2027_JR2025025) |
+| 16 | **Nvidia** | PhD Research Intern, Fundamental Generative AI - 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Fundamental-Generative-AI---2027_JR2025406) |
+| 16 | **Nvidia** | PhD Research Intern, Programming Systems - 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Programming-Systems---2027_JR2025379) |
+| 16 | **Nvidia** | PhD Research Intern, AI-Aided Engineering – 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Aided-Engineering---2027_JR2026940) |
+| 16 | **Nvidia** | Product Manager MBA Intern, Enterprise AI - Summer 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Manager-MBA-Intern--Enterprise-AI---Summer-2027_JR2026707) |
+| 16 | **Nvidia** | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2026949) |
+| 16 | **Nvidia** | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962) |
+| 16 | **Nvidia** | Compiler Software Engineering Intern - Summer 2027 | US, WA, Redmond | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607) |
+| 16 | **Nvidia** | Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548) |
+| 16 | **Nvidia** | Performance Engineering Intern, Platform Performance and Power -  Spring 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541) |
+| 16 | **Nvidia** | AI and Quant DevTech Engineering Intern – Summer 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) |
+| 16 | **Nvidia** | Hardware Applications Engineering Intern, Physical AI – Summer 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
+| 16 | **Nvidia** | Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027 | US, CA, Santa Clara | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332) |
 | 114 | **Salesforce** | Summer 2027 Intern - AI Research | California - Palo Alto | 1mo | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1) |
 | — | **Affirm** | Software Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | 1mo | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
 | — | **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 | Newark, CA | 1mo | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) |
@@ -261,14 +287,14 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Palantir Technologies** | Software Engineer, Internship | Palo Alto, CA | 67mo | [Apply](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) |
 
 <details>
-<summary>International (190) and unstated location (7)</summary>
+<summary>International (211) and unstated location (20)</summary>
 
 ### International
 
 | # | Company | Role | Location | Age | |
 |---|---------|------|----------|-----|-|
-| — | **Samsara** | Software Engineering Internship - London | London - UK2 | 1d | [Apply](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
 | — | **Snorkel AI** | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | 1d | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004) |
+| — | **Samsara** | Software Engineering Internship - London | London - UK2 | 1d | [Apply](https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093) |
 | 1 | **Amazon** | Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware | Taipei City, TWN | 2d | [Apply](https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware) |
 | — | **Lyft** | Data Science Intern, Algorithms (Summer 2027 - Toronto) | Toronto, Canada | 2d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
 | — | **Lyft** | Hardware Field Quality Engineer Intern (Summer 2027) | Longueuil, Canada | 2d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002) |
@@ -277,6 +303,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Lyft** | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto, Canada | 2d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) |
 | — | **Bosch** | [SX/EIT-MM] Data & AI / AI Agent Engineer Intern | Thành phố Hồ Chí Minh, vn | 2d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169357939) |
 | 1 | **Amazon** | Technical Infrastructure Program Manager Intern | Mumbai, Maharashtra, IND | 4d | [Apply](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) |
+| 16 | **Nvidia** | Enterprise Software Test Development Engineer (RDSS Intern) | Taiwan, Taipei | 4d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2032342) |
 | — | **Bosch** | Extracurricular Internship: AI & Automation Developer, Procurement  Quality (m/f/div) | Aveiro, pt | 4d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000169109629) |
 | — | **Snowflake** | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C | 8d | [Apply](https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52) |
 | 1 | **Amazon** | Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team | Shenzhen, CHN | 9d | [Apply](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) |
@@ -288,12 +315,12 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | 4 | **Apple** | Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation | United Kingdom | 14d | [Apply](https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation) |
 | 63 | **Capital One Financial** | Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON | 14d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) |
 | 63 | **Capital One Financial** | Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 | Toronto, ON | 14d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) |
+| — | **Point72** | 2027 MI Data Research & AI Intern - APAC | Hong Kong, Singapore, Japan | 14d | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
+| — | **Motional** | Software Engineering Internship, Remote Vehicle Assistance (RVA) | Singapore, Central, Singapore | 14d | [Apply](https://motional.com/open-positions/?gh_jid=8236919003#/8236919003) |
 | — | **Pinterest** | Machine Learning Intern 2027 (Dublin) | Dublin, IE | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244922) |
 | — | **Pinterest** | Machine Learning Intern 2027 (Zurich) | Zurich, CH | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214757) |
 | — | **Pinterest** | Software Engineering Intern 2027 (Dublin) | Dublin, IE | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138034) |
 | — | **Pinterest** | Software Engineering Intern 2027 (Zurich) | Zurich, CH | 14d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214745) |
-| — | **Point72** | 2027 MI Data Research & AI Intern - APAC | Hong Kong, Singapore, Japan | 14d | [Apply](https://boards.greenhouse.io/point72/jobs/8899753002?gh_jid=8899753002) |
-| — | **Motional** | Software Engineering Internship, Remote Vehicle Assistance (RVA) | Singapore, Central, Singapore | 14d | [Apply](https://motional.com/open-positions/?gh_jid=8236919003#/8236919003) |
 | 1 | **Amazon** | 2027 Software Dev Engineer Intern - Cairo, Egypt | Cairo, EGY | 15d | [Apply](https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt) |
 | 1 | **Amazon** | Software Dev Engineer Internship, Database,  DBS Redshift | Berlin, Berlin, DEU | 15d | [Apply](https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift) |
 | 1 | **Amazon** | Software Dev Engineer Internship, Amazon Linux | Dresden, Saxony, DEU | 15d | [Apply](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) |
@@ -335,6 +362,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **SpaceX** | Spring 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | 20d | [Apply](https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002) |
 | — | **SpaceX** | Summer 2027 Software Engineering Internship/Co-op | Flexible - Any SpaceX Site | 20d | [Apply](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) |
 | 1 | **Amazon** | 2027 Software Dev Engineer Intern - Edinburgh | Edinburgh, Scotland, GBR | 21d | [Apply](https://www.amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) |
+| 16 | **Nvidia** | AI Engineering Intern, Speech Recognition | Vietnam, Ho Chi Minh City | 21d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1) |
 | 41 | **Dell Technologies** | Test Engineer Intern | Bukit Mertajam, Pulau Pinang, Malaysia | 21d | [Apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/D10730) |
 | 63 | **Capital One Financial** | Intern, Data Scientist - Summer 2027 | Toronto, ON | 22d | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) |
 | — | **Optiver** | 2027 Shanghai FPGA Developer Summer Internship | Shanghai, China | 22d | [Apply](https://www.optiver.com/join-us/jobs/8644364002/?gh_jid=8644364002) |
@@ -343,6 +371,7 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **Optiver** | Software Engineer Internship (2027 Start) | Amsterdam, North Holland, Netherlands | 22d | [Apply](https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002) |
 | — | **Optiver** | Software Engineer Internship (2027 Start) | London, England, United Kingdom | 22d | [Apply](https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002) |
 | — | **Motional** | Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs) | Singapore, Central, Singapore | 23d | [Apply](https://motional.com/open-positions/?gh_jid=8223062003#/8223062003) |
+| 16 | **Nvidia** | System Software Engineer (RDSS Intern) | Taiwan, Taipei | 24d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194) |
 | — | **Motional** | Machine Learning Internship, Behaviors Research | Singapore, Central, Singapore | 24d | [Apply](https://motional.com/open-positions/?gh_jid=7600024003#/7600024003) |
 | 1 | **Amazon** | Software Development Engineer Intern - 2027, Shenzhen | Shenzhen, CHN | 25d | [Apply](https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen) |
 | 1 | **Amazon** | Software Development Engineer Intern - 2027, Shanghai | Shanghai, CHN | 25d | [Apply](https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai) |
@@ -359,6 +388,24 @@ Coverage: 513 of 987 companies have a machine-readable feed we query. 45 more we
 | — | **SambaNova Systems** | Cloud Platform Engineer Intern (India) | Bengaluru, Karnataka, India | 28d | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) |
 | 1 | **Amazon** | Data Engineer Intern | Tel Aviv-Yafo, Tel Aviv, ISR | 29d | [Apply](https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern) |
 | 1 | **Amazon** | Data Center Engineering Operations Intern, AWS Infrastructure Operations | Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS | 1mo | [Apply](https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations) |
+| 16 | **Nvidia** | Developer Technology Engineer Intern | Japan, Tokyo | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Japan-Tokyo/Developer-Technology-Engineer-Intern_JR2029575) |
+| 16 | **Nvidia** | GPU Firmware Intern - 2027 | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959) |
+| 16 | **Nvidia** | Developer Technology Intern - Video | Germany, Wuerselen | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859) |
+| 16 | **Nvidia** | System Software Engineer – GPU and SOC (2027 RDSS Intern) | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---GPU-and-SOC--2027-RDSS-Intern-_JR2023628) |
+| 16 | **Nvidia** | System Software Engineer – Embedded Power Management (RDSS Intern) | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---Embedded-Power-Management--RDSS-Intern-_JR2023967) |
+| 16 | **Nvidia** | System Software Engineer (RDSS Intern) | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2024500) |
+| 16 | **Nvidia** | PhD Research Intern, Quantum and AI for Chemistry - 2027 | Canada, Toronto | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997) |
+| 16 | **Nvidia** | PhD Research Intern, Autonomous Systems and Physical AI Research - 2027 | Switzerland, Zurich | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/PhD-Research-Intern--Autonomous-Systems-and-Physical-AI-Research---2027_JR2024606-1) |
+| 16 | **Nvidia** | AI Compiler Formal Verification Intern | Switzerland, Zurich | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Formal-Verification-Intern_JR2027025) |
+| 16 | **Nvidia** | System Software Engineer - Embedded and Automotive (RDSS Intern) | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineer---Embedded-and-Automotive--RDSS-Intern-_JR2026965) |
+| 16 | **Nvidia** | System Software Engineering Intern, GPU and SOC - Summer 2027 | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineering-Intern--GPU-and-SOC---Summer-2027_JR2026406) |
+| 16 | **Nvidia** | Server Firmware Developer (RDSS Intern) | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Server-Firmware-Developer--RDSS-Intern-_JR2028570) |
+| 16 | **Nvidia** | AI Compiler Intern, CUDA Tile IR - Summer 2027 | Switzerland, Zurich | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/AI-Compiler-Intern--CUDA-Tile-IR---Summer-2027_JR2029069) |
+| 16 | **Nvidia** | System Software Intern, Embedded Power Management - 2027 | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Intern--Embedded-Power-Management---2027_JR2029153) |
+| 16 | **Nvidia** | Technical Program Manager, Deep Learning Enterprise Server Software (RDSS Intern) | Taiwan, Taipei | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Technical-Program-Manager--Deep-Learning-Enterprise-Server-Software--RDSS-Intern-_JR2029595) |
+| 16 | **Nvidia** | Product Test Engineer (RDSS Intern) | Taiwan, Hsinchu | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Product-Test-Engineer--RDSS-Intern-_JR2028595) |
+| 16 | **Nvidia** | Developer Technology Intern, AI SoC Performance - 2027 | Germany, Wuerselen | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1) |
+| 16 | **Nvidia** | Software Engineer Intern - Test Infrastructure | Germany, Wuerselen | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) |
 | — | **Roblox** | [Summer 2027 Canada] Software Engineer Intern, Engine | Vancouver, British Columbia, Canada | 1mo | [Apply](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) |
 | — | **Virtu Financial** | 2027 Internship - Software Engineer | Dublin, Ireland | 1mo | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8551566002) |
 | — | **Virtu Financial** | 2027 Internship – Software Engineer | Singapore | 1mo | [Apply](https://job-boards.greenhouse.io/virtu/jobs/5513756002) |
@@ -464,7 +511,20 @@ _Usually a multi-site requisition; open the posting to see where._
 
 | # | Company | Role | Location | Age | |
 |---|---------|------|----------|-----|-|
+| 16 | **Nvidia** | AI ML Engineering Intern, Agentic Log Analysis - 2027 | 2 Locations | 2d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-ML-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031746) |
+| 16 | **Nvidia** | Software Engineering Intern, Agentic Log Analysis - 2027 | 2 Locations | 2d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031744) |
+| 16 | **Nvidia** | AI Acceleration and Optimization Intern - 2027 | 2 Locations | 16d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/AI-Acceleration-and-Optimization-Intern---2027_JR2031426) |
+| 16 | **Nvidia** | Software Engineering Intern, Cosmos Engineering - 2027 | 2 Locations | 16d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549) |
+| 16 | **Nvidia** | Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027 | 2 Locations | 16d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670) |
+| 16 | **Nvidia** | AI Factory Digital Twin Intern - Summer 2027 | 3 Locations | 16d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587) |
+| 16 | **Nvidia** | KHAI Agentic AI Platform Intern-2027 | 2 Locations | 18d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/KHAI-Agentic-AI-Platform-Intern-2027_JR2031448) |
+| 16 | **Nvidia** | Software Engineer Intern, AI Agent Platform - Summer 2027 | 2 Locations | 21d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453) |
 | — | **Sierra Space** | 2027 Summer Internship - Software Engineering | 5 Locations | 29d | [Apply](https://sierraspace.wd1.myworkdayjobs.com/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1) |
+| 16 | **Nvidia** | Software Engineering Intern | 2 Locations | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226) |
+| 16 | **Nvidia** | PhD Research Intern, Embodied and Agentic AI - 2027 | 2 Locations | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Embodied-and-Agentic-AI---2027_JR2025792) |
+| 16 | **Nvidia** | PhD Research Intern, AI for Climate and Weather Simulation - 2027 | 2 Locations | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Remote/PhD-Research-Intern--AI-for-Climate-and-Weather-Simulation---2027_JR2030004) |
+| 16 | **Nvidia** | Deep Learning Software Engineering Intern - Summer 2027 | 2 Locations | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) |
+| 16 | **Nvidia** | Software Engineering Intern, AI Inference Systems - Summer 2027 | 2 Locations | 1mo | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) |
 | 63 | **Capital One Financial** | Current PhD - Data Science Internship - Summer 2027 | 8 Locations | 1mo | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1) |
 | 63 | **Capital One Financial** | Current Master's - Data Science Internship - Summer 2027 | 8 Locations | 1mo | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1) |
 | 114 | **Salesforce** | Summer 2027 Intern - AI Research Incubator | 2 Locations | 1mo | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655) |
